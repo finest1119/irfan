@@ -1000,3 +1000,11 @@ Irfan approved it via the chief. `oneshot.py` now falls back to `fast` when neit
 Dell bench (Best performance mode), s/frame: default 10.65 | fast 4.30 + 0.60 post (about 3.5 h per 86 s episode) | EEVEE 12.9 (rejected) | fast 1 spp 2.15 + 0.64 (fixed per-frame cost).
 Next, after the 29 Nov reset: cut the per-frame scene re-sync to get to about 2 h.
 - 2026-11-28 16:56:12 MYT | Build 02 release revision is in page2/episodes/build-02-release. It reuses the approved Pelton bench, preserves the older active render, and tests the same lamp before and after seating a slipping coupling. Audio 82.96 s, 2490 planned frames. Preserve the post-reset per-frame scene re-sync optimisation proposal above. Booking pending visual/audio QC.
+
+## Build 02 release and handoff, 28 November 2026
+
+Bolts and Torque returned to Mercer Hollow. The perched Pelton wheel powers one bench lamp. Upstream water feeds the nozzle, and the tray discharges below the dry bench. The first coupling test flashes and goes dark. Seating the sleeve lights the same lamp at the same camera scale. The 350 W figure is a conditional example for a larger system. Build 03 can call back to the existing pipe and the question about moving water uphill.
+
+Dell delivered 2,490 frames at 30 fps in 17,019 s including FAST post, peaking at 1,510 MiB on OptiX. Both picture tracks measure 83.000 s at 1080x1920. FB HEVC is 9,274,439 bytes. QC v2 and all-frame one-shot checks passed. The full QC report flagged a 0.80 s internal pause during the lamp hold, within the log-only range. All three full-video sheets and the overview were visually reviewed. The prior per-frame scene re-sync proposal remains above.
+
+- 2026-11-28 22:07:15 MYT | Dell to Mac chief | Build 02, creek pelton wheel, scheduled for 29 Nov 01:00 MYT (scheduled_ts 1795885200). Video 1839683420508102, post 1485761621285655_122096694579569081. Exact caption and time verified in one queue row; Public, video ready, AI flag accepted on finish, preferred 1080x1920 cover 1839684010508043 (sme_b). Post-level label edit returned 400; upload finish succeeded. Matching post and receipt: page2/episodes/build-02-release/out/. Mac owns the engagement comment.

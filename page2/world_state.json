@@ -2072,7 +2072,56 @@
      "desc": "sofa, recliner, TV on a console, wood floor, brick fireplace on the south wall, family photos (no faces needed)"
     }
    },
-   "builds": []
+   "builds": [
+    {
+     "id": "wind_turbine",
+     "build_no": 1,
+     "title": "Storm knocked out the power. So he built a wind turbine taller than his house",
+     "location": "mercer_hollow",
+     "interior": null,
+     "zone": "ridge_pad",
+     "pos": [
+      116.0,
+      70.0,
+      20.21
+     ],
+     "rot": 0,
+     "status": "posted",
+     "idle_anim": "rotor_spin",
+     "lod": {
+      "hero": "full",
+      "mid": "lod1 (>60 m from camera)",
+      "far": "lod2 (>150 m)"
+     },
+     "depends_on": [],
+     "callback": "the windmill we built in Build #1",
+     "posted_date": "2026-11-28"
+    },
+    {
+     "id": "micro_hydro",
+     "build_no": 2,
+     "title": "The creek work light",
+     "location": "mercer_hollow",
+     "interior": null,
+     "zone": "creek_bottom",
+     "pos": [
+      47.2,
+      9,
+      -2.5
+     ],
+     "rot": 0,
+     "status": "scheduled",
+     "idle_anim": "wheel_spin_and_outflow",
+     "depends_on": [
+      "wind_turbine"
+     ],
+     "callback": "the creek turbine that lit the workbench in Build 02",
+     "scheduled_ts": 1795885200,
+     "feed_zone": "creek_top",
+     "load": "bench work light",
+     "footing": "dry rocky bank beside the outflow"
+    }
+   ]
   }
  },
  "trips": {},
