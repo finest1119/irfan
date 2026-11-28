@@ -89,3 +89,9 @@ Read memory first (dir `~/.claude/projects/-Users-irfan-Documents-Facebook---You
 
 ## 28 Nov: reel length (HARD)
 Every FB reel must be > 60 s (target 70–100 s). All 17 earlier ED reels were 31–46 s (the episode.json qc duration_s was [30,60] and the TRACK-A narration ~35–45 s). Irfan: leave the scheduled ones; extend the 3 Codex reels + moka; every new reel is 75–90 s. At the reset, tell the ED Mac agent to fix its TRACK-A narration target and the duration_s default. The skill reel-3d-quality has the hard rule.
+
+## 28 Nov ~16:45 MYT: operation handed to CODEX (Claude quota 97%)
+- The takeover package is AGENTS.md, CODEX-TAKEOVER.md, codex/prompts/, codex/START-HERE.md and CODEX-LOG.md (a493a38+). Irfan pasted the start lines on the Mac, Dell and Asus.
+- Codex automations were created on the Mac (~/.codex/automations/wjh-daily-news-research, wjh-auto-comments). The Claude scheduled tasks wjh-daily-news-research + wjh-auto-comments are PAUSED (disabled).
+- The Claude WJH session finishes only Sun 29 #2/#3. The Claude Dell/Asus sessions have stopped.
+- AT HANDBACK (after 29 Nov 22:00 MYT): read CODEX-LOG.md + git log; verify the scheduled posts; then re-enable the 2 Claude tasks ONLY after disabling the Codex automations (avoid duplicates); resume the agents.
