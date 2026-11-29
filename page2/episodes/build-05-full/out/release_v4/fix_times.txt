@@ -1,0 +1,6 @@
+frames(lid+no-blur+link) 3.5 s
+assemble beats 3-5 + concat + loudnorm + mux 39.3 s
+cut + brand 70.8 s
+fb copy (9.16 MB) 112.0 s
+qc_v2 358.5 s
+qc_full 30.2 s
