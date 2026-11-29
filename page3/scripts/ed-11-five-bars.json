@@ -1,0 +1,62 @@
+{
+  "id": "ed-11-five-bars",
+  "topic_id": "A11",
+  "series": "Phone & Internet",
+  "world": ["W1", "W2"],
+  "title": "Five Bars and a Spinning App",
+  "keyword": "five bars spinning app",
+  "voice": "Sadaltager",
+  "twist_beat": "server",
+  "word_count": 104,
+  "fb_caption": "Decoded: five bars and the app still spins?\nThose bars rate the radio link between your phone and the cell site. Your request still has to wait its turn, cross the network and get an answer from a server.\nWhich part of the trip did your bars actually measure?",
+  "hashtags": ["#EverydayDecoded", "#HowItWorks", "#Explained", "#PhoneTips", "#TechFacts"],
+  "engagement_comment": "Be honest: where do you get full bars and still stare at a spinning wheel? Drop the spot 👇",
+  "sources": [
+    {"claim": "Signal bars indicate the strength/quality of the radio signal received from the cell site, not end-to-end speed", "urls": ["https://en.wikipedia.org/wiki/Signal_strength_in_telecommunications", "https://www.fcc.gov/consumers/guides/understanding-wireless-telephone-coverage-areas"]},
+    {"claim": "Radio resources in a cell are shared; the base station scheduler allocates them among active users, so many users can slow each other down", "urls": ["https://en.wikipedia.org/wiki/LTE_(telecommunication)", "https://en.wikipedia.org/wiki/Network_congestion"]},
+    {"claim": "Total response time includes network routing and server processing, not just the radio link", "urls": ["https://en.wikipedia.org/wiki/Latency_(engineering)", "https://en.wikipedia.org/wiki/Round-trip_delay"]}
+  ],
+  "fact_notes": "Bars = radio link quality only (no carrier/standard-specific dBm claim). 'Needs a turn on shared radio resources' = cell scheduler (LTE/5G). Illustrative app request after connection; NO fixed latency number, NO speed number. The two clocks are illustrative, not measurements. No carrier or app named.",
+  "beats": [
+    {
+      "id": "hook",
+      "text": "Five bars. So why is that wheel still spinning?",
+      "stop": "hand_phone",
+      "move": "drift",
+      "spark": "teal",
+      "overlays": [{"type": "card", "text": "FULL BARS. STILL LOADING?", "cue": "spinning"}]
+    },
+    {
+      "id": "radio",
+      "text": "Those bars describe your radio connection. The picture you asked for has a much longer trip.",
+      "stop": "cell_tower",
+      "move": "travel",
+      "spark": "teal",
+      "overlays": [{"type": "label", "text": "RADIO LINK = THE BARS", "cue": "radio"}]
+    },
+    {
+      "id": "queue",
+      "text": "Your phone needs a turn on shared radio resources. Even a strong signal can be sitting beside a whole crowd of other strong signals.",
+      "stop": "suburb_wide",
+      "move": "crane",
+      "spark": "teal",
+      "overlays": [{"type": "chips", "text": "SHARED RADIO TIME", "cue": "turn"}, {"type": "label", "text": "OTHER PHONES", "cue": "crowd"}]
+    },
+    {
+      "id": "server",
+      "text": "Now the network routes the request onward. The server has work to do, too. Watch the radio clock stop while the server clock keeps running.",
+      "stop": "data_center",
+      "move": "travel",
+      "spark": "amber",
+      "overlays": [{"type": "card", "text": "TWIST", "style": "twist", "cue": "server"}, {"type": "label", "text": "SERVER", "cue": "work"}, {"type": "chips", "text": "SERVER CLOCK STILL RUNNING", "cue": "clock"}]
+    },
+    {
+      "id": "outro",
+      "text": "Only when enough data comes back can the app draw the picture. Same seat. Same five bars. A different wait. Which part of the trip did those bars actually measure?",
+      "stop": "hand_phone",
+      "move": "backout",
+      "spark": "teal",
+      "overlays": [{"type": "card", "text": "WHAT DID THE BARS MEASURE?", "cue": "measure"}]
+    }
+  ]
+}
