@@ -28,6 +28,7 @@ import bmesh
 import mh_blender as B
 from mh_blender import S, L, hexc
 import hometown_usa_plan as P
+import ed_kit as ED_KIT
 
 SUN_AZ = -30.0       # scene_lib_v2 lamp Z rotation; compass bearing = 180 - SUN_AZ = 210 deg (SSW, WORLDS-SPEC 0)
 SUN_ELEV = 40.0
@@ -1246,6 +1247,7 @@ class Hometown(object):
                      [("box", (-0.022 + 0.022 * (i % 3), 0.05 - 0.02 * (i // 3), d / 2 + 0.00005), (0.014, 0.014, 0.0001),
                        1) for i in range(15)], [M("glass"), M("screen_tiles")], parent=e)
         self.peel("phone_display", disp, (0.09, 0.0, 0.0))
+        ED_KIT.build_all(self, "phone")          # opt-in kit: screen UI (bars + spinner -> photo) + organic hand
 
     # ------------------------------------------------------------ W3 interior (Z_HOUSE_INT) + basement
     def build_house_interior(self):
@@ -1447,6 +1449,7 @@ class Hometown(object):
         hh = P.SLICES["handhole"]
         self.slice_box("ed_tower_handhole", hh["rect"], hh["depth"])
         cyl("ed_tower_conduit", (263.0, 220.0, -0.7), (244.5, 220.0, -0.7), 0.05, 0.05, M("orange_duct"), seg=12)
+        ED_KIT.build_all(self, "tower")          # opt-in kit (episode oneshot.kit): crowd of phones -> cell site
 
     # ------------------------------------------------------------ Z_INDUSTRIAL_DC + Z_DC_INT
     def build_data_center(self):
@@ -1506,6 +1509,7 @@ class Hometown(object):
         multi("ed_hall_strips", strips, [M("ceiling_panel")])
         area_light("ed_hall_light_a", (-400.0, 315.0, 4.8), 6.0, 1200.0, color=(0.95, 0.98, 1.0))
         area_light("ed_hall_light_b", (-388.0, 315.0, 4.8), 6.0, 1200.0, color=(0.95, 0.98, 1.0))
+        ED_KIT.build_all(self, "dc_int")         # opt-in kit: radio clock + server clock
 
     # ------------------------------------------------------------ Z_POWER (substation + transmission line)
     def build_power(self):
