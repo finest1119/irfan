@@ -305,11 +305,13 @@ def hand(world, host, size_m, cfg):
     cap(t0, t1, 0.0115)
     cap(t1, t2, 0.0105)
     cap(t2, t3, 0.0095)
-    # hide the old block hand if present
-    old = bpy.data.objects.get("ed_person_hand")
-    if old is not None:
-        old.hide_render = True
-        old.hide_viewport = True
+    # hide the old block hand + the blocky stand-in body/head (they occluded the phone in close-ups; the kit hand
+    # brings its own forearm, and in wide shots the person is too small to be missed)
+    for nm in ("ed_person_hand", "ed_person", "ed_person_head"):
+        old = bpy.data.objects.get(nm)
+        if old is not None:
+            old.hide_render = True
+            old.hide_viewport = True
     world.stats["kit_hand"] = "metaball %d elements" % len(mb.elements)
     return o
 
