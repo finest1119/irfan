@@ -1,0 +1,22 @@
+[
+ {
+  "video_id": "1813018636475277",
+  "file": "solar water heater fb.mp4",
+  "when_myt": "2026-12-01 20:30",
+  "scheduled_ts": 1796128200,
+  "finish": {
+   "success": true,
+   "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.",
+   "post_id": "122097599421569081"
+  },
+  "post_id": "122097599421569081",
+  "label_result": {
+   "ERR": 400,
+   "msg": "(#100) This app does not have the required permission for this endpoint"
+  },
+  "thumb": "solar water heater thumb.jpg",
+  "thumb_result": {
+   "success": true
+  }
+ }
+]
