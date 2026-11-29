@@ -999,3 +999,35 @@ Or set `"profile": "fast"` in episode.json `render`.
 Irfan approved it via the chief. `oneshot.py` now falls back to `fast` when neither `--profile` nor episode `render.profile` is set. Use `--profile default` for the old 32-spp full-res setup.
 Dell bench (Best performance mode), s/frame: default 10.65 | fast 4.30 + 0.60 post (about 3.5 h per 86 s episode) | EEVEE 12.9 (rejected) | fast 1 spp 2.15 + 0.64 (fixed per-frame cost).
 Next, after the 29 Nov reset: cut the per-frame scene re-sync to get to about 2 h.
+
+## Plan (not implemented): option (a), cut the per-frame re-sync to reach ≤ 2 h (written 27 Nov 2026)
+**Goal:** a full 86 s episode in ≤ 2 h on the Dell. That needs ≤ 2.8 s/frame for 2,571 frames, against 4.9 s today (fast profile).
+**Where the time goes, from the Dell bench:** fast at 1 spp still costs 2.15 s render + 0.64 s post. So about 2.8 s per frame does not
+depend on samples. Likely causes, to confirm with Blender's `--debug-cycles` timing:
+1. **Keyed world/material values.** world_mercer `key_preset`, plus the shared MH_Weather / MH_Fog / MH_Section node groups
+   (`mh_blender.key_const`, ~21 calls in world_mercer.py). Any animated shader input makes persistent data re-sync shaders, and can
+   force a kernel/shader update, even when the value doesn't change inside a job.
+2. **Visibility keys** (`vis_keys`: swaps, builds, sections) and the characters' rigs. Deforming the Bolts/Torque meshes updates the BVH every
+   frame. That part is necessary, but the static world should not be rebuilt with them.
+3. **Post step:** 0.64 s/frame runs serially after each job.
+
+**Approach:**
+- **A. Bake constants per job.** `oneshot.py` splits jobs at ≤150 frames and never across a beat. Presets, lights, fog and section values are
+  constant inside a hold. In render_oneshot.py, after the scene is built and before rendering a job: evaluate every keyed world/material
+  property at the job's frames. If a value is constant across the job, delete its fcurve and set the value statically. Keep fcurves only for
+  values that really change inside the job (fades in move windows). Files: `blender/mh_blender.py` (a helper `freeze_constant_keys(scene, f0, f1)`),
+  `blender/render_oneshot.py` (call it per job, fast profile only at first).
+- **B. Split static and animated geometry.** Make sure the terrain, trees, grass instancer and house are not linked to anything animated, so
+  only character/rotor objects get a BVH refit. Check `use_persistent_data` stays effective, and that keyed `hide_render` objects are not inside
+  big collections. Files: `render_oneshot.py`, `world_mercer.py` (`vis_keys` targets).
+- **C. Run the post step in parallel.** `fast_post.py` runs on job N in a separate process while Blender renders job N+1
+  (oneshot.py driver). This hides the 0.64 s/frame. Files: `tools/oneshot.py`, `tools/fast_post.py`.
+- **D. Optional:** denoise with OptiX at 810×1440 only (already), and use the denoiser's prefilter "FAST" if the look holds.
+
+**Expected:** fixed cost 2.8 → about 1.0–1.3 s (A + B), post hidden (C). Fast ≈ 2.2 + 1.2 ≈ **2.4–3.0 s/frame → about 1.7–2.1 h** per 86 s episode.
+**Verify:**
+- Dell bench `_s1` and fast, before and after.
+- `test_oneshot` ALL PASS.
+- Pixel A/B on the 6 bench frames, identical within noise, since A only freezes values that were already constant.
+- One full-job render to check that no preset/fade change is lost at job edges.
+**Effort:** one Opus session (A + C first; B only if A falls short). Start after the 29 Nov 22:00 MYT reset, when the chief says resume.
