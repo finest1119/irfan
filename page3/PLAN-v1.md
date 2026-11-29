@@ -1,4 +1,8 @@
+> **MODEL RULE (Irfan, 30 Nov 2026): Fable is no longer used. Every step mentioned below as "Fable" (research, fact-check, script, final QC) now runs on Opus 5.5 at medium effort, with the same checks.**
+
 # PLAN v1 — Page 3 "Everyday Decoded": how everyday things work behind the scenes (US audience)
+
+**Current ED production standard, approved 29 Nov 2026.** Every ED reel needs a strong visual hook within the first three seconds. Choose a storytelling structure and duration that suit the subject. A public event retold as a mechanism reveal, two contrasting outcomes, an unexpected change of scale and a chain of attempts are all valid. The [ED skill](../.claude/skills/everyday-decoded-production/SKILL.md), [study of 13 Reel references](../research/mildly-elsewhere-13/KAJIAN.md) and [production guide](../research/mildly-elsewhere-13/PANDUAN-PRODUKSI.md) cover scripting, performance, camera, animation, editing and QC. Water Tower, the first new-format production after Traffic Light, has a matched test with the same tap, pitcher, line, timer, demand and camera. The test belongs to that episode.
 
 Written 24 Nov 2026 by the Page 3 session. Status: **PLAN APPROVED by Irfan 24 Nov 2026 (section 8).**
 Nothing built yet. **CHANGED 25 Nov 2026: ED publishes on Irfan's existing Page "Beyond Measure" (renamed to Everyday Decoded, live 26 Nov; **Graph API Page ID 1379706781903422**, facebook.com/BeyondMeasureExplained, profile id 61596694560826). The empty Page 1465128156682768 is no longer used — see section 0.** Runs later on **Windows laptop #2** (RTX 3050, ~4 GB VRAM), same Claude Max
@@ -45,6 +49,13 @@ QC only. Screenshots only when layout matters. Message the chief only for: reel 
 needed, problem/block. Story sharing paused (page3/output/api-posts.json kept for records only).
 Next-free-slot rule (26 Nov): a reel goes out at the next free ET slot (07:30/12:00/17:00/20:00/22:30, ≥2.5 h
 apart) once it passes QC, within the daily cap.
+
+**ED script checklist (applies to every new script after the resume):**
+- Every beat's line ≥ ~14 words; TTS `director_notes` = "" (transcript-only prompt, tts.py a57f6df).
+- **Technical terms in full on first mention** (Irfan, 27 Nov: "car" for the elevator cab confused him): say "the
+  elevator car" / "the cab" first, the short form only after that. Same for any jargon (localizer, magnetron, etc.).
+- Facts: 2+ sources (Opus), soft numbers on screen; cover hooks ≤ 8 words, payoff 1–3 words, literally true.
+- Captions: keep the 22–31 % band calm (no white walls, towers, satellites, emissive panels behind text).
 
 **Operating mode (Irfan via chief, 26 Nov 2026): FULL AUTO.** Push of page3/ files + reviewed builders to
 `claude/optimistic-hawking-lkruq9` approved (secret scan first). Slots 12:00 / 17:00 / 20:00 ET approved. No personal
@@ -96,11 +107,9 @@ read-only check on the Asus (type PAGE, valid, matching Page ID; never print the
 
 ## 1. Concept
 
-Everyday moment → **follow the hidden journey** → surprising fact → comment question.
-"You tap your card. A few seconds later: approved. In between, your payment went on a trip." The camera starts at the
-thing in your hand and travels, without a single cut, through everything that happens behind it.
+Open on an event that makes the viewer wonder how an everyday system works. For example, follow a surprising outcome back to its hidden cause, then return to the event with the missing detail visible.
 
-- Evergreen (no news), US English VO, 70–100 s (hard floor 60 s, cap 120 s).
+- Evergreen, US English voiceover. Choose the runtime the story needs (§3.6).
 - High relatability: the viewer did this thing today. Comment drivers: "I never knew that", "wait, so…",
   myth-busting, "tag someone who still thinks…", small polls ("Team chip or team tap?").
 - Original brand, original worlds. No logos, store names or app UIs (section 7).
@@ -121,15 +130,12 @@ thing in your hand and travels, without a single cut, through everything that ha
 
 ## 3. Format
 
-### 3.1 Script shape (~220–280 words, ~170 wpm → 75–100 s)
-1. **Hook (0–4 s)** — the everyday moment + time/scale tension: "You tap your card. A few seconds later it's
-   approved. Here's the trip it took." (No intro.)
-2. **The journey (3–5 stops)** — one stop per sentence-pair; the camera travels between stops (3.3).
-   Plain words, one analogy per reel ("like a relay race", "like a sponge for heat").
-3. **The twist / surprising fact** — the comment driver (topic bank, column 4), ~60–70 % into the reel.
-4. **Back to the moment** — camera pulls all the way back out: "…and all you did was tap."
-5. **Comment question + share line**, last line loops to the hook.
-US English throughout (elevator, gas, cell phone, check/checking account, zip code), US units first.
+### 3.1 Script and opening
+
+1. Show an arresting, truthful visual in the first three seconds. A race wheel already in flight or an engine meeting the ground makes the viewer want an explanation. An imagined outcome must read as a possibility when the distinction affects the story.
+2. Choose the form that suits the evidence. An incident can rewind to a hidden mechanism and replay the outcome. A design subject can follow successive attempts and retest. A comparison can put two systems in matching conditions. A scale story can progress from a familiar unit to a striking wide reveal.
+3. Pair each voice line with its visual evidence. Close the question raised by the opening and use the Page's question where appropriate. Use US English and US units first.
+4. Watch the opening at phone size with sound off. Record what happens by 0:03, what question it raises and where the payoff appears in the finished reel.
 
 ### 3.2 Look & identity
 - **v2 look minimum** (bright daytime, HDRI sky, PBR materials, full persistent world, never a void). Interiors
@@ -142,11 +148,10 @@ US English throughout (elevator, gas, cell phone, check/checking account, zip co
   (journey trail, highlights), **Amber #FFB000** (caption current-word highlight, the twist card), white text.
   Heat topics: trail amber; cold: ice-blue #7FD4FF.
 - **Captions:** v2 system (top-centre, 22–31 % band), current word on an **amber** box.
-- **Chips:** series chip top-left ("MONEY · #3"), "STOP 1 / 2 / 3…" as the camera reaches each stop, a big amber
-  "TWIST" card for the surprising fact.
+- **Chips:** series chip top-left ("MONEY · #3"). For journey episodes, a stop label can orient the viewer. Use a short reveal card when it adds information to the picture.
 - **Logo:** see section 2 (wordmark with the Spark trail through the "O").
 
-### 3.3 One-shot camera (MANDATORY — no cuts)
+### 3.3 One-shot camera for the Track B format
 - **Always moving.** Holds are slow drifts/orbits/cranes; a move roughly every sentence (2.5–3.5 s), as in the
   reference reels (Page 2 studied reel/1661364992040054: 1–2 s travel moves + 0.2–0.4 s blurred snap push-ins,
   scale jumps without cuts, cut-away ground slices).
@@ -178,7 +183,7 @@ request, a packet of heat, a drop of water, your package. The camera follows the
   the twist. Continuous narration (≈0.3 s gaps). Optional subtle whoosh on whips (≈ −20 dB under VO).
 
 ### 3.6 Length
-**75–100 s** (recommended): >60 s for monetization, room for 3–5 stops, fits 5/day render time.
+Choose the duration that lets the opening question and payoff read clearly. An ED reel can be under 60 seconds, including a 25–30 s mechanism reveal. A longer story can run past a minute. Record actual picture duration on both exports; QC uses the chosen story and complete ending.
 
 ### 3.7 Posting times (US-tuned; final slots after week-1 insights)
 Target US Eastern (covers most US viewers; Pacific is 3 h behind). MYT = ET + 13 h in winter (EST),
@@ -407,6 +412,8 @@ Irfan: "kalau macam ada very small error kan bila QC tu, aku rasa maybe tak perl
   on a TEAL rounded box with a solid AMBER underline bar; a small charcoal "EVERYDAY DECODED" corner pill in teal.
 - **Command:** `.venv/bin/python tools/make_thumbnail.py HERO.png "OUT/<keyword> thumb.jpg" --style ed --setup "..." --payoff "..."`
   (hero still: `tools/render_hero_frame.py`). Two hook variants per reel; Fable picks.
+- **Layout rotation (Irfan, 27 Nov, commit d823c77; branding/THUMBNAIL-STYLE.md):** rotate `--style ed` → `ed_b` → `ed_c`
+  (C = labelled diagram, `--callout`), never the same layout twice in a row. Starts at the resume after 29 Nov 22:00 MYT.
 - Approved sample: `output/thumbnails/sample-ed-v3.jpg`; comparison: `page3/branding/thumbnail/ed-vs-wjh-sme.jpg`.
   Superseded (do not use): `ed_thumbnail.py`, `ed_options_v2.py` and the v1/v2 option images.
 
@@ -415,7 +422,7 @@ Irfan: "kalau macam ada very small error kan bila QC tu, aku rasa maybe tak perl
 2. Voice: **fixed Gemini Sadaltager** (one host voice, no rotation).
 3. Guide element: **the Spark** (teal orb the camera follows) — yes.
 4. Palette: **charcoal #1B1F24 / teal #00B3A4 / amber #FFB000** (matches logo C).
-5. Length: **75–100 s**.
+5. Original 24 Nov length recommendation was 75–100 s. The 29 Nov decision in §3.6 sets story-led duration for ED.
 6. First world: **W1 Hometown USA + W3 cut-away house** in one scene.
 7. Ramp-up: **2/day after the render benchmark → 3 → 5**.
 

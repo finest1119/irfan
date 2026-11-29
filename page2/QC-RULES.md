@@ -1,3 +1,5 @@
+> **MODEL RULE (Irfan, 30 Nov 2026): Fable is no longer used. Every step mentioned below as "Fable" (research, fact-check, script, final QC) now runs on Opus 5.5 at medium effort, with the same checks.**
+
 # Self-Made Engineer — QC rules for finished videos
 
 ## Fix vs skip (Irfan, 24 Nov 2026, all Pages, to save tokens)

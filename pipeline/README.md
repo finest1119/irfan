@@ -1,3 +1,5 @@
+> **MODEL RULE (Irfan, 30 Nov 2026): Fable is no longer used. Every step mentioned below as "Fable" (research, fact-check, script, final QC) now runs on Opus 5.5 at medium effort, with the same checks.**
+
 # Explainer video pipeline (Blender + Gemini TTS)
 
 One `episode.json` in, one finished 9:16 reel out.
@@ -49,6 +51,7 @@ Steps (`--steps`, default `tts,captions,textures,render,assemble,fb,post,qc`):
      spelling or wrong numbers in on-screen text; black/broken/frozen frames or visible flicker; audio glitches
      (clipping, cut-off words, stray voice/noise); pauses > ~1.2 s or dead air; text unreadable or overlapping the
      captions; policy risk (graphic content, investment advice, defamation); caption/hashtag/AI-label problems.
+   - **Stills preflight gate (30 Nov 2026, before ANY full render):** one still per beat + each whip midpoint via `tools/render_hero_frame.py`; reject bare planes, voids, blown sky, toy/washed-out look; fix and re-run before rendering.
    - **Thumbnail (Irfan, 25 Nov 2026, all Pages):** every reel ships a custom cover `<name> thumb.jpg` (1080×1920,
      key content inside the centre 1080×1350) made with `tools/make_thumbnail.py` from a dramatic hero frame of the
      episode's own scene + a two-tier hook (setup line + 1–3 word ALL-CAPS payoff box, ≤8 words, TRUE to the script; see `branding/THUMBNAIL-STYLE.md`),

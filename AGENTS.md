@@ -53,3 +53,6 @@ Both BM Pages exist. Release requires the matching identity, dedicated access an
 ## Camera and attribution across all five Pages
 
 Use the [camera direction and 3D motion review](research/mildly-elsewhere-13/ARAHAN-KAMERA.md) in the script, animatic and final cut. Burn the exact publishing Page name into every new master and distribution copy, including first and last frames. Use the shared text watermark at compositing. Check legibility at phone size and avoid Facebook controls, hands and captions.
+
+## Model rule (Irfan, 30 Nov 2026)
+No Fable anywhere. Every agent, sub-agent, scheduled task and QC uses Opus 5.5 at medium effort.
