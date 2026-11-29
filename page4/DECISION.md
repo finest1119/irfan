@@ -26,3 +26,7 @@ Next, after the 29 Nov reset, the chief:
 - **Di Belakang Tabir:** logo A "Selak" (turned-page D) approved. Banner: remove the "Dalam Benda" label; final choice between C1 (meter) and C2 (receipt) is pending.
 - DBT banner: Irfan chose **C4 (car)**, revised as C4b without the "Bedah kereta" caption and with simple part labels (arrow + name + function).
 - **FINAL (28 Nov, Irfan):** Di Belakang Tabir = logo A "Selak" + banner **C4b** (car with part labels), in `page4/di-belakang-tabir/branding_v3/`. Kita Buat Dia = direction **C** (blue "Pelan Turbin"). Both brands are APPROVED.
+
+## Tempoh Reel Facebook · 28 November 2026
+
+Setiap Reel Facebook mesti **lebih daripada 60 saat**. Semak tempoh trek video pada fail eksport. Untuk ED-01 dan SME-01, julat yang ditetapkan ialah **75–90 saat**.

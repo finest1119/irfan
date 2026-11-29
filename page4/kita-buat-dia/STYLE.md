@@ -24,3 +24,13 @@ Bar teliti, suka mengusik diri sendiri bila cubaan pertama sangkut. Dia tengok k
 | Ahad | 20:45 | Ujian dua binaan sebelah menyebelah |
 
 Slot ini hipotesis **(perlu semak)**. Selepas enam minggu, baca median peratus tontonan dan perkongsian per 1,000 capaian pada umur 72 jam. Tengok juga bahagian orang berhenti sebelum atau selepas “Tapi”. Untuk cerita berasaskan isu sebenar, semak semula tarikh dan sumber mengikut [SOP isu semasa](../ISU-SEMASA-SOP.md).
+
+## Arahan produksi mulai reel kedua
+
+Buka ketika ujian Bar v3 menghasilkan kesan yang jelas dalam tiga saat pertama. Ikut komponen yang bergerak hingga ke tempat ia tersangkut. Bawa kamera rapat pada tangan Bar ketika pembaikan, kemudian ulang ujian dengan beban dan sudut asal. Kekalkan rantaian lima masalah, enam cubaan dan satu pembaikan yang kelihatan gagal di lokasi yang sama.
+
+Gunakan [kajian 13 reel Mildly Elsewhere](../../research/mildly-elsewhere-13/KAJIAN.md) dan [panduan produksi](../../research/mildly-elsewhere-13/PANDUAN-PRODUKSI.md) dari skrip hingga QC. Pilih detik rujukan yang sepadan dengan aksi cerita asal. Tulis ayat BM bersama bukti yang muncul di skrin, rakam dengan suara Page, dan beri ruang untuk hasil ujian kelihatan. Selaraskan gerakan kamera, animasi sentuhan, cahaya 3D, bunyi dan frasa sari kata dengan tindakan sebenar. Uji tiga saat pertama tanpa suara pada saiz telefon dalam animatik dan eksport akhir. Kekalkan branding_v3 dan syarat video melebihi 60 saat.
+
+Apply the [five-Page camera direction and motion QC](../../research/mildly-elsewhere-13/ARAHAN-KAMERA.md) to beat timing, camera blocking, animation and export review.
+
+Untuk setiap reel baharu, lengkapkan skrip, setting dan storyboard penuh. Catat versi, penyemak dan keputusan QC hook senyap, sebab-akibat dan penutup sebelum menjana audio atau menjalankan render produksi.

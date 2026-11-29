@@ -10,7 +10,21 @@ Irfan's rule (28 Nov 2026): "Mildly Elsewhere style" means that channel's **3D r
 - **Cutaway / cross-section:** Irfan likes it ("cantik"). Use it **whenever a scene suits it**, i.e. when cutting something open genuinely explains how it works. It is **not mandatory** in every video or shot.
 - **Priority:** production quality in every shot.
 
-## HARD RULE: every FB reel must be > 60 s (target 70–100 s) for monetization. Check the duration first.
+For Self-Made Engineer, apply the [SME production skill](../self-made-engineer-production/SKILL.md) across scripting, voice, animation, camera, editing and QC.
+
+For Everyday Decoded from Water Tower onward, also apply the [ED production skill](../everyday-decoded-production/SKILL.md) to the 0–3 s visual hook, story structure, voice, animation and edit.
+
+**Scene staging.** Stage each narrated action where it happens. In one readable composition show the actual object, the contact and the visible reaction. Let the viewer register the consequence before the camera follows the physical connection to its cause. Test the opening at phone size with narration and captions off.
+
+**New briefs on all five Pages (Irfan, 29 Nov 2026).** Design the next original reels to the visual and animation standard of the 13 Mildly Elsewhere references from the script onward. Match a specific reference movement to each important reveal. Give the scene builder the subject, contact, reaction, camera path, landing frame, material and lighting cue. Use the [Blender brief and preview checks](../../../research/mildly-elsewhere-13/ARAHAN-KAMERA.md#brief-blender-untuk-reel-baharu). Existing episodes follow their recorded review decisions.
+
+## Storyboard review before audio and rendering
+
+For every new reel on all five Pages, finish the script and full scene plan first. Pair each line with its setting, visible action, camera start and destination, and the consequence that leads into the next scene. Storyboard the whole story with inexpensive sketches or layout panels. Show the opening state, change and consequence as separate panels, and show how the last scene answers the first. Test at phone size without narration or captions. A reviewer must be able to describe what happened, why a viewer would recognise or care about it, and what question remains. Check facts, physical direction and continuity. Record the version, reviewer, verdict and fixes in the episode brief. Revise failed panels and review them again. After a pass, generate the voiceover, time the animatic to it and render the approved scope. A material change to the hook or mechanism reopens the affected storyboard review. Follow any episode-specific sample approval before the full render.
+
+## Facebook reel duration
+
+Measure both final picture streams. ED uses story-led duration, including sub-minute reels. WJH, SME, DBT and KBD keep their existing house requirement above 60 seconds and their Page-specific targets.
 
 ## Quality checklist (brief Codex/agents with this; QC against it)
 1. **Geometry:** bevels on hard edges, real thickness, no floating or interpenetrating parts, and secondary detail where the camera looks (screws, seams, welds, cables, labels, grime).
@@ -26,3 +40,7 @@ Irfan's rule (28 Nov 2026): "Mildly Elsewhere style" means that channel's **3D r
 - Codex CLI: `codex exec -m gpt-6.2-astra -c model_reasoning_effort=max -s workspace-write "<brief>"`.
 
 Toolkit: `pipeline/cutaway/` (cutlib.py). Its helpers work for non-cutaway shots too.
+
+Apply the [five-Page camera direction and motion QC](../../../research/mildly-elsewhere-13/ARAHAN-KAMERA.md) to beat timing, camera blocking, animation and export review.
+
+**Narration across camera moves.** Carry a causal phrase across the move and time the next phrase to the first readable evidence at the destination. Leave room for a reaction or observation when the picture earns it. Review the travel and landing with audio and captions on; separately check that the hook also reads muted. See the 13-window audio comparison in the shared camera guide.

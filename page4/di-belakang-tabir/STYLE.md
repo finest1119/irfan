@@ -20,3 +20,13 @@ Buka pada kesan yang penonton kenal. Bila bumbung sudah senyap tetapi paip masih
 | Sabtu | 10:00 | Perjalanan di luar rumah atau isu daerah |
 
 Waktu ini hipotesis permulaan **(perlu semak)**. Selepas enam minggu, bandingkan median peratus tontonan dan perkongsian per 1,000 capaian pada umur siaran yang sama, 72 jam. Jika tarikh amaran sudah luput, bingkaikan sebagai peristiwa bertarikh atau cari isu pengganti melalui [SOP isu semasa](../ISU-SEMASA-SOP.md).
+
+## Arahan produksi mulai reel kedua
+
+Buka dengan kesan mengejutkan daripada benda yang penonton Malaysia gunakan hari itu. Dalam tiga saat pertama, tunjuk apa yang berlaku walaupun bunyi dimatikan. Ikut satu objek atau aliran melalui 3–5 hentian. Kekalkan satu tanda lokasi semasa kamera masuk ke mekanisme tersembunyi. Kembali ke sudut pembukaan untuk tunjuk jawapannya.
+
+Gunakan [kajian 13 reel Mildly Elsewhere](../../research/mildly-elsewhere-13/KAJIAN.md) dan [panduan produksi](../../research/mildly-elsewhere-13/PANDUAN-PRODUKSI.md) dari skrip hingga QC. Pilih detik rujukan yang sepadan dengan aksi cerita asal. Tulis ayat BM bersama bukti yang muncul di skrin, rakam dengan suara Page, dan beri ruang untuk hasil ujian kelihatan. Selaraskan gerakan kamera, animasi sentuhan, cahaya 3D, bunyi dan frasa sari kata dengan tindakan sebenar. Uji tiga saat pertama tanpa suara pada saiz telefon dalam animatik dan eksport akhir. Kekalkan branding_v3 dan syarat video melebihi 60 saat.
+
+Apply the [five-Page camera direction and motion QC](../../research/mildly-elsewhere-13/ARAHAN-KAMERA.md) to beat timing, camera blocking, animation and export review.
+
+Untuk setiap reel baharu, lengkapkan skrip, setting dan storyboard penuh. Catat versi, penyemak dan keputusan QC hook senyap, sebab-akibat dan penutup sebelum menjana audio atau menjalankan render produksi.

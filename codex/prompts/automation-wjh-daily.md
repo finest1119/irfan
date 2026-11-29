@@ -13,3 +13,7 @@ Read `AGENTS.md`. Execute the Mac's **07:00 MYT WJH research, three-reel build, 
 
    Reopen the Graph queue record and verify the MYT date/time, IDs, Public audience, labelled finish and preferred cover. If a response is lost, reconcile the queue, published reels and receipts before any retry. Repair an existing ID as directed in `AGENTS.md`. Mac's separate comment automation owns engagement comments.
 7. Update `posting-log.md` with slot, status, IDs, style, voice and cover layout. Update accessible dashboard rows on transitions. Give the chief a short BM booking or block with the topic, date and QC result. At cutoff log in-flight checkpoints for Claude.
+
+Apply the [five-Page camera direction and motion QC](../../research/mildly-elsewhere-13/ARAHAN-KAMERA.md) to beat timing, camera blocking, animation and export review.
+
+Untuk setiap reel baharu, lengkapkan skrip, setting dan storyboard penuh. Catat versi, penyemak dan keputusan QC hook senyap, sebab-akibat dan penutup sebelum menjana audio atau menjalankan render produksi.
