@@ -1,0 +1,62 @@
+{
+ "probe": {
+  "duration": 80.3,
+  "width": 1080,
+  "height": 1920,
+  "fps": "30/1",
+  "vcodec": "h264",
+  "audio": "aac"
+ },
+ "probe_ok": true,
+ "flicker": {
+  "card": {
+   "overlay_spikes_unexpected": 0,
+   "overlay_unexpected_frames": [],
+   "overlay_aba": 0,
+   "overlay_aba_frames": [],
+   "final_aba": 177,
+   "base_aba": 232,
+   "overlay_caused_aba": 0,
+   "overlay_caused_aba_frames": [],
+   "base_px_flicker_max_pct": 11.6183,
+   "final_px_flicker_max_pct": 11.569
+  },
+  "caption": {
+   "overlay_spikes_unexpected": 0,
+   "overlay_unexpected_frames": [],
+   "overlay_aba": 0,
+   "overlay_aba_frames": [],
+   "final_aba": 151,
+   "base_aba": 183,
+   "overlay_caused_aba": 0,
+   "overlay_caused_aba_frames": [],
+   "base_px_flicker_max_pct": 10.5606,
+   "final_px_flicker_max_pct": 10.468
+  },
+  "mid": {
+   "overlay_spikes_unexpected": 0,
+   "overlay_unexpected_frames": [],
+   "overlay_aba": 0,
+   "overlay_aba_frames": [],
+   "final_aba": 211,
+   "base_aba": 278,
+   "overlay_caused_aba": 0,
+   "overlay_caused_aba_frames": [],
+   "base_px_flicker_max_pct": 10.0155,
+   "final_px_flicker_max_pct": 9.9884
+  },
+  "low": {
+   "overlay_spikes_unexpected": 0,
+   "overlay_unexpected_frames": [],
+   "overlay_aba": 0,
+   "overlay_aba_frames": [],
+   "final_aba": 167,
+   "base_aba": 244,
+   "overlay_caused_aba": 0,
+   "overlay_caused_aba_frames": [],
+   "base_px_flicker_max_pct": 13.0914,
+   "final_px_flicker_max_pct": 12.7395
+  }
+ },
+ "ok": true
+}
