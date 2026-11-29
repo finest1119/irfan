@@ -9,3 +9,8 @@ Verdict: FAIL (do not full-render).
 - f680 server (data_center): flat white roof + bare grass = bare plane; no server, no two clocks.
 - f1000 outro: still on the data-center roof (plan: backout starts late); should be back at the phone.
 Needed: phone screen UI (bars + spinner, resolves at end), crowd of phones near the cell, server-room interior (edge_server_room / dc interior) with the two clocks, hand at quality level; then re-preflight.
+
+# Preflight v3 (PASS) - 30 Nov
+New reusable kit page3/blender/ed_kit.py (opt-in via episode oneshot.kit; other episodes unchanged): phone screen UI (5 bars, spinner that resolves into the picture at outro +2.6 s), organic metaball hand with skin SSS (thumb on the glass, fingers on the edge), crowd of 34 glowing phones linked to the cell site (queue beat only), server room restyle (dark rack doors + status LEDs, dimmer hall, tray moved up) with a radio clock (teal, stops at server +5.6 s) and server clock (amber, keeps running). Hook has its own close camera (42 mm, 32 cm); server beat moved to edge_server_room; server spark off.
+Stills f40 / f200 / f400 / f700 / f1125 = preflight_v3.jpg. Remaining minor: upper part of the queue wide is open fields.
+EEVEE vs Cycles (eevee_vs_cycles.jpg: hook + server, Cycles | EEVEE): near-identical; EEVEE ~2 s/frame vs Cycles ~5-6 s -> full render in EEVEE.
