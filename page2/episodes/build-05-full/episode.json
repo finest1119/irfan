@@ -1,0 +1,540 @@
+{
+  "page": "self-made-engineer",
+  "pipeline": "oneshot",
+  "tts": {
+    "model": "gemini-3.8-flash-tts",
+    "fallback_model": "gemini-3.1-flash-tts-preview",
+    "voice": "Fenrir",
+    "pause_between_beats": 0.23,
+    "director_notes": ""
+  },
+  "render": {
+    "resolution": [
+      1080,
+      1920
+    ],
+    "fps": 30,
+    "engine": "cycles",
+    "profile": "fast",
+    "samples": 16
+  },
+  "style": {
+    "captions": "cutaway",
+    "caption_y_windows": [[38.8, 51.7, 0.49]]
+  },
+  "id": "build-05-full",
+  "keyword": "solar water heater",
+  "slug": "build-05-solar-water-heater",
+  "title": "Why is your shower cold when the roof is hot?",
+  "beats": [
+    {
+      "id": "roof",
+      "text": "Cold? Your roof collector is hot. So why is your shower cold? Raise the tank. Watch which way the water moves.",
+      "shot": {
+        "location": "mercer_solar_full",
+        "camera": [
+          {
+            "move": "travel",
+            "to": "shower",
+            "cue": 0,
+            "lead": 0,
+            "dur": 0.15,
+            "hold": {
+              "type": "orbit",
+              "deg_s": 0.4
+            }
+          },
+          {
+            "move": "travel",
+            "to": "riser",
+            "cue": 1.4,
+            "lead": 0,
+            "dur": 0.52,
+            "hold": {
+              "type": "orbit",
+              "deg_s": 0.4
+            }
+          },
+          {
+            "move": "travel",
+            "to": "hot",
+            "cue": 1.92,
+            "lead": 0,
+            "dur": 0.56,
+            "hold": {
+              "type": "orbit",
+              "deg_s": 0.4
+            }
+          },
+          {
+            "move": "travel",
+            "to": "lift",
+            "cue": 3.15,
+            "lead": 0,
+            "dur": 0.83,
+            "hold": {
+              "type": "orbit",
+              "deg_s": 0.4
+            }
+          },
+          {
+            "move": "travel",
+            "to": "inlet",
+            "cue": 6.8,
+            "lead": 0,
+            "dur": 1.05,
+            "hold": {
+              "type": "orbit",
+              "deg_s": 0.4
+            }
+          }
+        ],
+        "overlays": []
+      }
+    },
+    {
+      "id": "loop",
+      "text": "That orange pulse is the warm side. Water heats up inside the collector. It gets less dense and rises toward your tank. But trace the pipe back. Where does the cooler water go?",
+      "shot": {
+        "location": "mercer_solar_full",
+        "camera": [
+          {
+            "move": "travel",
+            "to": "inlet",
+            "cue": 0.01,
+            "dur": 1.0,
+            "lead": 0,
+            "hold": {
+              "type": "orbit",
+              "deg_s": 1.0
+            }
+          },
+          {
+            "move": "travel",
+            "to": "return_line",
+            "cue": 6.0,
+            "dur": 1.0,
+            "lead": 0,
+            "hold": {
+              "type": "orbit",
+              "deg_s": 1.0
+            }
+          }
+        ],
+        "overlays": []
+      }
+    },
+    {
+      "id": "kink",
+      "text": "You give it a return path from the bottom. Now the cooler water can sink back to the collector. Except right here. That sharp bend pinches the hose. Straighten it and watch the pulse make the whole trip.",
+      "shot": {
+        "location": "mercer_solar_full",
+        "camera": [
+          {
+            "move": "travel",
+            "to": "bend",
+            "cue": 0.01,
+            "dur": 1.0,
+            "lead": 0,
+            "hold": {
+              "type": "orbit",
+              "deg_s": 1.0
+            }
+          },
+          {
+            "move": "travel",
+            "to": "return_line",
+            "cue": 6.0,
+            "dur": 1.0,
+            "lead": 0,
+            "hold": {
+              "type": "orbit",
+              "deg_s": 1.0
+            }
+          }
+        ],
+        "overlays": []
+      }
+    },
+    {
+      "id": "wind",
+      "text": "Then the wind picks up. Your bare coil is sharing its heat with the breeze. You block the wind with a lid. Feel the problem? That solid lid blocks the sunlight too. The temperature starts falling.",
+      "shot": {
+        "location": "mercer_solar_full",
+        "camera": [
+          {
+            "move": "travel",
+            "to": "absorber",
+            "cue": 0.01,
+            "dur": 1.0,
+            "lead": 0,
+            "hold": {
+              "type": "orbit",
+              "deg_s": 1.0
+            }
+          },
+          {
+            "move": "travel",
+            "to": "lid",
+            "cue": 6.0,
+            "dur": 1.0,
+            "lead": 0,
+            "hold": {
+              "type": "orbit",
+              "deg_s": 1.0
+            }
+          }
+        ],
+        "overlays": []
+      }
+    },
+    {
+      "id": "glass",
+      "text": "So you switch to a clear cover. Sunlight reaches the dark absorber again, and the cover slows heat loss to the wind. But follow that long exposed pipe. You're losing some of your heat on the way to the tank.",
+      "shot": {
+        "location": "mercer_solar_full",
+        "camera": [
+          {
+            "move": "travel",
+            "to": "lid",
+            "cue": 0.01,
+            "dur": 1.0,
+            "lead": 0,
+            "hold": {
+              "type": "orbit",
+              "deg_s": 1.0
+            }
+          },
+          {
+            "move": "travel",
+            "to": "inlet",
+            "cue": 6.0,
+            "dur": 1.0,
+            "lead": 0,
+            "hold": {
+              "type": "orbit",
+              "deg_s": 1.0
+            }
+          }
+        ],
+        "overlays": []
+      }
+    },
+    {
+      "id": "wrap",
+      "text": "You wrap the exposed line. Now the warm water reaches storage with less heat lost along the way. But on a sunny afternoon that tank can get too hot for a shower. Look at the outlet before you touch it.",
+      "shot": {
+        "location": "mercer_solar_full",
+        "camera": [
+          {
+            "move": "travel",
+            "to": "inlet",
+            "cue": 0.01,
+            "dur": 1.0,
+            "lead": 0,
+            "hold": {
+              "type": "orbit",
+              "deg_s": 1.0
+            }
+          },
+          {
+            "move": "travel",
+            "to": "mixer",
+            "cue": 6.0,
+            "dur": 1.0,
+            "lead": 0,
+            "hold": {
+              "type": "orbit",
+              "deg_s": 1.0
+            }
+          }
+        ],
+        "overlays": []
+      }
+    },
+    {
+      "id": "test",
+      "text": "You mix in cold water at the outlet. Same showerhead, same test. Check the temperature first. Now your hand stays in the spray. Torque wants a turn. Would you save your sunshine for a shower or the kitchen sink?",
+      "shot": {
+        "location": "mercer_solar_full",
+        "camera": [
+          {
+            "move": "travel",
+            "to": "mixer",
+            "cue": 0.01,
+            "dur": 1.0,
+            "lead": 0,
+            "hold": {
+              "type": "orbit",
+              "deg_s": 1.0
+            }
+          },
+          {
+            "move": "travel",
+            "to": "shower",
+            "cue": 6.0,
+            "dur": 1.0,
+            "lead": 0,
+            "hold": {
+              "type": "orbit",
+              "deg_s": 1.0
+            }
+          }
+        ],
+        "overlays": []
+      }
+    }
+  ],
+  "oneshot": {
+    "world": "mercer_solar_full",
+    "min_hold_s": 0.25,
+    "hidden_joins": []
+  },
+  "anchors": {
+    "ridge_head": [
+      -5.2,
+      41,
+      16.05
+    ],
+    "ledge": [
+      -0.74,
+      -0.46,
+      0.07
+    ],
+    "dial_face": [
+      -0.54,
+      0.056,
+      1.41
+    ],
+    "nozzle_tip": [
+      -0.425,
+      -0.08,
+      1.286
+    ],
+    "bronze": [
+      -0.135,
+      -0.045,
+      1.418
+    ],
+    "chute": [
+      0.19,
+      -0.58,
+      0.7
+    ],
+    "dynamo": [
+      0.08,
+      0.405,
+      1.22
+    ],
+    "bulb": [
+      0.385,
+      0.258,
+      1.5
+    ],
+    "ridge": [
+      -3.0,
+      44.0,
+      20.24
+    ],
+    "pump": [
+      -2.22,
+      -0.3,
+      0.87
+    ],
+    "hose": [
+      -2.8200000000000003,
+      -0.27999999999999997,
+      0.62
+    ],
+    "valve": [
+      -2.54,
+      -0.3,
+      0.83
+    ],
+    "check": [
+      -2.0900000000000003,
+      -0.3,
+      0.81
+    ],
+    "elbow": [
+      -1.7600000000000002,
+      -0.3,
+      0.87
+    ],
+    "chamber": [
+      -1.8400000000000003,
+      -0.27,
+      1.06
+    ],
+    "outlet": [
+      -1.9700000000000002,
+      -0.15,
+      0.91
+    ],
+    "return": [
+      -2.52,
+      -0.52,
+      0.62
+    ],
+    "tank": [
+      -3.0,
+      44.0,
+      20.24
+    ],
+    "goose": [
+      -1.68,
+      -0.65,
+      0.46
+    ],
+    "yard": [
+      -1.24,
+      0,
+      1.14
+    ]
+  },
+  "spots": {
+    "roof": {
+      "pos": [
+        8.4,
+        -3.3,
+        6.35
+      ],
+      "look_at": [
+        6.95,
+        4,
+        3.91
+      ],
+      "lens": 36
+    },
+    "lift": {
+      "pos": [
+        10.85,
+        -0.35,
+        5.68
+      ],
+      "look_at": [
+        7.95,
+        4,
+        4.45
+      ],
+      "lens": 37
+    },
+    "inlet": {
+      "pos": [
+        8.7,
+        0.1,
+        5.72
+      ],
+      "look_at": [
+        7.25,
+        3.8,
+        4.4
+      ],
+      "lens": 38
+    },
+    "shower": {
+      "pos": [
+        9.13,
+        0.92,
+        1.92
+      ],
+      "look_at": [
+        8.18,
+        2.7,
+        1.47
+      ],
+      "lens": 33
+    },
+    "hot": {
+      "pos": [
+        6.58,
+        1.63,
+        4.97
+      ],
+      "look_at": [
+        6.3,
+        3.56,
+        3.82
+      ],
+      "lens": 38
+    },
+    "riser": {
+      "pos": [
+        8.78,
+        1.1,
+        3.05
+      ],
+      "look_at": [
+        8.13,
+        2.8,
+        2.95
+      ],
+      "lens": 32
+    },
+    "return_line": {
+      "pos": [
+        7.5,
+        0.7,
+        5.15
+      ],
+      "look_at": [
+        7.25,
+        3.43,
+        3.83
+      ],
+      "lens": 37
+    },
+    "bend": {
+      "pos": [
+        8.35,
+        1.9,
+        4.65
+      ],
+      "look_at": [
+        7.3,
+        3.35,
+        3.78
+      ],
+      "lens": 38
+    },
+    "absorber": {
+      "pos": [
+        6.0,
+        1.5,
+        5.95
+      ],
+      "look_at": [
+        6.18,
+        3.97,
+        3.69
+      ],
+      "lens": 35
+    },
+    "lid": {
+      "pos": [
+        6.3,
+        1.6,
+        5.4
+      ],
+      "look_at": [
+        6.15,
+        3.98,
+        3.9
+      ],
+      "lens": 35
+    },
+    "mixer": {
+      "pos": [
+        8.95,
+        0.98,
+        1.36
+      ],
+      "look_at": [
+        7.97,
+        2.7,
+        1.05
+      ],
+      "lens": 37
+    }
+  }
+}

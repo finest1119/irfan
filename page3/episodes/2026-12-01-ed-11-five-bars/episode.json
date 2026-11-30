@@ -80,6 +80,28 @@
       "text": "FULL BARS. STILL LOADING?",
       "cue": "spinning"
      }
+    ],
+    "camera": [
+     {
+      "move": "none",
+      "to": {
+       "pos": [
+        201.495,
+        148.4279,
+        1.4887
+       ],
+       "look_at": [
+        201.458,
+        148.706,
+        1.3303923048454134
+       ],
+       "lens": 42
+      },
+      "cue": 0,
+      "hold": {
+       "type": "drift"
+      }
+     }
     ]
    }
   },
@@ -138,7 +160,7 @@
    "shot": {
     "builder": "ed_oneshot",
     "params": {
-     "stop": "data_center",
+     "stop": "edge_server_room",
      "move": "travel",
      "spark": "amber"
     },
@@ -152,7 +174,7 @@
      {
       "type": "label",
       "text": "SERVER",
-      "anchor": "data_center",
+      "anchor": "edge_server_room",
       "cue": "work"
      },
      {
@@ -186,26 +208,14 @@
     ],
     "camera": [
      {
-      "move": "snap",
-      "to": "data_center__detail",
-      "dur": 0.3,
-      "cue": "enough",
-      "lead": 0.4,
-      "hold": {
-       "type": "drift"
-      },
-      "stop": "data_center__detail"
-     },
-     {
       "move": "backout",
       "to": "hand_phone",
-      "dur": 4.0,
-      "cue": "which",
-      "lead": 0.4,
+      "dur": 3.0,
+      "cue": 0,
+      "lead": 0.2,
       "hold": {
        "type": "drift"
-      },
-      "stop": "hand_phone"
+      }
      }
     ]
    }
@@ -237,7 +247,7 @@
    "hand_phone",
    "cell_tower",
    "suburb_wide",
-   "data_center",
+   "edge_server_room",
    "hand_phone"
   ],
   "moves": [
@@ -251,14 +261,14 @@
    "teal",
    "teal",
    "teal",
-   "amber",
+   "off",
    "teal"
   ],
   "move_durations_s": {
    "drift": 3.0,
    "travel": 1.5,
    "crane": 2.0,
-   "backout": 4.0
+   "backout": 3.0
   },
   "spark_colors": {
    "teal": "#00B3A4",
@@ -275,7 +285,29 @@
    null
   ],
   "sign_off": "Another one decoded.",
-  "anchors": "label anchor = stop id; Blender empty ANC_<stop> (WORLDS-SPEC.md)"
+  "anchors": "label anchor = stop id; Blender empty ANC_<stop> (WORLDS-SPEC.md)",
+  "kit": {
+   "phone_ui": {
+    "bars": 5,
+    "resolve": {
+     "beat": "outro",
+     "at_s": 4.5
+    }
+   },
+   "hand": true,
+   "clocks": {
+    "stop_beat": "server",
+    "stop_at_s": 5.6,
+    "until_beat": "outro",
+    "until_s": 1.2
+   },
+   "crowd": {
+    "beat": "queue",
+    "n": 34,
+    "radius": 150.0
+   }
+  },
+  "backout_settle_s": 6.4
  },
  "generated_by": "page3/tools/make_episode.py",
  "qc": {
