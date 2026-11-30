@@ -36,7 +36,7 @@ SECONDS = 84
 OUT = 'out_v5'
 TEXTURE_LIMIT = '2048'
 CYCLES_SPP = 48      # macro only (35 frames)
-EEVEE_SPP = 16       # Dell budget: 2 reels/day; confirm with a timed batch (REPORT.md)
+EEVEE_SPP = 8        # Dell budget (2 reels/day): 8 vs 16 spp crops matched; Mac 3.4 vs 5.7 s/frame (REPORT.md)
 EXTRA_SOURCES = [HERE / 'build_ed01_v3.py', QUALITY / 'assetlib.py', QUALITY / 'arrive.py', QUALITY / 'library.json']
 
 # Shot list. look/move: point or symbolic name; el = camera pitch down to the subject (deg); lens in mm on a 36 mm
