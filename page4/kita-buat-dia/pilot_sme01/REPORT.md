@@ -66,3 +66,17 @@ The command writes four 1080 × 1920 PNGs and a six-second 1080 × 1920 H.264 ho
 **CPU preview verification.** Adding `-- --preview` produced four 432 × 768 stills at up to 24 samples and a 216 × 384 hook at up to 8 samples in 360.4 seconds. All four PNGs passed integrity checks. All 144 distinct video frames decoded at 24 fps for exactly 6.000 seconds. Visual checks covered all four beats and six frames spanning the camera move. The jug stayed in frame throughout. Across the baked frames and seven half-frame checks, the largest palm or sole anchor error was 0.68 mm. SHA-256 matched the original build script and all 15 pre-existing media files. [Preview stills](out_v3/preview/) · [Watch the hook](out_v3/preview/hook_6s.mp4)
 
 **Remaining gap to Mildly Elsewhere.** The breakdown and foam use animated shapes. A fluid simulation could produce the finer spray and pulp turbulence, and a cloth simulation could capture smaller folds under load. The geometry checks cover visible contacts and the measured rider anchors. A full hidden-surface collision audit remains open. Final-resolution glass noise, temporal denoising and Metal performance still need the chief’s render.
+
+## Dell v4 preflight notes (30 Nov 2026, local, uncommitted)
+- **Fruit-settle limit:** On Windows, Bullet settles one chunk at z 0.263 m. The `settled_fruit()` upper limit was relaxed from .262 to .266 in build_sme01_v3.py (Chief OK). In the 1.50 s still the top chunk rests under the lid, with no hover or clipping.
+- **Chief review fixes:**
+  1. The close-up hand, sleeve and cuff from review/friction_drive.blend now use the rig's approved Bar v3 skin ("SuperHero_Male" material 0), "Indigo cotton twill" and "Rolled reverse denim" (build_sme01_v4.py).
+  2. The timber grain is straighter and subtler: wave scale 42, distortion 1.1, detail scale 1.4, colour mix .16, and roughness x 0.86–1.14 by grain band (build_sme01_v3.py timber_grain).
+  3. The landed melon wedge now lies flat with its seeded face up and rind toward the cook. The market sample is hidden from 44.9 to 48.03 s while the wedge is cut, then cut into four fan sectors, each with rind, pith and seeds (build_sme01_v4.py).
+- Re-check stills: out_v4/stills_fix1, stills_fix2 and stills_fix3.
+- **Chief review round 2 (local):**
+  1. A real cleaver: a 4 mm brushed-steel blade with a ground bevel and honed edge, a steel bolster, and a black handle with three brass rivets. Bar's hand path now rides the handle, not the blade spine.
+  2. The pour leaves the jug lip on a ballistic arc (0.08 m/s sideways), thinning toward the glass with a slight wobble. A pulsing ripple ring and hopping drops mark the landing. The jug and holding hand moved -0.111 m in x so the stream lands in the glass, clear of the garnish.
+  3. The wedge lies flat, red seeded face up, tip to the camera. The four cut pieces are thin sectors in a row.
+  4. The rind stripes are soft and irregular, running pole to pole (longitude sine with noise warp, eased ramp, light mottling) instead of a tight zigzag wave.
+- Round-2 re-check stills: out_v4/stills_fix4 and stills_fix5.

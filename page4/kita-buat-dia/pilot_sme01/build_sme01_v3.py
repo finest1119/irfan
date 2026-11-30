@@ -532,9 +532,10 @@ def timber_grain(material):
     # The plank cuts obliquely through the growth rings. Low-frequency runout bends the grain.
     wave=nodes.new("ShaderNodeTexWave")
     wave.wave_type,wave.rings_direction="RINGS","X"
-    wave.inputs["Scale"].default_value,wave.inputs["Distortion"].default_value=20.,8.
-    wave.inputs["Detail Scale"].default_value=.30
-    wave.inputs["Detail"].default_value=3.
+    # DELL-LOCAL (Chief review 30 Nov): straighter, subtler grain (was scale 20, distortion 8, detail scale .30).
+    wave.inputs["Scale"].default_value,wave.inputs["Distortion"].default_value=42.,1.1
+    wave.inputs["Detail Scale"].default_value=1.4
+    wave.inputs["Detail"].default_value=2.
     link(shifted.outputs[0],wave.inputs["Vector"])
     rings=nodes.new("ShaderNodeValToRGB")
     for e,c in zip(rings.color_ramp.elements,("6e4b34","bc956f")):
@@ -542,10 +543,19 @@ def timber_grain(material):
     rings.color_ramp.elements[0].position=.20
     link(wave.outputs[0],rings.inputs[0])
     grain=nodes.new("ShaderNodeMixRGB")
-    grain.inputs[0].default_value=.40
+    grain.inputs[0].default_value=.16
     link(bs.inputs["Base Color"].links[0].from_socket,grain.inputs[1])
     link(rings.outputs[0],grain.inputs[2])
     link(grain.outputs[0],bs.inputs["Base Color"])
+    # DELL-LOCAL: late-wood bands read slightly glossier than early wood (roughness x 0.86-1.14).
+    if bs.inputs["Roughness"].is_linked:
+        rvar=nodes.new("ShaderNodeMapRange")
+        rvar.inputs["To Min"].default_value,rvar.inputs["To Max"].default_value=.86,1.14
+        link(wave.outputs[0],rvar.inputs["Value"])
+        rmul=nodes.new("ShaderNodeMath"); rmul.operation="MULTIPLY"
+        link(bs.inputs["Roughness"].links[0].from_socket,rmul.inputs[0])
+        link(rvar.outputs[0],rmul.inputs[1])
+        link(rmul.outputs[0],bs.inputs["Roughness"])
     # Soft darkening and lower roughness around a previous glass ring on the serving shelf.
     local=nodes.new("ShaderNodeVectorMath")
     local.operation="SUBTRACT"
@@ -691,17 +701,39 @@ def palette():
     # Give each real rind long variegated bands with ragged edges.
     rind=mat("Striped melon rind","264832",rough=.4)
     tree=rind.node_tree
-    tex=tree.nodes.new("ShaderNodeTexCoord").outputs["Generated"]
-    wave=tree.nodes.new("ShaderNodeTexWave")
-    wave.inputs["Scale"].default_value=2.4
-    wave.inputs["Distortion"].default_value=7
-    wave.inputs["Detail Scale"].default_value=1.6
-    tree.links.new(tex,wave.inputs["Vector"])
-    ramp=tree.nodes.new("ShaderNodeValToRGB")
-    for elem,c in zip(ramp.color_ramp.elements,("274b35","82965a")):
-        elem.color=C.color(c)
-    tree.links.new(wave.outputs["Fac"],ramp.inputs[0])
-    tree.links.new(ramp.outputs[0],tree.nodes["Principled BSDF"].inputs["Base Color"])
+    # DELL-LOCAL (Chief review 30 Nov, round 2): soft, irregular dark stripes running pole to pole
+    # (by longitude around the melon's axis), replacing the tight zigzag wave (scale 2.4, distortion 7).
+    nd,ln=tree.nodes,tree.links.new
+    tex=nd.new("ShaderNodeTexCoord").outputs["Generated"]
+    centred=nd.new("ShaderNodeVectorMath"); centred.operation="SUBTRACT"
+    centred.inputs[1].default_value=(.5,.5,.5)
+    ln(tex,centred.inputs[0])
+    xyz=nd.new("ShaderNodeSeparateXYZ"); ln(centred.outputs[0],xyz.inputs[0])
+    lon=nd.new("ShaderNodeMath"); lon.operation="ARCTAN2"
+    ln(xyz.outputs["Y"],lon.inputs[0]); ln(xyz.outputs["X"],lon.inputs[1])
+    ragged=nd.new("ShaderNodeTexNoise")
+    ragged.inputs["Scale"].default_value,ragged.inputs["Detail"].default_value=3.2,4.
+    ln(tex,ragged.inputs["Vector"])
+    warp=nd.new("ShaderNodeMath"); warp.operation="MULTIPLY_ADD"
+    ln(ragged.outputs["Fac"],warp.inputs[0]); warp.inputs[1].default_value=1.6
+    ln(lon.outputs[0],warp.inputs[2])
+    stripes=nd.new("ShaderNodeMath"); stripes.operation="SINE"
+    count=nd.new("ShaderNodeMath"); count.operation="MULTIPLY"; count.inputs[1].default_value=8.
+    ln(warp.outputs[0],count.inputs[0]); ln(count.outputs[0],stripes.inputs[0])
+    ramp=nd.new("ShaderNodeValToRGB")
+    ramp.color_ramp.interpolation="EASE"
+    e0,e1=ramp.color_ramp.elements
+    e0.position,e1.position=.40,.62
+    e0.color,e1.color=C.color("1d3a24"),C.color("71904f")
+    remap=nd.new("ShaderNodeMapRange")
+    remap.inputs["From Min"].default_value,remap.inputs["From Max"].default_value=-1.,1.
+    ln(stripes.outputs[0],remap.inputs["Value"]); ln(remap.outputs[0],ramp.inputs[0])
+    # Gentle mottling inside the light bands keeps the skin from looking printed.
+    mott=nd.new("ShaderNodeTexNoise"); mott.inputs["Scale"].default_value=14.
+    ln(tex,mott.inputs["Vector"])
+    mix=nd.new("ShaderNodeMixRGB"); mix.blend_type="MULTIPLY"; mix.inputs[0].default_value=.22
+    ln(ramp.outputs[0],mix.inputs[1]); ln(mott.outputs["Color"],mix.inputs[2])
+    ln(mix.outputs[0],tree.nodes["Principled BSDF"].inputs["Base Color"])
     p["rind"]=rind
     p["water"]=mat("Condensed water","ffffff",rough=.018)
     w=p["water"].node_tree.nodes["Principled BSDF"]
@@ -1521,7 +1553,7 @@ def settled_fruit():
         for ob in bodies:
             pose=ob.evaluated_get(graph).matrix_world.copy()
             points=[pose.to_3x3() @ v.co for v in ob.data.vertices]
-            if not .035<pose.translation.z<.262:
+            if not .035<pose.translation.z<.266:  # DELL-LOCAL: was .262 (Windows Bullet settles 1 mm higher)
                 raise RuntimeError(f"Fruit outside the jug after settling: {pose.translation.z:.3f} m")
             placements.append((pose.translation,points,[tuple(poly.vertices) for poly in ob.data.polygons]))
     finally:
