@@ -1,0 +1,66 @@
+{
+  "id": "2026-12-01-ed-12-abs",
+  "page": "everyday_decoded",
+  "pipeline": "v2",
+  "keyword": "anti lock brakes",
+  "slug": "anti-lock-brakes",
+  "title": "Why Anti-Lock Brakes Give Back Wheel Speed",
+  "fb_caption": "Decoded: why would your brakes ever let go while you're still pressing the pedal?\nA locked, sliding tire gives you much less say over which way the car goes. Anti-lock brakes watch each wheel slow down, and when one heads toward lockup they briefly ease that brake so the tire turns again, then build pressure back up.\nKeep braking, keep steering. Did you know your brakes could do that on their own?",
+  "hashtags": ["#EverydayDecoded", "#HowItWorks", "#Explained", "#CarTips", "#DrivingSafety"],
+  "engagement_comment": "Ever felt that buzzing pulse in the brake pedal on a wet road? Tell us where it happened 👇",
+  "sources": [
+    "Bosch Mobility, Antilock braking system (ABS): wheel-speed sensors detect an imminent lock and the hydraulic unit reduces and rebuilds brake pressure so the vehicle stays steerable. https://www.bosch-mobility.com/en/solutions/braking-systems/antilock-braking-system/",
+    "Bendix ABS overview (NHTSA ODI document MC-10251133): wheel-speed sensors, ECU and modulator valves that hold, release and reapply brake pressure at a wheel. https://static.nhtsa.gov/odi/tsbs/2024/MC-10251133-0001.pdf"
+  ],
+  "fact_notes": "No fixed stopping-distance benefit claimed. Cycle count/frequency not stated. Release is per-wheel pressure reduction via the hydraulic modulator; the driver keeps pressing. Steering marker path is illustrative, not a test result.",
+  "style": {
+    "font_set": "montserrat",
+    "highlight_color": "#FFB000",
+    "twist_card": {"bg": "#FFB000", "fg": "#1B1F24"}
+  },
+  "tts": {"model": "gemini-3.8-flash-tts", "fallback_model": "gemini-3.1-flash-tts-preview", "voice": "Sadaltager", "director_notes": "", "pause_between_beats": 0.6},
+  "music": null,
+  "render": {
+    "resolution": [1080, 1920],
+    "fps": 30,
+    "samples": 48,
+    "parallel": 1,
+    "libs": ["ed_abs"],
+    "lib_dirs": ["page3/quality"]
+  },
+  "beats": [
+    {
+      "id": "hook",
+      "text": "That wheel just stopped. The car didn't.",
+      "shot": {"builder": "ed_abs", "params": {"view": "hook"},
+        "overlays": [{"type": "card", "text": "WHEEL STOPPED. CAR DIDN'T.", "at": 0.25}]}
+    },
+    {
+      "id": "locked",
+      "text": "When a tire slides locked across the road, turning it gives you much less control over which way the car goes.",
+      "shot": {"builder": "ed_abs", "params": {"view": "locked"},
+        "overlays": [{"type": "label", "text": "LOCKED = SLIDING", "cue": "locked"}]}
+    },
+    {
+      "id": "sensor",
+      "text": "An anti-lock braking system watches how the wheels slow down. If one is heading toward lockup, the controller can change the pressure at that brake.",
+      "shot": {"builder": "ed_abs", "params": {"view": "sensor"},
+        "overlays": [{"type": "label", "text": "WHEEL-SPEED SENSOR", "cue": "watches"},
+                     {"type": "chips", "text": "CONTROLLER", "cue": "controller"}]}
+    },
+    {
+      "id": "release",
+      "text": "Watch the surprising part. Your foot is still asking for braking, but for a moment the system eases that wheel's brake. The tire starts turning again.",
+      "shot": {"builder": "ed_abs", "params": {"view": "release"},
+        "overlays": [{"type": "card", "text": "TWIST", "style": "twist", "cue": "surprising"},
+                     {"type": "chips", "text": "PRESSURE EASES", "cue": "eases"}]}
+    },
+    {
+      "id": "outro",
+      "text": "Pressure can build again, and the cycle repeats as grip changes. The point is to keep braking while keeping steering available. Now watch the yellow mark on that same turn.",
+      "shot": {"builder": "ed_abs", "params": {"view": "outro"},
+        "overlays": [{"type": "card", "text": "KEEP BRAKING. KEEP STEERING.", "cue": "point"}]}
+    }
+  ],
+  "qc": {"duration_s": [25, 60]}
+}
