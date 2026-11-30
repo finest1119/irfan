@@ -1,0 +1,508 @@
+{
+  "engine": "eSpeak NG",
+  "voice": "ms+m3",
+  "google_project": null,
+  "env_file": null,
+  "duration": 83,
+  "script_sha256": "bfb98d843029e29b769733806343be9ee10e01c8ad76c1b63bcb438b2f3451ed",
+  "beats": [
+    {
+      "beat": 1,
+      "start": 0,
+      "end": 3,
+      "tempo": 0.9159
+    },
+    {
+      "beat": 2,
+      "start": 3,
+      "end": 14,
+      "tempo": 1.164
+    },
+    {
+      "beat": 3,
+      "start": 14,
+      "end": 23,
+      "tempo": 1.1489
+    },
+    {
+      "beat": 4,
+      "start": 23,
+      "end": 30,
+      "tempo": 1.0945
+    },
+    {
+      "beat": 5,
+      "start": 30,
+      "end": 41,
+      "tempo": 1.2005
+    },
+    {
+      "beat": 6,
+      "start": 41,
+      "end": 50,
+      "tempo": 1.295
+    },
+    {
+      "beat": 7,
+      "start": 50,
+      "end": 60,
+      "tempo": 1.2822
+    },
+    {
+      "beat": 8,
+      "start": 60,
+      "end": 71,
+      "tempo": 1.0376
+    },
+    {
+      "beat": 9,
+      "start": 71,
+      "end": 76,
+      "tempo": 1.225
+    },
+    {
+      "beat": 10,
+      "start": 76,
+      "end": 81,
+      "tempo": 0.7976
+    },
+    {
+      "beat": 11,
+      "start": 81,
+      "end": 83,
+      "tempo": 1.543
+    }
+  ],
+  "cards": [
+    {
+      "in": 0.1,
+      "out": 1.1444,
+      "text": "Kau dah kayuh."
+    },
+    {
+      "in": 1.1444,
+      "out": 1.8017,
+      "text": "Tembikai tu"
+    },
+    {
+      "in": 1.8017,
+      "out": 2.834,
+      "text": "tak bergerak pun."
+    },
+    {
+      "in": 3.1,
+      "out": 3.8096,
+      "text": "Pasar malam dah"
+    },
+    {
+      "in": 3.8096,
+      "out": 4.4703,
+      "text": "nak tutup."
+    },
+    {
+      "in": 4.4703,
+      "out": 5.9763,
+      "text": "Tembikai ada sebakul lagi."
+    },
+    {
+      "in": 5.9763,
+      "out": 6.9737,
+      "text": "Kau nak jual jus?"
+    },
+    {
+      "in": 6.9737,
+      "out": 7.7091,
+      "text": "Kat gerai Bar,"
+    },
+    {
+      "in": 7.7091,
+      "out": 8.85,
+      "text": "betis kau ganti motor."
+    },
+    {
+      "in": 8.85,
+      "out": 10.1035,
+      "text": "Tayar pusingkan penggelek,"
+    },
+    {
+      "in": 10.1035,
+      "out": 10.8234,
+      "text": "tali sawat bawa"
+    },
+    {
+      "in": 10.8234,
+      "out": 12.1679,
+      "text": "putaran sampai ke bilah."
+    },
+    {
+      "in": 12.1679,
+      "out": 13.0751,
+      "text": "Masa jag kosong,"
+    },
+    {
+      "in": 13.0751,
+      "out": 13.8624,
+      "text": "semuanya lancar."
+    },
+    {
+      "in": 14.1,
+      "out": 14.8859,
+      "text": "Tapi tengok kapur"
+    },
+    {
+      "in": 14.8859,
+      "out": 15.543,
+      "text": "putih tu."
+    },
+    {
+      "in": 15.543,
+      "out": 16.3847,
+      "text": "Tayar dah jalan,"
+    },
+    {
+      "in": 16.3847,
+      "out": 17.8766,
+      "text": "penggelek asyik tergelincir."
+    },
+    {
+      "in": 17.8766,
+      "out": 18.6679,
+      "text": "Jadi kau lap tayar"
+    },
+    {
+      "in": 18.6679,
+      "out": 19.5722,
+      "text": "sampai kering."
+    },
+    {
+      "in": 19.5722,
+      "out": 20.7543,
+      "text": "Isi jag sama banyak."
+    },
+    {
+      "in": 20.7543,
+      "out": 21.562,
+      "text": "Kayuh balik."
+    },
+    {
+      "in": 21.562,
+      "out": 22.3497,
+      "text": "Bunyi berdecit tu"
+    },
+    {
+      "in": 22.3497,
+      "out": 22.8495,
+      "text": "ada lagi."
+    },
+    {
+      "in": 23.1,
+      "out": 23.7615,
+      "text": "Jadi kau tukar"
+    },
+    {
+      "in": 23.7615,
+      "out": 24.6093,
+      "text": "penggelek licin tu"
+    },
+    {
+      "in": 24.6093,
+      "out": 26.0812,
+      "text": "dengan yang bersalut getah."
+    },
+    {
+      "in": 26.0812,
+      "out": 27.2388,
+      "text": "Cuba sekali lagi."
+    },
+    {
+      "in": 27.2388,
+      "out": 27.9368,
+      "text": "Haa, kali ni"
+    },
+    {
+      "in": 27.9368,
+      "out": 28.8504,
+      "text": "tanda pada penggelek"
+    },
+    {
+      "in": 28.8504,
+      "out": 29.8638,
+      "text": "pun bergerak lancar."
+    },
+    {
+      "in": 30.1,
+      "out": 30.8154,
+      "text": "Tapi tali sawat"
+    },
+    {
+      "in": 30.8154,
+      "out": 31.95,
+      "text": "pula melompat keluar."
+    },
+    {
+      "in": 31.95,
+      "out": 32.7813,
+      "text": "Kau letak pembaris"
+    },
+    {
+      "in": 32.7813,
+      "out": 34.0233,
+      "text": "merentasi dua takal tu."
+    },
+    {
+      "in": 34.0233,
+      "out": 35.3361,
+      "text": "Patutlah, satu senget."
+    },
+    {
+      "in": 35.3361,
+      "out": 36.5422,
+      "text": "Jadi kau luruskan takal,"
+    },
+    {
+      "in": 36.5422,
+      "out": 37.6543,
+      "text": "pasang balik sawat."
+    },
+    {
+      "in": 37.6543,
+      "out": 38.6272,
+      "text": "Tengok dari atas."
+    },
+    {
+      "in": 38.6272,
+      "out": 39.7992,
+      "text": "Satu pusingan, dua."
+    },
+    {
+      "in": 39.7992,
+      "out": 40.3698,
+      "text": "Sawat masih"
+    },
+    {
+      "in": 40.3698,
+      "out": 40.8678,
+      "text": "dalam alur."
+    },
+    {
+      "in": 41.1,
+      "out": 41.6907,
+      "text": "Tapi pedal kau"
+    },
+    {
+      "in": 41.6907,
+      "out": 42.5725,
+      "text": "tiba-tiba berat."
+    },
+    {
+      "in": 42.5725,
+      "out": 43.8027,
+      "text": "Seketul tembikai tersangkut"
+    },
+    {
+      "in": 43.8027,
+      "out": 44.5571,
+      "text": "antara bilah dengan"
+    },
+    {
+      "in": 44.5571,
+      "out": 45.2498,
+      "text": "dinding jag."
+    },
+    {
+      "in": 45.2498,
+      "out": 46.3294,
+      "text": "Jadi kau keluarkan buah,"
+    },
+    {
+      "in": 46.3294,
+      "out": 47.9209,
+      "text": "potong kecil, masukkan balik."
+    },
+    {
+      "in": 47.9209,
+      "out": 48.6939,
+      "text": "Kayuh semula."
+    },
+    {
+      "in": 48.6939,
+      "out": 49.4391,
+      "text": "Nampak buah turun"
+    },
+    {
+      "in": 49.4391,
+      "out": 49.8638,
+      "text": "ke tengah?"
+    },
+    {
+      "in": 50.1,
+      "out": 50.7207,
+      "text": "Tapi kenapa ada"
+    },
+    {
+      "in": 50.7207,
+      "out": 51.4717,
+      "text": "titik merah dekat"
+    },
+    {
+      "in": 51.4717,
+      "out": 52.1058,
+      "text": "apron Bar?"
+    },
+    {
+      "in": 52.1058,
+      "out": 53.0268,
+      "text": "Jus terpercik ikut"
+    },
+    {
+      "in": 53.0268,
+      "out": 53.8199,
+      "text": "celah penutup."
+    },
+    {
+      "in": 53.8199,
+      "out": 54.7932,
+      "text": "Getahnya terlipat."
+    },
+    {
+      "in": 54.7932,
+      "out": 55.8929,
+      "text": "Jadi kau betulkan getah,"
+    },
+    {
+      "in": 55.8929,
+      "out": 56.9574,
+      "text": "kunci balik penutup."
+    },
+    {
+      "in": 56.9574,
+      "out": 57.4254,
+      "text": "Kau lap dulu"
+    },
+    {
+      "in": 57.4254,
+      "out": 58.1889,
+      "text": "bibir jag tu."
+    },
+    {
+      "in": 58.1889,
+      "out": 58.8931,
+      "text": "Kayuh lagi."
+    },
+    {
+      "in": 58.8931,
+      "out": 59.8678,
+      "text": "Kali ni apron selamat."
+    },
+    {
+      "in": 60.1,
+      "out": 61.1215,
+      "text": "Tapi gelas kosong tu"
+    },
+    {
+      "in": 61.1215,
+      "out": 61.933,
+      "text": "pula berjalan ke"
+    },
+    {
+      "in": 61.933,
+      "out": 62.7368,
+      "text": "tepi meja."
+    },
+    {
+      "in": 62.7368,
+      "out": 63.6581,
+      "text": "Kau berhenti."
+    },
+    {
+      "in": 63.6581,
+      "out": 64.859,
+      "text": "Gelas pun berhenti."
+    },
+    {
+      "in": 64.859,
+      "out": 66.0387,
+      "text": "Tiap kali kau kayuh,"
+    },
+    {
+      "in": 66.0387,
+      "out": 67.4496,
+      "text": "meja lipat tu bergegar."
+    },
+    {
+      "in": 67.4496,
+      "out": 68.664,
+      "text": "Jadi kau pindahkan gelas"
+    },
+    {
+      "in": 68.664,
+      "out": 69.8812,
+      "text": "ke kaunter sebelah."
+    },
+    {
+      "in": 69.8812,
+      "out": 70.8513,
+      "text": "Yang ni duduk diam."
+    },
+    {
+      "in": 71.1,
+      "out": 71.9448,
+      "text": "Tahniah, kau baru"
+    },
+    {
+      "in": 71.9448,
+      "out": 72.7554,
+      "text": "kisar segelas jus"
+    },
+    {
+      "in": 72.7554,
+      "out": 73.7962,
+      "text": "guna kaki sendiri."
+    },
+    {
+      "in": 73.7962,
+      "out": 74.7121,
+      "text": "Tengok bakul tu."
+    },
+    {
+      "in": 74.7121,
+      "out": 75.8595,
+      "text": "Macam tak terusik pun."
+    },
+    {
+      "in": 76.1,
+      "out": 77.1569,
+      "text": "Dengar hujan atas"
+    },
+    {
+      "in": 77.1569,
+      "out": 78.0545,
+      "text": "zink tu?"
+    },
+    {
+      "in": 78.0545,
+      "out": 78.7817,
+      "text": "Lepas ni Bar"
+    },
+    {
+      "in": 78.7817,
+      "out": 79.915,
+      "text": "nak bagi bumbung"
+    },
+    {
+      "in": 79.915,
+      "out": 80.8355,
+      "text": "main kompang."
+    },
+    {
+      "in": 81.1,
+      "out": 81.8881,
+      "text": "Sekarang, siapa nak"
+    },
+    {
+      "in": 81.8881,
+      "out": 82.8732,
+      "text": "kayuh untuk gelas kedua?"
+    }
+  ]
+}

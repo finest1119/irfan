@@ -1,0 +1,140 @@
+{
+  "bingkai_potong": 433,
+  "babak": [
+    {
+      "tajuk": "Titik sentuhan",
+      "frasa": [
+        "Perhatikan tempat tayar",
+        "menyentuh penggelek.",
+        "Bila kedua-duanya mencengkam",
+        "tanpa tergelincir,",
+        "permukaan yang bersentuhan",
+        "bergerak sama laju.",
+        "Cuba ikut tanda putih tu.",
+        "Roda dan penggelek",
+        "berpusing dalam arah bertentangan,",
+        "tapi kedua-dua permukaan",
+        "bergerak sehala di tempat sentuhan."
+      ],
+      "sumber": "https://openstax.org/books/physics/pages/6-1-angle-of-rotation-and-angular-velocity",
+      "saat": 17,
+      "gain_db": 3,
+      "masa_frasa": [
+        [
+          0.0,
+          1.22
+        ],
+        [
+          1.22,
+          2.14
+        ],
+        [
+          2.48,
+          3.96
+        ],
+        [
+          3.96,
+          4.84
+        ],
+        [
+          4.96,
+          6.3
+        ],
+        [
+          6.3,
+          7.56
+        ],
+        [
+          8.02,
+          9.34
+        ],
+        [
+          9.68,
+          10.7
+        ],
+        [
+          10.7,
+          12.28
+        ],
+        [
+          12.62,
+          13.86
+        ],
+        [
+          13.86,
+          15.66
+        ]
+      ]
+    },
+    {
+      "tajuk": "Kira putaran",
+      "frasa": [
+        "Sekarang kira pusingannya.",
+        "Lilit penggelek Bar",
+        "jauh lebih pendek",
+        "daripada lilit tayar.",
+        "Untuk menempuh jarak",
+        "yang sama pada permukaan,",
+        "penggelek perlu berpusing",
+        "lebih banyak kali.",
+        "Dalam model Bar,",
+        "satu pusingan tayar",
+        "bersamaan hampir enam pusingan penggelek",
+        "kalau tiada gelinciran."
+      ],
+      "sumber": "https://openstax.org/books/university-physics-volume-1/pages/10-1-rotational-variables",
+      "saat": 19,
+      "gain_db": 3,
+      "masa_frasa": [
+        [
+          0.0,
+          1.76
+        ],
+        [
+          2.2,
+          3.28
+        ],
+        [
+          3.28,
+          4.48
+        ],
+        [
+          4.48,
+          5.58
+        ],
+        [
+          5.82,
+          6.94
+        ],
+        [
+          6.94,
+          8.4
+        ],
+        [
+          8.64,
+          9.84
+        ],
+        [
+          9.84,
+          10.98
+        ],
+        [
+          11.44,
+          12.36
+        ],
+        [
+          12.62,
+          13.72
+        ],
+        [
+          13.72,
+          16.12
+        ],
+        [
+          16.18,
+          17.46
+        ]
+      ]
+    }
+  ]
+}

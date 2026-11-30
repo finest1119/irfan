@@ -1,0 +1,430 @@
+{
+  "engine": "gemini-3.8-flash-tts",
+  "voice": "Sadaltager",
+  "google_project": "di-belakang-tabir",
+  "env_file": null,
+  "duration": 84,
+  "script_sha256": "08cdede5fe7375ef3b6ac466d5ca0675ac0654f1a619f11a8db8bf037f7e9b54",
+  "beats": [
+    {
+      "source_project": "Gemini CLI Free (configured Keychain credential; project ID unverified)",
+      "beat": 1,
+      "start": 0,
+      "end": 3,
+      "tempo": 1.0649
+    },
+    {
+      "source_project": "Gemini CLI Free (configured Keychain credential; project ID unverified)",
+      "beat": 2,
+      "start": 3,
+      "end": 14,
+      "tempo": 1.2611
+    },
+    {
+      "source_project": "di-belakang-tabir",
+      "beat": 3,
+      "start": 14,
+      "end": 27,
+      "tempo": 1.1648
+    },
+    {
+      "source_project": "di-belakang-tabir",
+      "beat": 4,
+      "start": 27,
+      "end": 38,
+      "tempo": 1.0562
+    },
+    {
+      "source_project": "di-belakang-tabir",
+      "beat": 5,
+      "start": 38,
+      "end": 48,
+      "tempo": 1.1507
+    },
+    {
+      "source_project": "di-belakang-tabir",
+      "beat": 6,
+      "start": 48,
+      "end": 58,
+      "tempo": 1.0894
+    },
+    {
+      "source_project": "di-belakang-tabir",
+      "beat": 7,
+      "start": 58,
+      "end": 67,
+      "tempo": 1.1814
+    },
+    {
+      "source_project": "di-belakang-tabir",
+      "beat": 8,
+      "start": 67,
+      "end": 78,
+      "tempo": 0.9907
+    },
+    {
+      "source_project": "di-belakang-tabir",
+      "beat": 9,
+      "start": 78,
+      "end": 84,
+      "tempo": 1.1738
+    }
+  ],
+  "cards": [
+    {
+      "in": 0.1,
+      "out": 1.3771,
+      "text": "Hujan dah berhenti."
+    },
+    {
+      "in": 1.3771,
+      "out": 2.8485,
+      "text": "Kenapa air masih keluar?"
+    },
+    {
+      "in": 3.1,
+      "out": 3.8856,
+      "text": "Cuba undur sekejap"
+    },
+    {
+      "in": 3.8856,
+      "out": 5.4239,
+      "text": "ke masa hujan tadi."
+    },
+    {
+      "in": 5.4239,
+      "out": 6.3912,
+      "text": "Air dari bumbung ni"
+    },
+    {
+      "in": 6.3912,
+      "out": 7.5806,
+      "text": "turun ke longkang."
+    },
+    {
+      "in": 7.5806,
+      "out": 8.7225,
+      "text": "Dari bumbung sebelah"
+    },
+    {
+      "in": 8.7225,
+      "out": 9.9119,
+      "text": "pun sama."
+    },
+    {
+      "in": 9.9119,
+      "out": 10.911,
+      "text": "Di hujung jalan,"
+    },
+    {
+      "in": 10.911,
+      "out": 12.0528,
+      "text": "air dari satu deret"
+    },
+    {
+      "in": 12.0528,
+      "out": 13.8612,
+      "text": "rumah sampai hampir serentak."
+    },
+    {
+      "in": 14.1,
+      "out": 14.9413,
+      "text": "Kalau besarkan longkang"
+    },
+    {
+      "in": 14.9413,
+      "out": 16.7271,
+      "text": "depan rumah, selesai ke?"
+    },
+    {
+      "in": 16.7271,
+      "out": 17.4654,
+      "text": "Air memang cepat"
+    },
+    {
+      "in": 17.4654,
+      "out": 18.5471,
+      "text": "lepas depan rumah."
+    },
+    {
+      "in": 18.5471,
+      "out": 19.852,
+      "text": "Tapi dekat simpang tadi,"
+    },
+    {
+      "in": 19.852,
+      "out": 21.5004,
+      "text": "paras masih naik mendadak."
+    },
+    {
+      "in": 21.5004,
+      "out": 21.9983,
+      "text": "Tengok bila air"
+    },
+    {
+      "in": 21.9983,
+      "out": 23.2861,
+      "text": "dialihkan ke kolam ni."
+    },
+    {
+      "in": 23.2861,
+      "out": 24.5739,
+      "text": "Air masuk deras."
+    },
+    {
+      "in": 24.5739,
+      "out": 25.4667,
+      "text": "Paip kecil di hujung"
+    },
+    {
+      "in": 25.4667,
+      "out": 26.8637,
+      "text": "cuma lepaskan sebahagian."
+    },
+    {
+      "in": 27.1,
+      "out": 29.0504,
+      "text": "Baki air berkumpul."
+    },
+    {
+      "in": 29.0504,
+      "out": 30.3002,
+      "text": "Bayangkan kalau bukaan tu"
+    },
+    {
+      "in": 30.3002,
+      "out": 31.7204,
+      "text": "tinggi di dinding."
+    },
+    {
+      "in": 31.7204,
+      "out": 32.743,
+      "text": "Bila paras jatuh"
+    },
+    {
+      "in": 32.743,
+      "out": 33.917,
+      "text": "bawah mulut paip,"
+    },
+    {
+      "in": 33.917,
+      "out": 35.5456,
+      "text": "air selebihnya terperangkap."
+    },
+    {
+      "in": 35.5456,
+      "out": 36.4545,
+      "text": "Sebab tu mulut paip"
+    },
+    {
+      "in": 36.4545,
+      "out": 36.909,
+      "text": "di kolam ni"
+    },
+    {
+      "in": 36.909,
+      "out": 37.8642,
+      "text": "dekat dengan dasar."
+    },
+    {
+      "in": 38.1,
+      "out": 38.8126,
+      "text": "Tapi air bawa"
+    },
+    {
+      "in": 38.8126,
+      "out": 39.838,
+      "text": "daun sekali."
+    },
+    {
+      "in": 39.838,
+      "out": 40.8461,
+      "text": "Segumpal daun boleh"
+    },
+    {
+      "in": 40.8461,
+      "out": 42.7579,
+      "text": "tutup bukaan kecil tu."
+    },
+    {
+      "in": 42.7579,
+      "out": 43.8007,
+      "text": "Nampak jeriji lebar"
+    },
+    {
+      "in": 43.8007,
+      "out": 44.7393,
+      "text": "dekat depannya?"
+    },
+    {
+      "in": 44.7393,
+      "out": 46.3209,
+      "text": "Daun tersangkut di situ."
+    },
+    {
+      "in": 46.3209,
+      "out": 46.9292,
+      "text": "Air masih boleh"
+    },
+    {
+      "in": 46.9292,
+      "out": 47.8538,
+      "text": "lalu di celah lain."
+    },
+    {
+      "in": 48.1,
+      "out": 49.7891,
+      "text": "Kalau hujan terlalu lebat,"
+    },
+    {
+      "in": 49.7891,
+      "out": 50.6336,
+      "text": "air boleh naik"
+    },
+    {
+      "in": 50.6336,
+      "out": 52.3227,
+      "text": "sampai kolam hampir penuh."
+    },
+    {
+      "in": 52.3227,
+      "out": 53.1489,
+      "text": "Tengok lekuk dekat"
+    },
+    {
+      "in": 53.1489,
+      "out": 54.4157,
+      "text": "bahagian atas tu."
+    },
+    {
+      "in": 54.4157,
+      "out": 55.811,
+      "text": "Bila air sampai situ,"
+    },
+    {
+      "in": 55.811,
+      "out": 56.8759,
+      "text": "lebihan air melimpah"
+    },
+    {
+      "in": 56.8759,
+      "out": 57.8629,
+      "text": "ikut laluan khas."
+    },
+    {
+      "in": 58.1,
+      "out": 59.302,
+      "text": "Di hujung laluan,"
+    },
+    {
+      "in": 59.302,
+      "out": 60.4363,
+      "text": "air yang jatuh deras"
+    },
+    {
+      "in": 60.4363,
+      "out": 61.7229,
+      "text": "boleh mengorek tanah."
+    },
+    {
+      "in": 61.7229,
+      "out": 62.3493,
+      "text": "Sebab tu ada"
+    },
+    {
+      "in": 62.3493,
+      "out": 63.7206,
+      "text": "hamparan batu kasar."
+    },
+    {
+      "in": 63.7206,
+      "out": 65.3628,
+      "text": "Air berpecah antara batu."
+    },
+    {
+      "in": 65.3628,
+      "out": 66.1415,
+      "text": "Tanah di bawahnya"
+    },
+    {
+      "in": 66.1415,
+      "out": 66.8578,
+      "text": "pun terlindung."
+    },
+    {
+      "in": 67.1,
+      "out": 67.8267,
+      "text": "Sekarang tengok balik"
+    },
+    {
+      "in": 67.8267,
+      "out": 68.6342,
+      "text": "paip tadi."
+    },
+    {
+      "in": 68.6342,
+      "out": 69.7647,
+      "text": "Nampak jalur basah"
+    },
+    {
+      "in": 69.7647,
+      "out": 70.9154,
+      "text": "atas paras air?"
+    },
+    {
+      "in": 70.9154,
+      "out": 72.4294,
+      "text": "Kolam dah mula surut."
+    },
+    {
+      "in": 72.4294,
+      "out": 73.3581,
+      "text": "Air ni jatuh masa"
+    },
+    {
+      "in": 73.3581,
+      "out": 74.2261,
+      "text": "hujan tadi."
+    },
+    {
+      "in": 74.2261,
+      "out": 75.8209,
+      "text": "Kolam tahan sekejap,"
+    },
+    {
+      "in": 75.8209,
+      "out": 76.6688,
+      "text": "jadi air sampai"
+    },
+    {
+      "in": 76.6688,
+      "out": 77.843,
+      "text": "ke hilir beransur-ansur."
+    },
+    {
+      "in": 78.1,
+      "out": 79.3098,
+      "text": "Dekat taman anda,"
+    },
+    {
+      "in": 79.3098,
+      "out": 80.1958,
+      "text": "lepas hujan mana"
+    },
+    {
+      "in": 80.1958,
+      "out": 81.4908,
+      "text": "surut dulu, longkang"
+    },
+    {
+      "in": 81.4908,
+      "out": 83.0243,
+      "text": "tepi jalan atau kolam?"
+    },
+    {
+      "in": 83.0243,
+      "out": 83.8597,
+      "text": "Cerita kat komen."
+    }
+  ]
+}

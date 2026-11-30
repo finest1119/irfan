@@ -1,0 +1,125 @@
+{
+  "bingkai_potong": 447,
+  "babak": [
+    {
+      "tajuk": "Tinggi air di atas bukaan",
+      "frasa": [
+        "Cuba tengok bukaan paip ni.",
+        "Berapa tinggi paras air",
+        "di atas bukaan tu?",
+        "Masa kolam penuh,",
+        "air keluar lebih laju.",
+        "Bila paras kolam turun,",
+        "beza tinggi itu mengecil.",
+        "Di hujung paip yang sama,",
+        "pancutan air jatuh",
+        "semakin dekat."
+      ],
+      "sumber": "https://openstax.org/books/college-physics/pages/12-3-the-most-general-applications-of-bernoullis-equation",
+      "saat": 16,
+      "gain_db": 3,
+      "masa_frasa": [
+        [
+          0.0,
+          1.46
+        ],
+        [
+          1.8,
+          3.32
+        ],
+        [
+          3.32,
+          4.4
+        ],
+        [
+          4.96,
+          6.06
+        ],
+        [
+          6.36,
+          7.56
+        ],
+        [
+          8.02,
+          9.6
+        ],
+        [
+          9.68,
+          10.9
+        ],
+        [
+          11.34,
+          12.56
+        ],
+        [
+          12.94,
+          14.06
+        ],
+        [
+          14.06,
+          14.72
+        ]
+      ]
+    },
+    {
+      "tajuk": "Puncak aliran",
+      "frasa": [
+        "Sekarang ikut dua garis ni.",
+        "Garis pertama tunjuk",
+        "air yang masuk.",
+        "Garis kedua tunjuk",
+        "air yang keluar.",
+        "Puncaknya lebih rendah",
+        "dan datang kemudian.",
+        "Jadi longkang di hilir",
+        "menerima air secara beransur-ansur,",
+        "walaupun hujan tadi lebat."
+      ],
+      "sumber": "https://www.pub.gov.sg/Public/KeyInitiatives/Flood-Resilience/Stormwater-Management",
+      "saat": 16,
+      "gain_db": 2.5,
+      "masa_frasa": [
+        [
+          0.0,
+          1.86
+        ],
+        [
+          2.3,
+          3.46
+        ],
+        [
+          3.46,
+          4.14
+        ],
+        [
+          4.42,
+          5.62
+        ],
+        [
+          5.62,
+          6.54
+        ],
+        [
+          7.08,
+          8.24
+        ],
+        [
+          8.24,
+          9.48
+        ],
+        [
+          9.88,
+          11.04
+        ],
+        [
+          11.04,
+          12.72
+        ],
+        [
+          12.94,
+          14.48
+        ]
+      ]
+    }
+  ]
+}
