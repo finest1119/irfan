@@ -188,3 +188,22 @@ Outputs: `page4/di-belakang-tabir/pilot_ed01/ab_v5/`.
 - **Not done:**
   - Preview, lookgate and the timed batch: three WJH `render_episode_v2` jobs held the GPU from 00:00 to at least 02:15.
   - No commit or push: the repo is public and needs Irfan's own go-ahead.
+
+## KBD SME-01 · v5 master builder (30 Nov 20:40 – 1 Dec 2026 MYT, Opus 5.5)
+
+- **Files:** `page4/kita-buat-dia/pilot_sme01/build_sme01_v5.py` (builder) and `verify_v5.py` (Mac checks).
+- **Approach:** v4's scene is built in memory, then upgraded. v3, v4 and the shared modules are not edited. Dell's DELL-LOCAL fixes (commit 1ad2a45) come in through v3/v4 as they are.
+- **Recorder:** v4's `keys()` and `visible()` are swapped for a recorder. Every hide_render group (115) is remapped to an arrival, and a group with no mapping prints a warning. None were left unmapped.
+- **Shared-file change:** `page4/assemble_v4.py`. DBT's opt-in `--v5` flag now also selects `build_sme01_v5.py` / `out_v5` for KBD. The default is still v4.
+- **Results:**
+  - check_pops, all 1,992 frames: PASS, 0 flagged (v4: 115).
+  - Probe camera clearance, every 2nd frame at 0.12 m: 0 hits (13 before the lid-park and camera-detour fixes).
+  - Probe run_all, every 48th frame: floating 88 and 141 interpenetrating pairs (v4: 90 / 147). The only new item is an awning brace touching the canvas, which the wider lenses bring into frame.
+- **Lessons (for other builders):**
+  1. Objects made with cutlib `sphere()` carry their size in object scale. A scale envelope must multiply that scale. Keying (1,1,1) turned the rain and juice drops into metre-wide spheres.
+  2. check_pops measures **local** bounding boxes. A Q_Clip cut along an oblique axis leaves a thin slab with a large local box, so it reads as a pop. Snap the section axis to the part's nearest local axis.
+  3. With collapse-only sections, small parts vanish within one frame. Give each part its own collapse window of ≥10 frames, timed by when the global sweep reaches it.
+  4. v4 placed parts relative to their parent (e.g. the roller's local offsets). Once the drive is re-integrated, the stop angle changes and those offsets rotate. Solve the path in world space and convert to the parent frame.
+  5. EEVEE raytraced refraction hides objects inside clear glass. For readable jugs, use a transparent BSDF with a Fresnel-mixed gloss.
+  6. AgX desaturates highlights, so close skin under a nearby strip light reads pale. This was fixed with light linking that excludes the insert hand from that light.
+  7. `bpy.context.window.scene` can be left on v3's Bullet settling scene. Reset it before calling any in-view or depsgraph helper.
