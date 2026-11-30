@@ -24,7 +24,7 @@ For every new reel on all five Pages, finish the script and full scene plan firs
 
 ## Facebook reel duration
 
-Measure both final picture streams. ED uses story-led duration, including sub-minute reels. WJH, SME, DBT and KBD keep their existing house requirement above 60 seconds and their Page-specific targets.
+Measure both final picture streams. **House rule (Irfan, 30 Nov 2026): every reel on every Page (WJH, SME, ED, DBT, KBD) is 40–150 s.** Within that range duration follows the story and the Page targets.
 
 ## Quality checklist (brief Codex/agents with this; QC against it)
 1. **Geometry:** bevels on hard edges, real thickness, no floating or interpenetrating parts, and secondary detail where the camera looks (screws, seams, welds, cables, labels, grime).

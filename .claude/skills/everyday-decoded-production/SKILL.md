@@ -19,7 +19,7 @@ Irfan reviewed the whole slate on 29 November. Choose a recognizable situation w
 
 **Optional form for a mechanism with several interdependent parts.** Start with a familiar action whose effect reads on mute. Show a simple working model. Let its movement expose what it still cannot do. Introduce the next part when the viewer has a reason to want it, show where it connects, then replay the same movement with the part engaged. End wide enough to see how the complete system produces the opening effect. Choose this form when two or more successive additions explain the mechanism. Select it by topic across daily production, with no daily quota. See the [timed engine reference and ED example](../../../research/mildly-elsewhere-13/PANDUAN-PRODUKSI.md#rujukan-tambahan-ed).
 
-Duration follows the story. A mechanism may take 25–30 seconds; a chain of consequences may run beyond a minute. ED has no 60-second minimum or fixed 75–90-second target. Use original subjects and explanations while learning the script, camera, editing, voice, animation and render techniques from all 13 references.
+Duration follows the story within the house range of **40–150 s** (Irfan, 30 Nov 2026). A single mechanism reveal still needs at least 40 s, so add a setup or a consequence beat; a chain of consequences may run beyond a minute. ED has no fixed 75–90-second target. Use original subjects and explanations while learning the script, camera, editing, voice, animation and render techniques from all 13 references.
 
 ## From research to the animatic
 
