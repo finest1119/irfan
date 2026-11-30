@@ -7,6 +7,8 @@ Usage:
   ... --thumb <image.jpg>   custom cover; without it "<keyword> thumb.jpg" next to "<keyword> fb.mp4" is used if present.
   Cover = POST /{video-id}/thumbnails (multipart source + is_preferred=true) after the reel is created; a failure only
   warns (the reel stays scheduled). For reels already scheduled: tools/fb_set_thumbnail.py <video_id> <image>.
+  ... --chunk-mb <N>        opt-in resumable upload in N MB pieces (Offset/File_size headers, 6 retries per piece).
+  Use it when rupload cuts the single-shot POST (ssl EOF / URLError on "upload:"); default stays one request.
 
 Time is Malaysia time (UTC+8) unless SCHEDULE_TZ is set (e.g. America/New_York for the Self-Made
 Engineer laptop; Windows needs `pip install tzdata`), see pipeline/platform_cfg.py. Caption = "## Facebook caption" section of post.md (caption + hashtags).
@@ -124,20 +126,50 @@ def label(video_id, wait=600):
     return None, {"ERR": "no post_id"}
 
 
-def main(video, post_md, when, thumb=None):
+def upload_chunked(vid, video, size, chunk_mb, tries=6, gap=5):
+    """Resumable rupload: POST each piece with Offset = bytes already sent. A piece that fails is resent at the
+    same offset. Returns the last JSON reply (success once the final piece lands)."""
+    url = "https://rupload.facebook.com/video-upload/%s/%s" % (V, vid)
+    step, off, last = int(chunk_mb * 1_000_000), 0, None
+    with open(video, "rb") as fh:
+        while off < size:
+            fh.seek(off)
+            piece = fh.read(step)
+            for t in range(tries):
+                req = urllib.request.Request(url, data=piece, method="POST", headers={
+                    "Authorization": "OAuth " + TOKEN, "Offset": str(off), "File_size": str(size)})
+                try:
+                    last = json.load(urllib.request.urlopen(req, timeout=180))
+                    break
+                except urllib.error.HTTPError as e:
+                    print("  piece @%d HTTP %s %s" % (off, e.code, e.read()[:200]))
+                except Exception as e:
+                    print("  piece @%d retry %d: %s" % (off, t + 1, type(e).__name__))
+                time.sleep(gap * (t + 1))
+            else:
+                sys.exit("upload failed at offset %d of %d" % (off, size))
+            off += len(piece)
+    print("  chunked upload: %d bytes in %d MB pieces" % (size, chunk_mb))
+    return last
+
+
+def main(video, post_md, when, thumb=None, chunk_mb=0):
     size = os.path.getsize(video)
     desc = caption(post_md)
     st = call("POST", PAGE + "/video_reels", upload_phase="start")
     if "video_id" not in st:
         sys.exit("start failed: %s" % st)
     vid = st["video_id"]
-    up = urllib.request.Request("https://rupload.facebook.com/video-upload/%s/%s" % (V, vid),
-                                data=open(video, "rb").read(), method="POST",
-                                headers={"Authorization": "OAuth " + TOKEN, "offset": "0", "file_size": str(size)})
-    try:
-        print("upload:", json.load(urllib.request.urlopen(up)))
-    except urllib.error.HTTPError as e:
-        sys.exit("upload failed: %s %s" % (e.code, e.read()[:300]))
+    if chunk_mb:
+        print("upload:", upload_chunked(vid, video, size, chunk_mb))
+    else:
+        up = urllib.request.Request("https://rupload.facebook.com/video-upload/%s/%s" % (V, vid),
+                                    data=open(video, "rb").read(), method="POST",
+                                    headers={"Authorization": "OAuth " + TOKEN, "offset": "0", "file_size": str(size)})
+        try:
+            print("upload:", json.load(urllib.request.urlopen(up)))
+        except urllib.error.HTTPError as e:
+            sys.exit("upload failed: %s %s" % (e.code, e.read()[:300]))
     fin = dict(upload_phase="finish", video_id=vid, description=desc)
     if when == "now":
         fin["video_state"] = "PUBLISHED"
@@ -177,7 +209,12 @@ if __name__ == "__main__":
         del a[i:i + 2]
         if not os.path.exists(th):
             sys.exit("--thumb file not found: %s" % th)
+    cm = 0
+    if "--chunk-mb" in a:
+        i = a.index("--chunk-mb")
+        cm = float(a[i + 1])
+        del a[i:i + 2]
     if a[0] == "--label":
         label(a[1])
     else:
-        main(a[0], a[1], " ".join(a[2:]), th)
+        main(a[0], a[1], " ".join(a[2:]), th, cm)
