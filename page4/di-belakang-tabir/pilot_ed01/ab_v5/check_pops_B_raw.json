@@ -1,0 +1,355 @@
+{
+  "scene": "Scene",
+  "frames": [
+    1837,
+    2016
+  ],
+  "objects_checked": 1333,
+  "whitelist_frames": [],
+  "whitelist_objects": [],
+  "pass": false,
+  "flagged": {
+    "Catchlight in outlet runoff": [
+      {
+        "frame": 1875,
+        "kind": "teleport",
+        "detail": "0.854 m in one frame",
+        "size": 0.041
+      },
+      {
+        "frame": 1938,
+        "kind": "teleport",
+        "detail": "0.859 m in one frame",
+        "size": 0.041
+      },
+      {
+        "frame": 2000,
+        "kind": "teleport",
+        "detail": "0.854 m in one frame",
+        "size": 0.041
+      }
+    ],
+    "Catchlight in outlet runoff.001": [
+      {
+        "frame": 1872,
+        "kind": "teleport",
+        "detail": "0.859 m in one frame",
+        "size": 0.041
+      },
+      {
+        "frame": 1935,
+        "kind": "teleport",
+        "detail": "0.865 m in one frame",
+        "size": 0.041
+      },
+      {
+        "frame": 1997,
+        "kind": "teleport",
+        "detail": "0.859 m in one frame",
+        "size": 0.041
+      }
+    ],
+    "Catchlight in outlet runoff.002": [
+      {
+        "frame": 1869,
+        "kind": "teleport",
+        "detail": "0.864 m in one frame",
+        "size": 0.041
+      },
+      {
+        "frame": 1931,
+        "kind": "teleport",
+        "detail": "0.859 m in one frame",
+        "size": 0.041
+      },
+      {
+        "frame": 1994,
+        "kind": "teleport",
+        "detail": "0.864 m in one frame",
+        "size": 0.041
+      }
+    ],
+    "Catchlight in outlet runoff.003": [
+      {
+        "frame": 1865,
+        "kind": "teleport",
+        "detail": "0.858 m in one frame",
+        "size": 0.041
+      },
+      {
+        "frame": 1928,
+        "kind": "teleport",
+        "detail": "0.864 m in one frame",
+        "size": 0.041
+      },
+      {
+        "frame": 1990,
+        "kind": "teleport",
+        "detail": "0.858 m in one frame",
+        "size": 0.041
+      }
+    ],
+    "Catchlight in outlet runoff.004": [
+      {
+        "frame": 1862,
+        "kind": "teleport",
+        "detail": "0.864 m in one frame",
+        "size": 0.041
+      },
+      {
+        "frame": 1924,
+        "kind": "teleport",
+        "detail": "0.858 m in one frame",
+        "size": 0.041
+      },
+      {
+        "frame": 1987,
+        "kind": "teleport",
+        "detail": "0.864 m in one frame",
+        "size": 0.041
+      }
+    ],
+    "Catchlight in outlet runoff.005": [
+      {
+        "frame": 1858,
+        "kind": "teleport",
+        "detail": "0.858 m in one frame",
+        "size": 0.041
+      },
+      {
+        "frame": 1921,
+        "kind": "teleport",
+        "detail": "0.863 m in one frame",
+        "size": 0.041
+      },
+      {
+        "frame": 1983,
+        "kind": "teleport",
+        "detail": "0.858 m in one frame",
+        "size": 0.041
+      }
+    ],
+    "Catchlight in outlet runoff.006": [
+      {
+        "frame": 1855,
+        "kind": "teleport",
+        "detail": "0.863 m in one frame",
+        "size": 0.041
+      },
+      {
+        "frame": 1917,
+        "kind": "teleport",
+        "detail": "0.857 m in one frame",
+        "size": 0.041
+      },
+      {
+        "frame": 1980,
+        "kind": "teleport",
+        "detail": "0.863 m in one frame",
+        "size": 0.041
+      }
+    ],
+    "Catchlight in outlet runoff.007": [
+      {
+        "frame": 1851,
+        "kind": "teleport",
+        "detail": "0.857 m in one frame",
+        "size": 0.041
+      },
+      {
+        "frame": 1914,
+        "kind": "teleport",
+        "detail": "0.863 m in one frame",
+        "size": 0.041
+      },
+      {
+        "frame": 1976,
+        "kind": "teleport",
+        "detail": "0.857 m in one frame",
+        "size": 0.041
+      }
+    ],
+    "Catchlight in outlet runoff.008": [
+      {
+        "frame": 1848,
+        "kind": "teleport",
+        "detail": "0.862 m in one frame",
+        "size": 0.041
+      },
+      {
+        "frame": 1910,
+        "kind": "teleport",
+        "detail": "0.857 m in one frame",
+        "size": 0.041
+      },
+      {
+        "frame": 1973,
+        "kind": "teleport",
+        "detail": "0.862 m in one frame",
+        "size": 0.041
+      }
+    ],
+    "Catchlight in outlet runoff.009": [
+      {
+        "frame": 1844,
+        "kind": "teleport",
+        "detail": "0.856 m in one frame",
+        "size": 0.041
+      },
+      {
+        "frame": 1907,
+        "kind": "teleport",
+        "detail": "0.862 m in one frame",
+        "size": 0.041
+      },
+      {
+        "frame": 1969,
+        "kind": "teleport",
+        "detail": "0.856 m in one frame",
+        "size": 0.041
+      }
+    ],
+    "Catchlight in outlet runoff.010": [
+      {
+        "frame": 1841,
+        "kind": "teleport",
+        "detail": "0.862 m in one frame",
+        "size": 0.041
+      },
+      {
+        "frame": 1903,
+        "kind": "teleport",
+        "detail": "0.856 m in one frame",
+        "size": 0.041
+      },
+      {
+        "frame": 1966,
+        "kind": "teleport",
+        "detail": "0.862 m in one frame",
+        "size": 0.041
+      }
+    ],
+    "Catchlight in outlet runoff.011": [
+      {
+        "frame": 1900,
+        "kind": "teleport",
+        "detail": "0.861 m in one frame",
+        "size": 0.041
+      },
+      {
+        "frame": 1962,
+        "kind": "teleport",
+        "detail": "0.856 m in one frame",
+        "size": 0.041
+      }
+    ],
+    "Catchlight in outlet runoff.012": [
+      {
+        "frame": 1896,
+        "kind": "teleport",
+        "detail": "0.856 m in one frame",
+        "size": 0.041
+      },
+      {
+        "frame": 1959,
+        "kind": "teleport",
+        "detail": "0.861 m in one frame",
+        "size": 0.041
+      }
+    ],
+    "Catchlight in outlet runoff.013": [
+      {
+        "frame": 1893,
+        "kind": "teleport",
+        "detail": "0.861 m in one frame",
+        "size": 0.041
+      },
+      {
+        "frame": 1955,
+        "kind": "teleport",
+        "detail": "0.855 m in one frame",
+        "size": 0.041
+      }
+    ],
+    "Catchlight in outlet runoff.014": [
+      {
+        "frame": 1889,
+        "kind": "teleport",
+        "detail": "0.855 m in one frame",
+        "size": 0.041
+      },
+      {
+        "frame": 1952,
+        "kind": "teleport",
+        "detail": "0.861 m in one frame",
+        "size": 0.041
+      },
+      {
+        "frame": 2014,
+        "kind": "teleport",
+        "detail": "0.855 m in one frame",
+        "size": 0.041
+      }
+    ],
+    "Catchlight in outlet runoff.015": [
+      {
+        "frame": 1886,
+        "kind": "teleport",
+        "detail": "0.860 m in one frame",
+        "size": 0.041
+      },
+      {
+        "frame": 1948,
+        "kind": "teleport",
+        "detail": "0.855 m in one frame",
+        "size": 0.041
+      },
+      {
+        "frame": 2011,
+        "kind": "teleport",
+        "detail": "0.860 m in one frame",
+        "size": 0.041
+      }
+    ],
+    "Catchlight in outlet runoff.016": [
+      {
+        "frame": 1882,
+        "kind": "teleport",
+        "detail": "0.854 m in one frame",
+        "size": 0.041
+      },
+      {
+        "frame": 1945,
+        "kind": "teleport",
+        "detail": "0.860 m in one frame",
+        "size": 0.041
+      },
+      {
+        "frame": 2007,
+        "kind": "teleport",
+        "detail": "0.854 m in one frame",
+        "size": 0.041
+      }
+    ],
+    "Catchlight in outlet runoff.017": [
+      {
+        "frame": 1879,
+        "kind": "teleport",
+        "detail": "0.860 m in one frame",
+        "size": 0.041
+      },
+      {
+        "frame": 1941,
+        "kind": "teleport",
+        "detail": "0.854 m in one frame",
+        "size": 0.041
+      },
+      {
+        "frame": 2004,
+        "kind": "teleport",
+        "detail": "0.860 m in one frame",
+        "size": 0.041
+      }
+    ]
+  }
+}

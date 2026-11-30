@@ -1,0 +1,12 @@
+lookgate compare: B_clip.mp4 -> PASS
+  metric                   group       value   ref_mean   ref_std     delta      z  verdict
+  luma_mean                look       0.3757     0.4295    0.0924    -0.054  -0.58  PASS
+  luma_std                 look        0.192     0.1737    0.0255    +0.018  +0.72  PASS
+  luma_p5                  look       0.1137     0.1149    0.0597    -0.001  -0.02  PASS
+  luma_p95                 look       0.6902     0.7602    0.0824    -0.070  -0.85  PASS
+  sat_mean                 look       0.3753     0.4237    0.1295    -0.048  -0.37  PASS
+  warm_cool                look       0.1419     0.0743    0.1083    +0.068  +0.62  PASS
+  still_pct                motion       10.4     7.8462    8.8004    +2.554  +0.29  PASS
+  moves_per_min            motion       10.0     7.3392     3.755    +2.661  +0.71  PASS
+  cuts_per_min             motion        0.0     4.0162      5.12    -4.016  -0.78  PASS
+  mean_hold_s              motion       0.62     0.8854    0.5604    -0.265  -0.47  PASS

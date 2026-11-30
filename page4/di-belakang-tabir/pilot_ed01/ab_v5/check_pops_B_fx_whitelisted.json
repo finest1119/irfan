@@ -1,0 +1,32 @@
+{
+  "scene": "Scene",
+  "frames": [
+    1837,
+    2016
+  ],
+  "objects_checked": 1333,
+  "whitelist_frames": [],
+  "whitelist_objects": [
+    "Catchlight in outlet runoff",
+    "Catchlight in outlet runoff.001",
+    "Catchlight in outlet runoff.002",
+    "Catchlight in outlet runoff.003",
+    "Catchlight in outlet runoff.004",
+    "Catchlight in outlet runoff.005",
+    "Catchlight in outlet runoff.006",
+    "Catchlight in outlet runoff.007",
+    "Catchlight in outlet runoff.008",
+    "Catchlight in outlet runoff.009",
+    "Catchlight in outlet runoff.010",
+    "Catchlight in outlet runoff.011",
+    "Catchlight in outlet runoff.012",
+    "Catchlight in outlet runoff.013",
+    "Catchlight in outlet runoff.014",
+    "Catchlight in outlet runoff.015",
+    "Catchlight in outlet runoff.016",
+    "Catchlight in outlet runoff.017",
+    "Last bead at the soldered lap"
+  ],
+  "pass": true,
+  "flagged": {}
+}
