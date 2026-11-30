@@ -115,7 +115,7 @@ def cover(episode,src,brand,work,dest):
     image.convert('RGB').save(dest,quality=94,subsampling=0)
 
 
-def assemble(episode,preview,guide):
+def assemble(episode,preview,guide,v5=False):
     if guide and not preview:raise ValueError('Timing-guide audio is restricted to preview exports.')
     folder,rows=beats(episode)
     info=STYLE[episode];seconds=PILOTS[episode][2];count=seconds*FPS
@@ -131,8 +131,8 @@ def assemble(episode,preview,guide):
     if [c['text'] for c in allcards]!=[c for *_,cards in rows for c in cards]:raise ValueError('Wrong caption script.')
     if any(not(0<=c['in']<c['out']<=seconds) or (i and c['in']<allcards[i-1]['out']-.001) for i,c in enumerate(allcards)):
         raise ValueError('Overlapping/out-of-bounds subtitles.')
-    branch=folder.parent/'out_v4'/('preview' if preview else 'full')
-    script=folder.parent/('build_sme01_v4.py' if episode=='KBD' else 'build_ed01_v4.py')
+    branch=folder.parent/('out_v5' if v5 else 'out_v4')/('preview' if preview else 'full')
+    script=folder.parent/(('build_sme01_v5.py' if v5 else 'build_sme01_v4.py') if episode=='KBD' else 'build_ed01_v5.py' if v5 else 'build_ed01_v4.py')
     if (branch/'sources.sha256').read_text()!=source_digest(script):raise ValueError('Render the current v4 scene before assembly.')
     fr=branch/'frames'
     step=PREVIEW_STEP if preview else 1
@@ -195,4 +195,5 @@ def assemble(episode,preview,guide):
 if __name__=='__main__':
     ap=argparse.ArgumentParser(description=__doc__);ap.add_argument('episode',choices=PILOTS)
     ap.add_argument('--preview',action='store_true');ap.add_argument('--guide',action='store_true')
-    a=ap.parse_args();assemble(a.episode,a.preview,a.guide)
+    ap.add_argument('--v5',action='store_true',help='assemble Quality v5 frames from out_v5 (build_ed01_v5.py / build_sme01_v5.py)')
+    a=ap.parse_args();assemble(a.episode,a.preview,a.guide,a.v5)

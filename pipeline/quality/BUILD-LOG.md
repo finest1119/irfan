@@ -145,3 +145,46 @@ Limitations:
 - A is EEVEE of a Cycles-authored scene. In EEVEE the builder's water renders nearly clear, so part of B's pond gain is the EEVEE refraction fix, not the v5 tools.
 
 Outputs: `page4/di-belakang-tabir/pilot_ed01/ab_v5/`.
+
+## DBT pond pilot · v5 master builder (30 Nov 2026, 20:45–22:20 MYT, Opus 5.5)
+
+**New files** (all in `page4/di-belakang-tabir/pilot_ed01/`):
+- `build_ed01_v5.py`: the master builder. It has the same story, timing, frame count, audio cues and CLI as v4, and writes to `out_v5/`.
+- `verify_ed01_v5.py`: Mac checks for stills, pops, camera, probe, preview and VRAM.
+- `camera_match_v5.py`: builds the reference | ours sheet.
+
+**Shared modules:**
+- No changes to `pipeline/quality/*`.
+- `reel_v4_render.py` is unchanged. v5 overrides its `working_dir`, `devices`, `configure` and `worker` in-process only.
+- `page4/assemble_v4.py`: one opt-in flag, `--v5`, for DBT only. It points `branch` at `out_v5` and `script` at `build_ed01_v5.py`. The v4 and KBD paths are unchanged.
+
+**Modules used:** `assetlib` (apply_pbr, set_hdri, append_model) and `arrive` (Q_Clip via `_clip_group`, `_mod_set` and `_socket_id`, check_pops). From `probe` I used `camera_clearance` and `_ray` (prop settling).
+
+**Findings that matter for other builders:**
+1. **Python drivers are disabled.** The launcher's `--disable-autoexec` disables every non-simple driver expression, and `%` and `**` are NOT simple. v4's falling bead, rain and catchlights were therefore frozen in all v4 renders. Use `fmod` and `pow`, or bake.
+2. **Stale matrix_world.** `matrix_world` is stale right after `C.box()` or a location set. An origin shift computed from it put a v5 helper plane at the world origin. Use `obj.location`, or call `arrive._sync`.
+3. **Q_Clip along world Z on an inclined part.** It collapses the part to a horizontal sheet that spans the part's whole run, and check_pops then flags a "disappears" event. Clip inclined parts along their own axis.
+4. **Scenario resets.** These must be counted in frames (`frame(t0)`), or the state flips a frame after the cut.
+
+**Results:**
+- check_pops over 1–2016: PASS. Whitelisted: the 23 cut frames only. Tags: `q_fx` on 18 catchlights and 11 spray droplets (both wrap at zero scale where hidden), and `q_pop_ok` on one flat foam layer. v4 baseline: 329 flags.
+- Camera clearance: clean, except the intended bead macro.
+- Probe float/pairs, the full preview and lookgate, and a timed master batch were not run: the chief's Mac hold came at 22:20. Commands and estimates are in the pilot REPORT.md.
+
+**DBT v5, chief-review round (1 Dec 2026, 00:00–02:15 MYT, Opus 5.5).**
+- **Fixes:**
+  - The bench was floating: it now has a pedestal and floor pad.
+  - The inflow now runs along the real culvert invert, as white water, a gravity nappe, a foam boil and a wet lip stain, all driven by the hydro inflow.
+  - The aircon sits under a window.
+  - Mounted marks and the intake are tagged.
+- **New `verify_ed01_v5.py` modes:**
+  - `drivers`: run under `--disable-autoexec`. 220 drivers, 0 non-simple, and the sampled values move.
+  - `probeall`: `probe.run_all`.
+- **Results on the final timeline:**
+  - check_pops PASS.
+  - Touched-parts floating: none.
+  - run_all delta vs v4: only v4 façade parts newly in frame under the wider lenses.
+- **Lesson:** a probe that tags non-target objects `q_probe_ignore` also deletes their supports, so everything reads "nothing below". Run the full probe and filter the results instead.
+- **Not done:**
+  - Preview, lookgate and the timed batch: three WJH `render_episode_v2` jobs held the GPU from 00:00 to at least 02:15.
+  - No commit or push: the repo is public and needs Irfan's own go-ahead.
