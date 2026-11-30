@@ -127,13 +127,15 @@ def main():
         log('floating', rep['floating_objects'])
         log('pairs', len(pairs), 'flagged', rep['pairs_flagged'])
     elif a.mode == 'preview':
-        d = OUT / 'preview_low' / 'frames'
+        d = OUT / ('preview_proxy' if a.engine else 'preview_low') / 'frames'
         d.mkdir(parents=True, exist_ok=True)
         lo, hi = a.range or (1, 2016)
+        res = (270, 480) if a.engine else (540, 960)        # --engine EEVEE = fast motion proxy (all EEVEE, 270x480)
         t0 = time.time()
         n = 0
-        for s0, s1, eng in B.engine_runs(lo, hi, 3):
-            setup(scene, eng, (540, 960), a.samples or (16 if eng == 'EEVEE' else 12), preview=True)
+        runs = [(lo, hi, a.engine)] if a.engine else B.engine_runs(lo, hi, 3)
+        for s0, s1, eng in runs:
+            setup(scene, eng, res, a.samples or (16 if eng == 'EEVEE' else 12), preview=True)
             scene.frame_start, scene.frame_end, scene.frame_step = s0, s1, 3
             scene.render.filepath = str(d / 'f_')
             bpy.ops.render.render(animation=True)

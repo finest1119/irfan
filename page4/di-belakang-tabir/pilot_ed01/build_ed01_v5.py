@@ -52,7 +52,7 @@ SHOT_SPECS = [
     (14, 17.5, 'Lebar longkang', 'model', 5.5, 6, 40, None, 35, 'EEVEE', 12, -3, -.14, 'R02c'),
     (17.5, 20.3, 'Tolok hilir', 'gauge', 2.58, 8, 20, None, 40, 'EEVEE', 9, 2, -.14, 'R13e'),
     (20.3, 21.6, 'Hujan yang sama', 'model', 5.5, 6, 40, None, 35, 'EEVEE', 6, 0, -.08, 'R02c'),
-    (21.6, 24.6, 'Masuk deras', (-1.4, 2.0, -.57), 3.0, -12, 16, None, 38, 'EEVEE', -11, 2, -.14, 'R01'),
+    (21.6, 24.6, 'Masuk deras', (-1.4, 2.0, -.57), 3.0, -12, 16, None, 38, 'EEVEE', 11, 2, -.14, 'R01'),   # arcs away from the west wall
     (24.6, 27, 'Tolok hilir', 'gauge', 2.58, 8, 20, None, 40, 'EEVEE', 9, 2, -.14, 'R13e'),
     (27, 29.7, 'Ruang simpanan', 'basin', 7.9, -15, 15, None, 46, 'EEVEE', 10, 2, -.12, 'R13a'),
     (29.7, 34.4, 'Mulut tinggi', (2.15, .77, -.71), 2.75, -41, 14, None, 38, 'EEVEE', -16, 3, -.16, 'R13e'),
@@ -915,9 +915,16 @@ def cams_at(cams, f):
     return cam
 
 
+MOTION = dict(arc=2.2, push=2.0, rise=1.5, drift=.10)   # multipliers on SHOT_SPECS; drift = aim travel / framed height
+# close shots on flat concrete/water read as held at the base rates (lookgate proxy): more arc and aim drift
+MOTION_BOOST = {'Mulut paip', 'Mulut paip semula', 'Hujan tadi', 'Mulut tinggi', 'Kembali ke dasar', 'Bukaan tertutup',
+                'Kaki saluran', 'Jalur basah'}
+
+
 def shots(scene, v, model_x, model_y):
     """Hard cuts between eased, never-static cameras. Baked per frame (LINEAR), so ease_curves() cannot
     flatten the shot ends into holds. Returns [(first frame, last frame, camera)]."""
+    import math
     from mathutils import Vector
     named = dict(bead=v.BEAD, bead_low=(v.BEAD[0], v.BEAD[1], v.BEAD[2] - .021), low=(3.10, .54, -1.38),
                  toe=(4.42, .83, -1.75), basin=(.20, 1.30, -.56), model=(model_x, model_y, -.37),
@@ -930,11 +937,21 @@ def shots(scene, v, model_x, model_y):
         rig.cam.name = title
         f0, f1 = frame(start), frame(end - 1 / FPS)
         n = max(1, f1 - f0)
+        # lookgate round 1 read 59% held: rates doubled (A/B clip that passed: ~4 deg/s arc, ~7 %/s push) and a
+        # lateral aim drift added, so no 1 s window is static. Identical specs keep identical moves.
+        boost = title in MOTION_BOOST
+        arc_m = arc * MOTION['arc'] * (1.35 if boost else 1.0)
+        drift = MOTION['drift'] * (2.6 if boost else 1.0)
+        push_m = max(-.38, min(.38, push * MOTION['push']))
+        rise_m = rise * MOTION['rise']
+        dsign = 1 if arc >= 0 else -1
+        a0 = math.radians(az)
+        side = Vector((math.cos(a0), math.sin(a0), 0))           # screen-horizontal at the start azimuth
         for f in range(f0, f1 + 1):
             t = (f - f0) / n
-            u = .6 * t + .4 * (3 * t * t - 2 * t * t * t)       # eased, never at rest (end speed 0.6x mean)
-            tgt = look.lerp(goal, u)
-            rig.pose(tuple(tgt), view * (1 + push * u), az + arc * (u - .5), el + rise * (u - .5), tuple(tgt),
+            u = .8 * t + .2 * (3 * t * t - 2 * t * t * t)       # gently eased, never at rest (end speed 0.8x mean)
+            tgt = look.lerp(goal, u) + side * (dsign * drift * view * (u - .5))
+            rig.pose(tuple(tgt), view * (1 + push_m * u), az + arc_m * (u - .5), el + rise_m * (u - .5), tuple(tgt),
                      lens, 6.3 if lens < 55 else 7.1, f)
         for ob in (rig.cam, rig.aim, rig.focus):
             for fc in _fcurves_of(ob):
