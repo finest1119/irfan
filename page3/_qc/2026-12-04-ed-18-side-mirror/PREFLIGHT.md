@@ -39,3 +39,6 @@ probe PASS and check_pops PASS on all 6 beats.
 - Hinge: one clean n-gon cone each (narrow orange FLAT vs wide teal CONVEX, labelled). The teal cone grows on "wider" and takes in the blue car that the orange cone misses.
 - Outro: stays in the cabin and ends on the mirror and A-pillar (no floating pole). The hook frames the mirror tighter.
 - Gates: probe and check_pops PASS on all 6 beats.
+
+## v2.1 (chief conditional pass)
+The grey veil was our own car's side-window glass between the lens and the mirror. The windows are now rolled down in the cabin shots, and the passenger mirror is aimed from the passenger-side lens, so the silver follower sits centred and crisp from f0002. Mini-sheet: `mini_v2_1.jpg` (hook f0002, f0060, label f0060). Queued after the window render.
