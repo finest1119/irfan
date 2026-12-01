@@ -29,3 +29,13 @@ Purdue MSE, Illinois Physics Van and America's Test Kitchen (3 sources): dissolv
 - In EEVEE the ice reads frosted, not glassy (alpha/fresnel material; refraction gave chrome mirrors).
 - The kettle is large in the boil end frame.
 - Low water/ice contrast in the cooler.
+
+## v2 (after the chief's v1 review): Cycles
+`preflight_v2.jpg`. Cycles OptiX, 64 samples, OIDN.
+1. Solid ice: melt-rounded bevel, subdivision + noise displace, IOR 1.31, roughness 0.07, faint blue absorption, wet coat. Wet sheen patch and condensation beads on the counter. The clear cube refracts the tile lines.
+2. Cloudy core: a feathery volume-scatter core (streaky noise x radial falloff) plus 420 micro-bubbles (0.24–1 mm) in trails radiating to the centre. Ice and water skip shadow rays so light reaches the core (no grey core).
+3. Hinge: true cutlib section cuts. A tray cell + cube cut in half: ice fronts grow INWARD from all four sides with 4 inward arrows, bubbles end in the centre, and a cloud forms there. The cooler cut in half (foam walls): top-down growth only with 3 down arrows, bubbles end at the bottom, and a flat cloud layer forms there.
+4. Boil: kettle 0.45 scale, behind the tray, pouring toward the camera. The stream is refractive water. The kettle sets down after the pour, and the tray is the subject.
+5. Cooler: front wall cut away (foam on the cut faces); clear ice layer over darker water; bubbles at the bottom.
+6. Outro: the cloudy bottom slab slides off a glass-clear block that refracts the background.
+Gates: probe PASS on all 6 beats, check_pops PASS on all 6 beats (the cooler cloud layer now grows in). A GPU crash on flat, near-zero volumes was fixed by hiding them until they grow.
