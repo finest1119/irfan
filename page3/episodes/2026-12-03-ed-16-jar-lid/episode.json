@@ -75,7 +75,8 @@
       "shot": {
         "builder": "ed_jar",
         "params": {
-          "view": "grip"
+          "view": "grip",
+          "cycles": true
         },
         "overlays": [
           {
@@ -93,7 +94,8 @@
       "shot": {
         "builder": "ed_jar",
         "params": {
-          "view": "water"
+          "view": "water",
+          "cycles": true
         },
         "overlays": [
           {
@@ -114,7 +116,8 @@
       "shot": {
         "builder": "ed_jar",
         "params": {
-          "view": "hinge"
+          "view": "hinge",
+          "cycles": false
         },
         "overlays": [
           {
@@ -141,7 +144,8 @@
       "shot": {
         "builder": "ed_jar",
         "params": {
-          "view": "outro"
+          "view": "outro",
+          "cycles": true
         },
         "overlays": [
           {

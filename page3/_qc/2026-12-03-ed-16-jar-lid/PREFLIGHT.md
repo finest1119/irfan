@@ -38,3 +38,7 @@ check_pops PASS on all 5 beats. Probe: the hinge PASSes. The label/band and the 
 
 ## v2 gates (re-check)
 probe PASS and check_pops PASS on all 5 beats. Chief PASS 1 Dec; the full render is queued after the bridge.
+
+## Engine: hybrid EXCEPTION (chief OK, option A, 1 Dec)
+Cycles + OIDN (64 spp) for hook, grip, water and outro (768/1,289 frames, about 60 %); EEVEE for the hinge (opaque section cut, 521 frames).
+Reason: the glass jar and jam are the subject. EEVEE cannot refract the double-walled jar + jam: physical glass renders milky white, and an alpha fake loses the neck so the lid floats. See `ab_eevee_cycles.jpg`.

@@ -42,3 +42,7 @@ probe PASS and check_pops PASS on all 6 beats.
 
 ## v2.1 (chief conditional pass)
 The grey veil was our own car's side-window glass between the lens and the mirror. The windows are now rolled down in the cabin shots, and the passenger mirror is aimed from the passenger-side lens, so the silver follower sits centred and crisp from f0002. Mini-sheet: `mini_v2_1.jpg` (hook f0002, f0060, label f0060). Queued after the window render.
+
+## Engine: hybrid EXCEPTION (chief OK, option A, 1 Dec)
+Cycles + OIDN (64 spp) for hook, flat, label and outro (713/1,419 frames, about 50 %); EEVEE for the blind and hinge top-down diagrams.
+Reason: the rendered convex-mirror reflection is the mechanism. EEVEE's screen-space tracing cannot see the car behind the camera (a sphere probe did not capture it), and a planar probe would remove the convex shrink. See `ab_eevee_cycles.jpg`.

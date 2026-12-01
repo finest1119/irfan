@@ -75,7 +75,8 @@
       "shot": {
         "builder": "ed_mirror",
         "params": {
-          "view": "flat"
+          "view": "flat",
+          "cycles": true
         },
         "overlays": [
           {
@@ -93,7 +94,8 @@
       "shot": {
         "builder": "ed_mirror",
         "params": {
-          "view": "blind"
+          "view": "blind",
+          "cycles": false
         },
         "overlays": [
           {
@@ -111,7 +113,8 @@
       "shot": {
         "builder": "ed_mirror",
         "params": {
-          "view": "hinge"
+          "view": "hinge",
+          "cycles": false
         },
         "overlays": [
           {
@@ -129,7 +132,8 @@
       "shot": {
         "builder": "ed_mirror",
         "params": {
-          "view": "label"
+          "view": "label",
+          "cycles": true
         },
         "overlays": [
           {
@@ -150,7 +154,8 @@
       "shot": {
         "builder": "ed_mirror",
         "params": {
-          "view": "outro"
+          "view": "outro",
+          "cycles": true
         },
         "overlays": [
           {
