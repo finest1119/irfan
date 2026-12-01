@@ -148,7 +148,8 @@
             "type": "card",
             "text": "1 FT: ~3 SHEETS OF PAPER",
             "style": "twist",
-            "cue": "foot"
+            "cue": "foot",
+            "until": "thousand"
           },
           {
             "type": "chips",
@@ -165,13 +166,15 @@
             "type": "label",
             "text": "1 FT OF STEEL",
             "cue": "foot",
-            "anchor": "bar"
+            "anchor": "bar",
+            "until": "across"
           },
           {
             "type": "label",
             "text": "3 SHEETS OF PAPER",
             "cue": "three",
-            "anchor": "paper"
+            "anchor": "paper",
+            "until": "across"
           }
         ]
       }
