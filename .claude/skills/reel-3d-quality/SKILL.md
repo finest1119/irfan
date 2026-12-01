@@ -18,7 +18,15 @@ For Everyday Decoded from Water Tower onward, also apply the [ED production skil
 
 **New briefs on all five Pages (Irfan, 29 Nov 2026).** Design the next original reels to the visual and animation standard of the 13 Mildly Elsewhere references from the script onward. Match a specific reference movement to each important reveal. Give the scene builder the subject, contact, reaction, camera path, landing frame, material and lighting cue. Use the [Blender brief and preview checks](../../../research/mildly-elsewhere-13/ARAHAN-KAMERA.md#brief-blender-untuk-reel-baharu). Existing episodes follow their recorded review decisions.
 
+## House rules from the 1 Dec 2026 reference study (Irfan approved, all five Pages)
+
+- **Script:** follow [research/SCRIPT-RULES.md](../../../research/SCRIPT-RULES.md) and score it with its 10-point QC (release at 8/10 or more). The voice has no ending question, share line or CTA; the engagement question goes only in the Page comment.
+- **Sound:** every new reel gets a continuous ambience bed plus scene-matched SFX (wind, water, machinery, impacts, whooshes on whips), mixed with `pipeline/quality/sfx.py` and ducked under the voice. See [SFX-PLAN.md](../../../pipeline/quality/SFX-PLAN.md). Real recorded library sounds are preferred; synthesis is the fallback.
+- **Camera cadence:** a new mark every 3–3.5 s, no still run over 1.5 s, the camera follows moving subjects, and every held frame has two textured depth layers. Evidence and targets: [research/CAMERA-GAP-STARSHIP.md](../../../research/CAMERA-GAP-STARSHIP.md). The lookgate motion gates enforce it.
+
 ## Storyboard review before audio and rendering
+
+**Cutaway decision (every beat, Irfan 1 Dec 2026).** In the scene plan, mark each beat whose mechanism is hidden (inside a machine, pipe, wall, ground, body or device) as CUTAWAY: section cut, x-ray/glass, or peel-away, built with `pipeline/cutaway/cutlib.py`. Otherwise write why the outside view already explains it. The storyboard reviewer checks these marks, and a hidden-mechanism beat with no cutaway and no reason fails review.
 
 For every new reel on all five Pages, finish the script and full scene plan first. Pair each line with its setting, visible action, camera start and destination, and the consequence that leads into the next scene. Storyboard the whole story with inexpensive sketches or layout panels. Show the opening state, change and consequence as separate panels, and show how the last scene answers the first. Test at phone size without narration or captions. A reviewer must be able to describe what happened, why a viewer would recognise or care about it, and what question remains. Check facts, physical direction and continuity. Record the version, reviewer, verdict and fixes in the episode brief. Revise failed panels and review them again. After a pass, generate the voiceover, time the animatic to it and render the approved scope. A material change to the hook or mechanism reopens the affected storyboard review. Follow any episode-specific sample approval before the full render.
 
