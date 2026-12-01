@@ -35,3 +35,6 @@ check_pops PASS on all 5 beats. Probe: the hinge PASSes. The label/band and the 
 `preflight_v2.jpg`.
 - Hinge: the camera pulls back so the lid skirt, neck threads and jar shoulder share one frame. A fixed black reference line marks the cold lid's outer edge; as the lid warms (colour) its ring grows past the line and the thread gap opens. The GAP EXAGGERATED chip now shows from "steel" (start of the hinge).
 - Outro: the hair macro is dropped (blank at phone size). A medium shot of the lid rim, then the lid lifts away; the chip "≈ 0.04 mm ≈ HALF A HAIR" shows on "widens".
+
+## v2 gates (re-check)
+probe PASS and check_pops PASS on all 5 beats. Chief PASS 1 Dec; the full render is queued after the bridge.

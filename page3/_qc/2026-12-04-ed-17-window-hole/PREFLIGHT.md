@@ -39,3 +39,9 @@ probe PASS and check_pops PASS on all 7 beats.
 - Particles are gone: a few teal flow streaks go from the cabin, through the hole, into the gap (hinge); white streaks run back out (fog).
 - Fog: 900 condensation beads on the outer pane's inner face plus a light haze; they clear on "out". They read faintly at 25 % preview.
 - Gates: probe and check_pops PASS on all 7 beats.
+
+## v2.1 (chief conditional pass)
+- Flow: three thin, tapered (NURBS radius taper), 60 % alpha teal streaks run parallel cabin → hole → gap, with no branching. The fog beat runs the same path in reverse in white.
+- Fog: 2,600 rough-glass beads (0.6–2.2 mm) + an 82 % frosted haze on the outer pane's inner face, clearing on "out".
+- Contrast: sky background 0.22; warm cove light (70 W, 2,700 K-ish) on the trim; darker trim and inner-pane cut faces; deeper green and blue pane edges.
+- Gates: probe and check_pops PASS. The full render is queued after the jar.
