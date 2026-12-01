@@ -26,3 +26,9 @@ Target slot: 3 Dec 01:00 MYT = "2026-12-02 12:00" ET. NOT booked yet; waiting fo
 ## Covers (layout A `ed`; rotation ABS C, then Water Tower C, then milk A)
 - cover_A: hook frame (orange divert line to the RAW MILK tank). "This milk made it through." / SENT BACK?
 - cover_B (winner): gauge with the needle below the 161 °F mark. "Below 161 °F at the end?" / TURNED BACK
+
+## Chief review (1 Dec)
+OK to book. The motion WARN and both cosmetic notes are accepted. Logged, not fixed: at ~0:27 the caption "THE REQUIRED LIMIT" sits over the gauge's 161 °F label.
+
+## Booking
+BOOKED via Graph on 1 Dec 2026, ~10:15 MYT: 3 Dec 01:00 MYT ("2026-12-02 12:00" ET; read back 2026-12-02T17:00:00Z). video_id 1706768337552030, post_id 122109910155556485. Uploaded with --chunk-mb 1. The AI label is sent on finish (the post-level #100 is the known harmless error). Cover B is set as preferred. No separate comment task (Mac auto_comment owns it).
