@@ -25,3 +25,14 @@ Gemini Sadaltager, transcript-only prompts, beat gaps 0.5 s, voice.wav **41.11 s
 
 ## Gates
 probe.py PASS on all 5 beats (min-dist 0.2). The heat-exchanger plates are marked as hanging from the guide bars, the gauge and recorder as line- or wall-mounted, and the pump head now sits on its base. check_pops PASS on all 5 beats (the valve flag colour change is spread over 10 frames).
+
+## v2 (after chief review of v1: "too sparse and abstract")
+`preflight_v2.jpg`, 17 stills at 0.5 scale.
+1. **Milk reads as milk.** Opaque cream-white product in the glass sight sections. The tracked slug is white with a soft glow and two thin teal marker rings; the rings turn red-orange when it is rejected. Orange is used only for the rejected state (the divert-line light).
+2. **Dairy context in the first frame.** The hook opens on the valve and its two labelled ports above a polished stainless **RAW MILK** balance tank (welded seams, sight glass with the milk level, legs). Silo tanks (SILO 1/2, handwheels) sit behind; the plate-heat-exchanger stack and TIMING PUMP (red seal tag) are labelled; granite-tile floor with stainless drains; tiled wainscot.
+3. **Pipes.** Brushed anisotropic stainless with tri-clamp fittings (ferrules, band, wing nut) at the joints. Glass only on the holding-tube sight runs, the divert sight section and the flow columns.
+4. **Stopwatch.** Crown, cap and pusher, 12 tick marks, a red "15 s" target at 12 o'clock, a sweep hand and a teal fill arc.
+5. **Flow beat.** Same layout with the material upgrade (stainless feet and caps, glass sight columns, tri-clamps), labelled SLOW FLOW / FAST FLOW. The fast clock arc is orange.
+6. **Depth props.** Ceiling and wall light fixtures, a blue hose coiled by the drain, handwheels, labels (RECORDER, DIVERT VALVE, PASTEURIZED, HOLDING TUBE, HEAT / COOL), and hangers on the holding-tube stand.
+Kept unchanged: hook timing, gauge needle into red, valve flag turning red, divert-line light.
+Gates: probe PASS on all 5 beats (silo shells marked as leg-supported), check_pops PASS on all 5.
