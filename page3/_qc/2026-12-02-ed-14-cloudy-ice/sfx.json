@@ -1,0 +1,85 @@
+{
+ "version": 1,
+ "auto": false,
+ "page": "EVERYDAY_DECODED",
+ "duck_db": -8,
+ "min_margin_db": 8,
+ "sub_cut_hz": 60,
+ "target_lufs": -14,
+ "limit_dbfs": -2.0,
+ "beds": [
+  {
+   "id": "kitchen_room",
+   "kind": "room",
+   "t": 0.0,
+   "dur": 49.193,
+   "gain_db": -28,
+   "seed": 1
+  },
+  {
+   "id": "freezer_hum",
+   "kind": "hum",
+   "t": 18.078,
+   "dur": 24.371000000000002,
+   "gain_db": -30,
+   "seed": 2
+  }
+ ],
+ "cues": [
+  {
+   "id": "clink",
+   "kind": "click",
+   "t": 0.25,
+   "dur": 0.2,
+   "gain_db": -17,
+   "seed": 11,
+   "why": "ice cubes set on the counter (hook)"
+  },
+  {
+   "id": "pour",
+   "kind": "liquid_pour",
+   "t": 11.365,
+   "dur": 1.8,
+   "gain_db": -20,
+   "seed": 12,
+   "why": "kettle pours into the tray cell"
+  },
+  {
+   "id": "freeze_cooler",
+   "kind": "crackle",
+   "t": 21.078,
+   "dur": 2.4,
+   "gain_db": -25,
+   "seed": 13,
+   "why": "ice front grows down in the cooler"
+  },
+  {
+   "id": "freeze_tray",
+   "kind": "crackle",
+   "t": 31.826999999999998,
+   "dur": 3.0,
+   "gain_db": -26,
+   "seed": 14,
+   "why": "tray section freezes inward"
+  },
+  {
+   "id": "freeze_cool_sec",
+   "kind": "crackle",
+   "t": 38.266999999999996,
+   "dur": 2.6,
+   "gain_db": -26,
+   "seed": 15,
+   "why": "cooler section freezes top-down"
+  },
+  {
+   "id": "slab_crack",
+   "kind": "crackle",
+   "t": 47.669,
+   "dur": 0.7,
+   "gain_db": -16,
+   "seed": 16,
+   "why": "cloudy slab breaks off the block"
+  }
+ ],
+ "_note": "Reviewed 2 Dec 01:20 MYT (Asus): kitchen room bed, freezer hum under cooler+hinge, ice clink, kettle pour, ice-growth crackles, slab crack. Real samples preferred."
+}
