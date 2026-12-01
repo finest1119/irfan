@@ -32,3 +32,10 @@ probe PASS and check_pops PASS on all 7 beats.
 ## Known weak points
 - The wing is a simple bevelled slab.
 - The outside sky is pale, high-altitude haze.
+
+## v2 (after the chief's v1 review)
+`preflight_v2.jpg`. The hook and outro are unchanged (kept, per the chief).
+- Mechanism beats are now a TRUE SECTION of the cabin wall, cut vertically through the breather hole (cutlib bisect, plane x = 0): trim panel, foil-faced insulation blanket (yellow core on the cut), fuselage frame and stringers, the three panes (pulled slightly apart toward the cabin on "three"), seal and skin. Daylight through the window; warm cove light and fill. Seat-back edge in the cabin.
+- Particles are gone: a few teal flow streaks go from the cabin, through the hole, into the gap (hinge); white streaks run back out (fog).
+- Fog: 900 condensation beads on the outer pane's inner face plus a light haze; they clear on "out". They read faintly at 25 % preview.
+- Gates: probe and check_pops PASS on all 7 beats.

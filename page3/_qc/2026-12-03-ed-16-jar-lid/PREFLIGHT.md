@@ -30,3 +30,8 @@ check_pops PASS on all 5 beats. Probe: the hinge PASSes. The label/band and the 
 ## Known weak points
 - The jam reads dark with strong window glints.
 - The hair is honest real size, so it is very thin on screen.
+
+## v2 (after the chief's v1 review)
+`preflight_v2.jpg`.
+- Hinge: the camera pulls back so the lid skirt, neck threads and jar shoulder share one frame. A fixed black reference line marks the cold lid's outer edge; as the lid warms (colour) its ring grows past the line and the thread gap opens. The GAP EXAGGERATED chip now shows from "steel" (start of the hinge).
+- Outro: the hair macro is dropped (blank at phone size). A medium shot of the lid rim, then the lid lifts away; the chip "≈ 0.04 mm ≈ HALF A HAIR" shows on "widens".

@@ -130,7 +130,7 @@
               "GAP EXAGGERATED"
             ],
             "cues": [
-              "wider"
+              "steel"
             ]
           }
         ]
@@ -145,6 +145,15 @@
           "view": "outro"
         },
         "overlays": [
+          {
+            "type": "chips",
+            "items": [
+              "≈ 0.04 mm ≈ HALF A HAIR"
+            ],
+            "cues": [
+              "widens"
+            ]
+          },
           {
             "type": "card",
             "text": "HEAT THE LID, NOT YOUR GRIP",
