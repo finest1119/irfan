@@ -39,21 +39,21 @@
       "id": "locked",
       "text": "When a tire slides locked across the road, turning it gives you much less control over which way the car goes.",
       "shot": {"builder": "ed_abs", "params": {"view": "locked"},
-        "overlays": [{"type": "label", "text": "LOCKED = SLIDING", "cue": "locked"}]}
+        "overlays": [{"type": "label", "text": "LOCKED = SLIDING", "cue": "locked", "anchor": "locked"}]}
     },
     {
       "id": "sensor",
       "text": "An anti-lock braking system watches how the wheels slow down. If one is heading toward lockup, the controller can change the pressure at that brake.",
       "shot": {"builder": "ed_abs", "params": {"view": "sensor"},
-        "overlays": [{"type": "label", "text": "WHEEL-SPEED SENSOR", "cue": "watches"},
-                     {"type": "chips", "text": "CONTROLLER", "cue": "controller"}]}
+        "overlays": [{"type": "label", "text": "WHEEL-SPEED SENSOR", "cue": "heading", "anchor": "watches"},
+                     {"type": "chips", "items": ["CONTROLLER"], "cues": ["controller"]}]}
     },
     {
       "id": "release",
       "text": "Watch the surprising part. Your foot is still asking for braking, but for a moment the system eases that wheel's brake. The tire starts turning again.",
       "shot": {"builder": "ed_abs", "params": {"view": "release"},
         "overlays": [{"type": "card", "text": "TWIST", "style": "twist", "cue": "surprising"},
-                     {"type": "chips", "text": "PRESSURE EASES", "cue": "eases"}]}
+                     {"type": "chips", "items": ["PRESSURE EASES"], "cues": ["eases"]}]}
     },
     {
       "id": "outro",
