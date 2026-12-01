@@ -1,0 +1,207 @@
+{
+  "id": "2026-12-02-ed-14-cloudy-ice",
+  "page": "everyday_decoded",
+  "pipeline": "v2",
+  "keyword": "cloudy ice",
+  "slug": "cloudy-ice",
+  "title": "Why Freezer Ice Comes Out Cloudy",
+  "fb_caption": "Decoded: same tap water, same freezer, and one cube still comes out crystal clear.\nWater carries dissolved air, and ice has almost no room for it. A tray freezes from every side at once, so the air gets pushed into the middle and trapped as a white cloud. In an open, insulated cooler the ice can only grow from the top down, so the air is pushed to the bottom layer, which you cut off.\nThat's the whole trick behind glass-clear cocktail ice.",
+  "hashtags": [
+    "#EverydayDecoded",
+    "#HowItWorks",
+    "#Explained",
+    "#KitchenScience",
+    "#ClearIce"
+  ],
+  "engagement_comment": "Cloudy or clear: which ice is in your freezer right now? 👇",
+  "sources": [
+    "Purdue University, School of Materials Engineering, 'Got Materials?' (clear vs cloudy ice): dissolved gases are rejected by the growing ice and collect where the water freezes last; freezing in one direction leaves the ice clear. https://engineering.purdue.edu/MSE/aboutus/gotmaterials/Other/yoder.html",
+    "University of Illinois Physics Van, 'Cloudy ice cubes': air dissolved in the water comes out as bubbles because ice holds much less gas; trays freeze from the outside in, so the bubbles are trapped in the centre. https://van.physics.illinois.edu/qa/listing.php?id=1611",
+    "America's Test Kitchen, 'What is clear ice and how can I make it at home': directional freezing in an insulated cooler with the lid off makes the ice grow from the top down and pushes the cloudy part to the bottom; boiling alone does not give clear ice. https://www.americastestkitchen.com/articles/2090-what-is-clear-ice-and-how-can-i-make-it-at-home"
+  ],
+  "fact_notes": "Fact gate 1 Dec 2026 (3 sources). Gas solubility in ice is far lower than in liquid water, so the freezing front rejects dissolved air. Trays lose heat through every face, so freezing runs from the outside in and the last water to freeze (centre) holds the bubbles. An open insulated cooler loses heat mainly through the open top, so ice grows downward and the bubbles end in the bottom layer, which is cut away. Boiling removes some gas but does not control the freezing direction, so the cloud mostly remains. Minerals are a minor part; the script names air only. No temperatures or times stated.",
+  "style": {
+    "font_set": "montserrat",
+    "highlight_color": "#FFB000",
+    "twist_card": {
+      "bg": "#FFB000",
+      "fg": "#1B1F24"
+    }
+  },
+  "tts": {
+    "model": "gemini-3.8-flash-tts",
+    "fallback_model": "gemini-3.1-flash-tts-preview",
+    "voice": "Sadaltager",
+    "director_notes": "",
+    "pause_between_beats": 0.35
+  },
+  "music": null,
+  "render": {
+    "resolution": [
+      1080,
+      1920
+    ],
+    "fps": 30,
+    "samples": 48,
+    "parallel": 1,
+    "libs": [
+      "ed_ice"
+    ],
+    "lib_dirs": [
+      "page3/quality"
+    ]
+  },
+  "beats": [
+    {
+      "id": "hook",
+      "text": "This cube froze crystal clear right next to a cloudy one.",
+      "shot": {
+        "builder": "ed_ice",
+        "params": {
+          "view": "hook"
+        },
+        "overlays": [
+          {
+            "type": "card",
+            "text": "SAME WATER. SAME FREEZER.",
+            "at": 0.15
+          },
+          {
+            "type": "label",
+            "text": "TRAY CUBE",
+            "at": 0.05,
+            "anchor": "cloudy"
+          },
+          {
+            "type": "label",
+            "text": "CLEAR CUBE",
+            "cue": "clear",
+            "anchor": "clear"
+          }
+        ]
+      }
+    },
+    {
+      "id": "cloud",
+      "text": "But the tray cube used the same water, and it has a white cloud in its center. The edges stay clear.",
+      "shot": {
+        "builder": "ed_ice",
+        "params": {
+          "view": "cloud"
+        },
+        "overlays": [
+          {
+            "type": "label",
+            "text": "WHITE CORE",
+            "cue": "cloud",
+            "anchor": "core"
+          },
+          {
+            "type": "label",
+            "text": "CLEAR EDGE",
+            "cue": "edges",
+            "anchor": "edge"
+          }
+        ]
+      }
+    },
+    {
+      "id": "boil",
+      "text": "So you boil the water first. The cloud still shows up, because boiling doesn't decide where ice grows.",
+      "shot": {
+        "builder": "ed_ice",
+        "params": {
+          "view": "boil"
+        },
+        "overlays": [
+          {
+            "type": "chips",
+            "items": [
+              "BOILED WATER: STILL CLOUDY"
+            ],
+            "cues": [
+              "still"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "cooler",
+      "text": "So you freeze the same water in a small cooler, lid off. It comes out glass-clear, except one cloudy bottom layer.",
+      "shot": {
+        "builder": "ed_ice",
+        "params": {
+          "view": "cooler"
+        },
+        "overlays": [
+          {
+            "type": "label",
+            "text": "INSULATED COOLER, LID OFF",
+            "cue": "cooler",
+            "anchor": "cooler"
+          },
+          {
+            "type": "label",
+            "text": "CLOUDY LAYER",
+            "cue": "layer",
+            "anchor": "layer"
+          }
+        ]
+      }
+    },
+    {
+      "id": "hinge",
+      "text": "You see, ice has almost no room for dissolved air. A tray freezes from every side, like sweeping a floor from all four walls. The air piles up in the middle. In the cooler, ice grows only from the top, so the air gets pushed down.",
+      "shot": {
+        "builder": "ed_ice",
+        "params": {
+          "view": "hinge"
+        },
+        "overlays": [
+          {
+            "type": "card",
+            "text": "ICE PUSHES AIR AHEAD OF IT",
+            "style": "twist",
+            "cue": "room"
+          },
+          {
+            "type": "label",
+            "text": "TRAY: FROM ALL SIDES",
+            "cue": "every",
+            "anchor": "tray_sec"
+          },
+          {
+            "type": "label",
+            "text": "COOLER: TOP DOWN",
+            "cue": "top",
+            "anchor": "cool_sec"
+          }
+        ]
+      }
+    },
+    {
+      "id": "outro",
+      "text": "That's why bar ice looks like glass. The cloud still forms, just somewhere you can cut it off.",
+      "shot": {
+        "builder": "ed_ice",
+        "params": {
+          "view": "outro"
+        },
+        "overlays": [
+          {
+            "type": "card",
+            "text": "CLEAR ICE = ONE DIRECTION",
+            "cue": "cut"
+          }
+        ]
+      }
+    }
+  ],
+  "qc": {
+    "duration_s": [
+      40,
+      60
+    ]
+  }
+}
