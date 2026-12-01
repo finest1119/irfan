@@ -1,0 +1,70 @@
+{
+  "id": "2026-12-02-ed-13-milk-sent-back",
+  "page": "everyday_decoded",
+  "pipeline": "v2",
+  "keyword": "milk sent back",
+  "slug": "milk-sent-back",
+  "title": "The Milk That Gets Sent Back",
+  "fb_caption": "Decoded: why would a dairy send hot milk back after it already made it through the hold?\nIn a continuous pasteurizer the milk has to stay hot enough for long enough. The holding tube and the sealed maximum flow set the time. A thermometer at the end of the tube sets the other rule: if the milk reads too cool, a flow-diversion valve turns it back to the raw tank.\nDid you know your milk passed a time test and a temperature test?",
+  "hashtags": ["#EverydayDecoded", "#HowItWorks", "#Explained", "#FoodScience", "#Dairy"],
+  "engagement_comment": "Which surprised you more: that milk has to beat a clock, or that it can be sent back? 👇",
+  "sources": [
+    "FDA Grade \"A\" Pasteurized Milk Ordinance, 2023 Revision: HTST 72 °C (161 °F) for 15 s; holding time = flow time of the fastest particle at maximum flow; timing pump sealed; thermal-limit-controller sensor at the holding-tube outlet; diverts raw product to the constant-level tank below set point; salt-conductivity holding-time test at installation and every 6 months. https://www.fda.gov/media/180975/download",
+    "21 CFR 1240.61: 161 °F (72 °C) for 15 seconds. https://www.law.cornell.edu/cfr/text/21/1240.61",
+    "Oregon Department of Agriculture, HTST Study Guide: holding time inversely proportional to flow rate; sub-legal milk returned to the constant level tank via the flow diversion device. https://oregon.gov/oda/Documents/Publications/FoodSafety/HTSTStudyGuideENG.pdf",
+    "Canadian Food Inspection Agency, HTST pasteurization guidance: flow control sealed at the legal holding time at the fastest flow rate; sensing chamber at the holding-tube outlet; divert line back to the constant level tank. https://inspection.canada.ca/en/preventive-controls/dairy-products/htst"
+  ],
+  "fact_notes": "Fact gate 1 Dec 2026 (4 sources). Script edits from ED.md: hook 'almost through' -> 'made it through the hold' and outro 'refused at the exit' -> 'turned back at the end of the hold' (diversion happens at the holding-tube outlet, before regenerator/cooler). No live per-drop residence-time measurement shown; hold time is a tested, sealed system setting. Holding tube slopes upward. Divert line returns to the constant-level (raw) tank. 161 °F/15 s applies to milk under 10 % fat without added sweeteners.",
+  "style": {
+    "font_set": "montserrat",
+    "highlight_color": "#FFB000",
+    "twist_card": {"bg": "#FFB000", "fg": "#1B1F24"}
+  },
+  "tts": {"model": "gemini-3.8-flash-tts", "fallback_model": "gemini-3.1-flash-tts-preview", "voice": "Sadaltager", "director_notes": "", "pause_between_beats": 0.5},
+  "music": null,
+  "render": {
+    "resolution": [1080, 1920],
+    "fps": 30,
+    "samples": 48,
+    "parallel": 1,
+    "libs": ["ed_milk"],
+    "lib_dirs": ["page3/quality"]
+  },
+  "beats": [
+    {
+      "id": "hook",
+      "text": "This milk made it through the hold. Why send it back?",
+      "shot": {"builder": "ed_milk", "params": {"view": "hook"},
+        "overlays": [{"type": "card", "text": "WHY SEND IT BACK?", "at": 0.3},
+                     {"type": "label", "text": "FINISHED SIDE", "at": 0.05, "anchor": "fwd"},
+                     {"type": "label", "text": "BACK TO RAW TANK", "cue": "send", "anchor": "div"}]}
+    },
+    {
+      "id": "tube",
+      "text": "In a continuous pasteurizer, getting hot is only part of the job. The product has to spend enough time at the required temperature.",
+      "shot": {"builder": "ed_milk", "params": {"view": "tube"},
+        "overlays": [{"type": "label", "text": "HOLDING TUBE", "cue": "continuous", "anchor": "tube"},
+                     {"type": "chips", "items": ["161 °F FOR 15 s"], "cues": ["time"]}]}
+    },
+    {
+      "id": "flow",
+      "text": "Push the same volume through faster and the trip through this tube gets shorter. That's why the allowed flow and the holding section are designed together.",
+      "shot": {"builder": "ed_milk", "params": {"view": "flow"},
+        "overlays": [{"type": "chips", "items": ["FASTER FLOW = SHORTER HOLD"], "cues": ["shorter"]}]}
+    },
+    {
+      "id": "divert",
+      "text": "Now look at the other requirement. If the measured temperature falls below the required limit, the flow-diversion system sends product away from the finished side.",
+      "shot": {"builder": "ed_milk", "params": {"view": "divert"},
+        "overlays": [{"type": "card", "text": "TWIST", "style": "twist", "cue": "other"},
+                     {"type": "label", "text": "FLOW-DIVERSION VALVE", "cue": "system", "anchor": "valve"}]}
+    },
+    {
+      "id": "outro",
+      "text": "The clock explains the tube. The thermometer explains this turn. That's how milk can have a route through the plant and still be turned back at the end of the hold.",
+      "shot": {"builder": "ed_milk", "params": {"view": "outro"},
+        "overlays": [{"type": "card", "text": "TIME + TEMPERATURE", "cue": "route"}]}
+    }
+  ],
+  "qc": {"duration_s": [40, 60]}
+}
