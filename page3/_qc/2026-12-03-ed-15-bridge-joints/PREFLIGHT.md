@@ -34,3 +34,12 @@ probe PASS on all 6 beats (min-dist 0.3 m; bearing 0.2 m; macro paper shot 0.15 
 - The trees are procedural blobs and the grass is flat at distance.
 - The cars are the Kenney kit (stylised).
 - The bearing beat is plain grey blocks; it needs a label to read.
+
+## v2 (after the chief's v1 review)
+`preflight_v2.jpg` (the hinge f120/f330 frames are carried over from v1, unchanged).
+1. Hook: low shot from the east approach looking back along the deck, with the finger joint in the foreground. Winter at the start: snow on the parapets, banks and fields, and a low, cold blue sun. From 1.0 to 2.1 s the snow melts, the sun warms and climbs, and the teeth go from a wide-open gap (~0.30 m) to nearly closed (~0.07 m) in one move (real 0.23 m travel).
+2. Bearing in context: weathered abutment seat, rust-streaked girder flange and web above, 4 anchor bolts with nuts, an orange filled-PTFE pad, polished stainless and the sole plate. A ghost of the start position plus an orange tick mark on the masonry plate. Slide 0.23 m.
+3. Ground: leafy_grass PBR plus large dry/dirt patches and lush clumps; worn dirt at the abutments and land piers; gravelly-sand banks with 46 boulders and mossy rocks; rippled water. 420 varied trees (broadleaf, 4 tones, and conifers, 6–24 m) kept at least 36 m from the river and 45 m from the bridge.
+4. Cars: they never come near the joint (westbound start mid-bridge and drive away; eastbound stay on the west approach). No close-ups.
+5. Weathering: concrete_wall_007 with wear plus vertical water streaks on the abutments, piers and parapets; rust-streaked paint on the girders; grime and rust on the finger plates.
+Gates: probe PASS and check_pops PASS on all 6 beats.
