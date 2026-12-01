@@ -32,3 +32,10 @@ probe PASS and check_pops PASS on all 6 beats.
 ## Known weak points
 - The other cars are the Kenney kit (stylised), seen in the mirrors and the top-down diagram.
 - Our own car is an interior hint only (door, sill, A-pillar, dash).
+
+## v2 (after the chief's v1 review)
+`preflight_v2.jpg`.
+- Kenney cars replaced by a hero car built from the ED ABS sedan shell: bevelled body, wheel arches, panel gaps, glass house with a dark interior, LED headlamps behind clear lenses, grille and number plate, 4 real tyres and rims, metallic PBR paint with clearcoat. Used for our car (red), the follower in both mirrors (silver) and the hidden car (blue).
+- Hinge: one clean n-gon cone each (narrow orange FLAT vs wide teal CONVEX, labelled). The teal cone grows on "wider" and takes in the blue car that the orange cone misses.
+- Outro: stays in the cabin and ends on the mirror and A-pillar (no floating pole). The hook frames the mirror tighter.
+- Gates: probe and check_pops PASS on all 6 beats.
