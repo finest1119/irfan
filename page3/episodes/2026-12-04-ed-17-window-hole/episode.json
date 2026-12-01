@@ -1,0 +1,204 @@
+{
+  "id": "2026-12-04-ed-17-window-hole",
+  "page": "everyday_decoded",
+  "pipeline": "v2",
+  "keyword": "airplane window hole",
+  "slug": "window-hole",
+  "title": "Why Airplane Windows Have a Tiny Hole",
+  "fb_caption": "Decoded: that tiny hole near the bottom of an airplane window is drilled there on purpose.\nA cabin window is three panes, not one. The outer pane is the structural one, the middle pane is a fail-safe backup, and the inner pane just protects against scratches. The hole in the middle pane lets cabin air into the gap, so the outer pane carries the pressure load and the backup stays rested. It also lets moisture out, so the window doesn't fog.",
+  "hashtags": [
+    "#EverydayDecoded",
+    "#HowItWorks",
+    "#Explained",
+    "#Aviation",
+    "#TravelTips"
+  ],
+  "engagement_comment": "Window seat or aisle? And have you ever spotted the hole? 👇",
+  "sources": [
+    "Gizmodo, 'Why Is There a Hole in Airplane Windows?' (interview with GKN Aerospace's Director of Technology): outer structural pane, middle fail-safe pane, inner scratch pane; the breather hole in the middle pane makes cabin pressure act on the outer pane and keeps the middle pane for emergencies. https://gizmodo.com/why-is-there-a-hole-in-airplane-windows-1703660371",
+    "Fortune, 'Why airplane windows have tiny holes' (2015): the breather hole makes the outer pane bear the pressure and releases moisture from the gap so the window stays fog-free. https://fortune.com/2015/06/01/airplane-window-holes/",
+    "GlobalAir / General Aviation News, 'Why do airplane windows have tiny holes?': hole in the middle pane equalizes pressure between the cabin and the air gap; prevents fogging. https://www.globalair.com/articles/why-do-airplane-windows-have-tiny-holes/11063"
+  ],
+  "fact_notes": "Fact gate 1 Dec 2026 (3 sources, GKN Aerospace interview as the primary). Hole is in the middle pane per GKN and GlobalAir (one source puts it in the inner pane for a 737 figure; the script says 'the middle one' only via the visual and says 'the hole lets cabin air into the gap'). No psi number stated. Outer pane = structural, middle = fail-safe, inner = scratch pane. Backup beat: GKN says the middle (fail-safe) pane is designed to hold cabin pressure if the outer pane fractures, an extremely rare event.",
+  "style": {
+    "font_set": "montserrat",
+    "highlight_color": "#FFB000",
+    "twist_card": {
+      "bg": "#FFB000",
+      "fg": "#1B1F24"
+    }
+  },
+  "tts": {
+    "model": "gemini-3.8-flash-tts",
+    "fallback_model": "gemini-3.1-flash-tts-preview",
+    "voice": "Sadaltager",
+    "director_notes": "",
+    "pause_between_beats": 0.35
+  },
+  "music": null,
+  "render": {
+    "resolution": [
+      1080,
+      1920
+    ],
+    "fps": 30,
+    "samples": 64,
+    "engine": "CYCLES",
+    "device": "NVIDIA",
+    "parallel": 1,
+    "libs": [
+      "ed_window"
+    ],
+    "lib_dirs": [
+      "page3/quality"
+    ]
+  },
+  "beats": [
+    {
+      "id": "hook",
+      "text": "This airplane window has a tiny hole drilled on purpose.",
+      "shot": {
+        "builder": "ed_window",
+        "params": {
+          "view": "hook"
+        },
+        "overlays": [
+          {
+            "type": "card",
+            "text": "THE HOLE IS ON PURPOSE",
+            "at": 0.15
+          }
+        ]
+      }
+    },
+    {
+      "id": "panes",
+      "text": "But the window isn't one sheet of plastic. It's three panes stacked with thin gaps between them.",
+      "shot": {
+        "builder": "ed_window",
+        "params": {
+          "view": "panes"
+        },
+        "overlays": [
+          {
+            "type": "chips",
+            "items": [
+              "OUTER",
+              "MIDDLE",
+              "INNER"
+            ],
+            "cues": [
+              "three",
+              "stacked",
+              "gaps"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "pressure",
+      "text": "So at cruise, the air inside the cabin pushes outward on every window. Outside, the air is much thinner, so nothing pushes back as hard.",
+      "shot": {
+        "builder": "ed_window",
+        "params": {
+          "view": "pressure"
+        },
+        "overlays": [
+          {
+            "type": "label",
+            "text": "CABIN AIR PUSHES OUT",
+            "cue": "pushing",
+            "anchor": "cabin"
+          }
+        ]
+      }
+    },
+    {
+      "id": "hinge",
+      "text": "You see, the hole lets cabin air into the gap between the panes. That leaves the outer pane carrying the whole load, while the middle one stays rested as a backup, like a spare tire you never drive on.",
+      "shot": {
+        "builder": "ed_window",
+        "params": {
+          "view": "hinge"
+        },
+        "overlays": [
+          {
+            "type": "card",
+            "text": "OUTER PANE TAKES THE LOAD",
+            "style": "twist",
+            "cue": "outer"
+          },
+          {
+            "type": "label",
+            "text": "BREATHER HOLE",
+            "cue": "hole",
+            "anchor": "hole"
+          }
+        ]
+      }
+    },
+    {
+      "id": "backup",
+      "text": "If the outer pane ever cracked, that rested middle pane would take over and hold the cabin air in.",
+      "shot": {
+        "builder": "ed_window",
+        "params": {
+          "view": "backup"
+        },
+        "overlays": [
+          {
+            "type": "label",
+            "text": "FAIL-SAFE PANE",
+            "cue": "middle",
+            "anchor": "middle"
+          }
+        ]
+      }
+    },
+    {
+      "id": "fog",
+      "text": "So the same hole also lets moist air out, and the gap doesn't fog up.",
+      "shot": {
+        "builder": "ed_window",
+        "params": {
+          "view": "fog"
+        },
+        "overlays": [
+          {
+            "type": "chips",
+            "items": [
+              "NO FOG"
+            ],
+            "cues": [
+              "fog"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "outro",
+      "text": "That's why the hole is there. It keeps the backup pane ready and your view clear.",
+      "shot": {
+        "builder": "ed_window",
+        "params": {
+          "view": "outro"
+        },
+        "overlays": [
+          {
+            "type": "card",
+            "text": "TINY HOLE, BIG JOB",
+            "cue": "ready"
+          }
+        ]
+      }
+    }
+  ],
+  "qc": {
+    "duration_s": [
+      40,
+      60
+    ]
+  }
+}
