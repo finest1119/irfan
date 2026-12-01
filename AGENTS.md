@@ -2,6 +2,8 @@
 
 Do every authorised step yourself now. Codex owns setup, Git sync, automation registration, production, final QC, booking verification and handback. Try the available authorised tools and app controls yourself. Ask Irfan only for a human-only action such as login, 2FA, CAPTCHA, a permission prompt, a physical action or a purchase. In short BM, name the blocker, machine, app, exact click or non-secret text and what you will resume. Passwords and codes go directly into the app. Continue independent work meanwhile, then verify the result and resume the blocked step yourself. Use recorded pilot and compilation approvals within their existing scope.
 
+**Never idle (Irfan, 1 Dec 2026).** Every machine works 24 h. When a job finishes or a render is handed off, take the next topic from the [topic backlog](codex/TOPIC-BACKLOG.md) without waiting. Do CPU prep (facts, script, storyboard) for the next reel while the GPU renders. Message the chief only with a stills sheet, a booking report or a block.
+
 **Log every action to `CODEX-LOG.md`** in MYT, including ownership, skips, IDs and blocks. Message the Mac chief only for a booking, decision or block. Where accessible, update dashboard rows in English on status changes. Its clock-based “posted” display needs Facebook read-back. [Dashboard fields](DASHBOARD-UPDATE.md)
 
 ## Start each takeover run
@@ -19,8 +21,8 @@ Times are **MYT (UTC+8), November 2026**. Count US slots by Eastern date. Check 
 | What Just Happened (WJH) · `1475508022311252` | Mac · `.env` | 3/day. One set starts at 21:00, then 01:30 and 08:00 the following date. The 07:00 automation owns the set. |
 | Self-Made Engineer (SME) · `1485761621285655` | Dell G15 · local `.env`. Mac comments use `.env.page2`. | First three ramp days at 3/day at 20:30, then 01:00 and 08:00. Five-slot plan adds 05:00 and 10:00. Build #1 had a specific 28 Nov 08:30 booking. Honour individually booked slots and actual Dell capacity. |
 | Everyday Decoded (ED, renamed Beyond Measure) · `1379706781903422` | Asus ROG · local `.env`. Mac comments use `.env.page3`. Use this ID for ED. | Max 3 per ET day until 29 Nov 22:00 MYT. Core slots 01:00, 06:00, 09:00 (12:00, 17:00, 20:00 ET). After handback, ramp to 5/day by adding 20:30 and 11:30 MYT. Next free slot, ≥2.5 h apart. |
-| Di Belakang Tabir (DBT) · `1455488984316806` | Dell · `@dibelakangtabirmy`, `.env.page4` (Irfan, 1 Dec 2026: Dell publishes). | Pilot trial proposal, 3/week. Tue 12:45, Thu 20:45, Sat 10:00. |
-| Kita Buat Dia (KBD) · `1501607803030816` | Dell · `@kitabuatdiamy`, `.env.page5` (Irfan, 1 Dec 2026: Dell publishes). | Pilot trial proposal, 3/week. Mon 20:45, Wed 12:45, Sun 20:45. |
+| Di Belakang Tabir (DBT) · `1455488984316806` | Dell · `@dibelakangtabirmy`, `.env.page4` (Irfan, 1 Dec 2026: Dell publishes). | Irfan, 1 Dec 2026: target 2 reels/day. Post as soon as a reel passes chief QC if inside a MYT window (09:00–13:00 or 18:30–21:00); otherwise hold for the next window. One reel per window. |
+| Kita Buat Dia (KBD) · `1501607803030816` | Dell · `@kitabuatdiamy`, `.env.page5` (Irfan, 1 Dec 2026: Dell publishes). | Irfan, 1 Dec 2026: target 2 reels/day. Post as soon as a reel passes chief QC if inside a MYT window (09:00–13:00 or 18:30–21:00); otherwise hold for the next window. One reel per window. |
 
 Both BM Pages exist. Release requires the matching identity, dedicated access and Irfan's pilot sign-off. The stock scheduler always reads the **local repo-root** `.env`. On the Mac that targets WJH. Use env filenames only. Never open, display, copy or commit secrets or authentication files. Keep personal emails out of the public repo. [Page records](page4/PAGES-CREATED.md) · [Approved identities](page4/DECISION.md)
 
