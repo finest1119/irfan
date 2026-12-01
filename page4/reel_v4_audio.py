@@ -3,7 +3,10 @@ import argparse
 import ctypes as ct
 import ctypes.util
 import difflib
-import fcntl
+try:
+    import fcntl  # POSIX only; only log_project() needs it (not used by assemble on Windows)
+except ImportError:
+    fcntl=None
 import hashlib
 import json
 import os
