@@ -1,0 +1,172 @@
+{
+  "id": "2026-12-04-ed-18-side-mirror",
+  "page": "everyday_decoded",
+  "pipeline": "v2",
+  "keyword": "objects in mirror closer",
+  "slug": "side-mirror",
+  "title": "Why Your Side Mirror Says Objects Are Closer",
+  "fb_caption": "Decoded: the passenger-side mirror shrinks the car behind you, and that's on purpose.\nA flat mirror shows true size but only a narrow slice of the next lane, so a whole car can sit just outside it. Curving the glass outward gathers a much wider view into the same mirror. The price is that everything looks smaller, and smaller reads as farther away. That's why U.S. rules require the warning printed right on the glass.",
+  "hashtags": [
+    "#EverydayDecoded",
+    "#HowItWorks",
+    "#Explained",
+    "#CarTips",
+    "#DrivingSafety"
+  ],
+  "engagement_comment": "Do you trust your passenger mirror, or do you always look over your shoulder? 👇",
+  "sources": [
+    "49 CFR 571.111 (FMVSS No. 111, Rear visibility), S5.4: a convex passenger-side mirror must have an average radius of curvature of 889 to 1,651 mm and carry the words 'Objects in Mirror Are Closer Than They Appear' in letters 4.8 to 6.4 mm high. https://www.law.cornell.edu/cfr/text/49/571.111",
+    "NHTSA interpretation (Kesler, Std. 111): convex mirrors give a wider field of view but make distance and speed harder to judge because objects look smaller; the warning addresses that. https://www.nhtsa.gov/interpretations/kesler23584"
+  ],
+  "fact_notes": "Fact gate 1 Dec 2026 (regulation + NHTSA). US driver-side outside mirror is flat (unit magnification); passenger-side may be convex with the warning. 4.8-6.4 mm letters ~ a quarter inch (6.35 mm). Minified image -> objects judged farther away. No claim that every car has a convex passenger mirror beyond US practice; script says 'U.S. rules'.",
+  "style": {
+    "font_set": "montserrat",
+    "highlight_color": "#FFB000",
+    "twist_card": {
+      "bg": "#FFB000",
+      "fg": "#1B1F24"
+    }
+  },
+  "tts": {
+    "model": "gemini-3.8-flash-tts",
+    "fallback_model": "gemini-3.1-flash-tts-preview",
+    "voice": "Sadaltager",
+    "director_notes": "",
+    "pause_between_beats": 0.35
+  },
+  "music": null,
+  "render": {
+    "resolution": [
+      1080,
+      1920
+    ],
+    "fps": 30,
+    "samples": 64,
+    "engine": "CYCLES",
+    "device": "NVIDIA",
+    "parallel": 1,
+    "libs": [
+      "ed_mirror"
+    ],
+    "lib_dirs": [
+      "page3/quality"
+    ]
+  },
+  "beats": [
+    {
+      "id": "hook",
+      "text": "This mirror shrinks the car behind you on purpose.",
+      "shot": {
+        "builder": "ed_mirror",
+        "params": {
+          "view": "hook"
+        },
+        "overlays": [
+          {
+            "type": "card",
+            "text": "SMALLER ON PURPOSE",
+            "at": 0.15
+          }
+        ]
+      }
+    },
+    {
+      "id": "flat",
+      "text": "But the driver's mirror is flat, so cars in it keep their true size. It only shows a narrow slice of the lane next to you.",
+      "shot": {
+        "builder": "ed_mirror",
+        "params": {
+          "view": "flat"
+        },
+        "overlays": [
+          {
+            "type": "label",
+            "text": "FLAT MIRROR",
+            "cue": "flat",
+            "anchor": "flat"
+          }
+        ]
+      }
+    },
+    {
+      "id": "blind",
+      "text": "So a whole car can sit just outside that slice, right beside you, and stay hidden while the lane looks clear. That's the blind spot.",
+      "shot": {
+        "builder": "ed_mirror",
+        "params": {
+          "view": "blind"
+        },
+        "overlays": [
+          {
+            "type": "label",
+            "text": "BLIND SPOT",
+            "cue": "blind",
+            "anchor": "blind"
+          }
+        ]
+      }
+    },
+    {
+      "id": "hinge",
+      "text": "You see, a mirror that bulges outward, like the back of a spoon, gathers light from a much wider angle. It fits more road into the same glass. The price is that everything looks smaller, and smaller reads as farther away.",
+      "shot": {
+        "builder": "ed_mirror",
+        "params": {
+          "view": "hinge"
+        },
+        "overlays": [
+          {
+            "type": "card",
+            "text": "WIDER VIEW, SMALLER CARS",
+            "style": "twist",
+            "cue": "wider"
+          }
+        ]
+      }
+    },
+    {
+      "id": "label",
+      "text": "So U.S. rules require the warning printed right on the glass, in letters about a quarter inch tall.",
+      "shot": {
+        "builder": "ed_mirror",
+        "params": {
+          "view": "label"
+        },
+        "overlays": [
+          {
+            "type": "chips",
+            "items": [
+              "49 CFR 571.111"
+            ],
+            "cues": [
+              "rules"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "outro",
+      "text": "That's why the passenger mirror trades true size for a wider view of the road beside you.",
+      "shot": {
+        "builder": "ed_mirror",
+        "params": {
+          "view": "outro"
+        },
+        "overlays": [
+          {
+            "type": "card",
+            "text": "CLOSER THAN IT LOOKS",
+            "cue": "trades"
+          }
+        ]
+      }
+    }
+  ],
+  "qc": {
+    "duration_s": [
+      40,
+      60
+    ]
+  }
+}
