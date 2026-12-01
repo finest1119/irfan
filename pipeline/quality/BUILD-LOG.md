@@ -207,3 +207,127 @@ Outputs: `page4/di-belakang-tabir/pilot_ed01/ab_v5/`.
   5. EEVEE raytraced refraction hides objects inside clear glass. For readable jugs, use a transparent BSDF with a Fresnel-mixed gloss.
   6. AgX desaturates highlights, so close skin under a nearby strip light reads pale. This was fixed with light linking that excludes the insert hand from that light.
   7. `bpy.context.window.scene` can be left on v3's Bullet settling scene. Reset it before calling any in-view or depsgraph helper.
+
+## Camera v6 (1 Dec 2026 MYT, Opus 5.5 builder; not committed)
+
+Basis: research/CAMERA-GAP-STARSHIP.md rev 2.
+
+### `pipeline/blender/wjh_oneshot.py` (replaced in one atomic write)
+- New opt-in keys under `render.quality_v5`:
+  - `camera`: `"v6"` (default `"v5"`)
+  - `split_s`: 0 means 9 s under v5 and 4 s under v6
+  - `drift_pct`: 7
+  - `whip_peak`: ≥1.15 switches to a nonic ease, +31 % peak at the same duration
+  - `whip_shutter`: e.g. 0.6, keys `motion_blur_shutter` across whips
+  - `follow_omega`: 6
+- `W.Follow(subject_fn, offset, lead, lens, aim_offset)`: a critically damped spring evaluated as a convolution over the past, so it is a pure function of t.
+- VIEWS entries may be `(fraction, view, move)`, with move one of push, rise, rise-, track, track-, orbit, orbit-, hold.
+  - Push stops at 45 % of the eye–aim distance, then continues as a track.
+- An auto-split warns that a mark is missing and inserts a one-way accent (22° orbit plus a 12 % push). It never re-pushes back and forth.
+- `Route.whips()` is new. The `legs` 6-tuples are kept, because `quad_jump` reads them.
+- **Verified:** without `camera`, `Route.at()` is byte-identical to the old module for every 24 fps sample of Starship, Spain and El Niño.
+
+### `pipeline/quality/lookgate.py`
+- New `flow` block: the report's phase-correlation method, numpy imported lazily, skipped with a note if numpy is missing.
+- Four motion gates, printed after the band table and written under `"gates"`. They WARN by default; `--motion-fail` makes a miss FAIL. `--no-flow` skips the flow block.
+- `--selftest` passes.
+- Port check against the report's numbers:
+
+  | Reel | Marks per 10 s | Longest still | p90 1-frame | Median |
+  |---|---|---|---|---|
+  | 13 ME reels, port (median) | 2.84 | 1.38 s | 66.4 | 5.6 |
+  | 13 ME reels, report | 3.0 | 1.4 s | 68 | 6.0 |
+  | Starship, port | 1.86 | 3.38 s | 27.2 | — |
+  | Starship, report | 1.7 | 3.4 s | 26 | — |
+
+### `pipeline/quality/campath.py` (new)
+- Offline route check: stubs bpy, captures the builder's VIEWS and projects world points.
+- Calibrated on Starship v5:
+  - median 4.7 vs 4.6 in the flow, 15 fast moves vs 15;
+  - p90 1-frame reads high because the flow saturates on whips;
+  - an orbit or rise about the aim reads as still.
+- Starship results:
+
+  | Run | Marks per 10 s | Longest still | Hold proxy |
+  |---|---|---|---|
+  | v5, whole reel | 1.74 | 5.9 s | 3.1 s |
+  | v6, flag only | 2.90 | 0.62 s | 0.54 s |
+  | v6 + `research/camera-v6/starship_views_v6.py` (Follow) | 2.90 | 0.62 s | 0.56 s |
+  | v5, 14.5–40.3 s | 1.16 | 5.67 s | — |
+  | v6, 14.5–40.3 s | 3.10 | 0.54 s | — |
+
+### Other files
+- `research/CAMERA-RULES-DRAFT.md`
+- `research/camera-v6/` (`starship_episode_v6.json`, `proxy_ab.sh`)
+
+### Proxy and open items
+- Proxy not run: Blender was busy.
+- Not checked: clearance (`--v5check`) and the EEVEE handling of the animated shutter.
+
+### Camera v6 follow-up after the audit
+- **Fix: `rise` no longer snaps a low or top-down mark.** The clamp on the change in elevation is now relative to the mark's starting elevation, not an absolute range.
+- **Continuity scan (30 fps poses):** no pops in either the flag-only v6 route or the Follow variant.
+- **v5 identity re-checked:** still byte-identical.
+- **Proxy B sets only `camera` = `v6`.** `whip_shutter` is not set there, because it is unverified.
+- **Gate caveat:** only 4 of the 13 ME reels pass all three flow gates.
+  - 3 miss on marks, 6 on the longest still, and 1 on p90.
+  - Keep the gates at WARN; do not turn on `--motion-fail` yet.
+- **Path-model numbers, not flow:** the flag-only v6 figure of 2.9 marks/10 s comes from the auto-split accents. Confirm it with the proxy and lookgate flow.
+
+## 1 Dec 2026 · Real-sample SFX library and rollout to every Page (Opus builder)
+
+### What changed
+- **Library.** 289 files, 162 MB on disk (cap: 3 GB). The list is `pipeline/quality/sfx_library.json` and the audio is in `assets/sfx/`, which is git-ignored (`.gitignore` now has `assets/sfx/`).
+  - Each entry records its kinds, role, duration, bytes, sha256, page and licence.
+  - `pipeline/quality/fetch_sfx.py` fetches the library. It is stdlib-only, runs on Windows and Mac, is resumable, verifies sha256, and reads only the listed archive members. `--check` reports 289/289 verified. A clean-room fetch (all Kenney and OpenGameArt files plus 3 Commons files) into scratch gave 222/222 OK.
+
+  | Source | Files | Licence |
+  |---|---|---|
+  | Kenney Impact Sounds, RPG Audio, Interface Sounds | 140 | CC0-1.0 |
+  | OpenGameArt pages showing CC0 only | 79 | CC0 |
+  | Wikimedia Commons | 70 | CC0; PD-self / PD-author (incl. pdsounds.org); 4 PD-USGov (3 NASA launch, 1 NIOSH) |
+
+- **Not used or blocked:**
+  - BigSoundBank: CC0, but it sits behind a Cloudflare bot challenge.
+  - Sonniss: multi-GB archives.
+  - Freesound: needs an account. Two Commons files are CC0 re-uploads from Freesound and are noted per entry.
+- **Speech removed.** Whisper found narration in NASA STS-26 and STS-41D, so both were dropped. Electricity-ar (CC BY-SA) and Swale (licence unclear) were dropped too, as were the freight train (mixed content) and the Alexa mall recording (possible announcements). Secondary tags were trimmed so each kind only draws files whose main content matches.
+- **`sfx.py`:**
+  - `render_sound()` takes a library sample and falls back to synthesis.
+  - The sample choice is seeded and sorted by id.
+  - Each sample gets ±60 cents of pitch and ±1 dB of gain.
+  - Beds use a crossfade loop. Sustained spots keep their attack and then loop. Contact spots start at their onset, and hammer plays 3 strikes.
+  - Levels are normalised as before.
+  - New kinds: machinery, traffic, birds, footsteps, door, metal_creak, liquid_pour, electrical_buzz.
+  - `kind:"file"` plays a local file, `cue.source` pins a cue to synth or to one id, and `SFX_LIBRARY=0` switches to synth only.
+  - `sfx_stats.json` reports `sources`.
+- **Hooks:**
+  - `pipeline/make_episode.py` gets `mix_sfx()` in `step_assemble_v2` and in the legacy assemble. It writes a draft `episodes/<ep>/sfx.json` when no sheet exists, falls back to voice-only on error, and is turned off by `REEL_SFX=0` or episode `"sfx": false`.
+  - `page4/reel_v4_audio.py` `build_audio` gets `mix_sfx()`. It builds the Timeline from rows and cards, uses `<pilot>/sfx.json` (writing a draft if it is missing), and mixes to −14 LUFS. `REEL_SFX=0` keeps the old −16 path.
+- **QC.** `pipeline/qc_full.py` `sfx_checks()` fails on:
+  - a missing stem, unless SFX is opted out;
+  - a silent stem;
+  - any 400 ms speech window with the SFX within 8 dB of the voice.
+
+  The pause and lead-silence checks now run on the voice track. For BM pilots, set `QC_SFX_DIR`.
+- `page3/tools/make_episode.py` is unchanged; the assemble hook auto-suggests.
+
+### Tests
+- `sfx.py --selftest` passes with the library and with `SFX_LIBRARY=0`.
+- `page3/tools/test_make_episode.py` 18 OK; `test_hometown_plan.py` 17 OK.
+- `page2/tools/test_oneshot.py` has 1 failure that was already there ("no placed builds yet"). The files involved were not touched.
+- `mix_sfx` was tested on a scratch copy of the Starship workdir (25 real cues and 1 synth) and on a synthetic BM voice (DBT, 7 real samples, exactly 20.000 s at 48 kHz). The gemini/TTS path was not run.
+
+### Demo v2
+- **File:** `output/starship-catch/sfx_demo/Starship catch SFX demo v2 (real).mp4`. Stems are in `sfx_demo/v2_real/`.
+- **Sources:** 27 real samples and 1 synth (the `air` bed). Re-rendered after the tag trim.
+- **Levels:** −14.1 LUFS, true peak −1.7 dBTP, LRA 2.8. Minimum speech margin 8.0 dB, with 0 windows under. `refcheck`: all four measures in range (gap −21.8, floor −31.6, sub −40.3, 0 dips).
+- **QC:** `qc_full.py` end to end with `QC_SFX_DIR` gave Auto PASS: pause check on `voice_norm.wav`, WER 0.022.
+- **Untouched (sha1 checked before and after):** the booked mp4 and fb copy, and the v1 demo with its stems.
+
+### Open
+- **Nobody has listened** to the library or to demo v2. Some picks are only approximate, such as the pencil sharpener and roof-window motor as `hydraulic`. Prune by id or pin `source`.
+- `air`, `room` beyond one file, and `birds` beyond one file are thin, so they fall back to synth.
+- **WARNING for concurrent sessions:** re-assembling an already-booked WJH/SME/ED episode now adds SFX by default. Use `REEL_SFX=0`. `qc_full` now flags reels without a stem unless SFX is opted out.
+- A stale `audio/sfx` stem is deleted before every mix (also in the page4 `REEL_SFX=0` path), so QC never passes a voice-only reel on an old stem.
+- A full Commons fetch takes about an hour per laptop because of Wikimedia's 429 rate limit (Retry-After 600 s). The originals are kept and decoded at mix time, not converted to 48 kHz.

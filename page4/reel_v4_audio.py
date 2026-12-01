@@ -229,6 +229,63 @@ def sound_effects(episode,duration):
     return bed
 
 
+def sfx_enabled():
+    return os.environ.get('REEL_SFX','1').strip().lower() not in ('0','off','false','no')
+
+
+def sfx_timeline(episode,rows,allcards,seconds):
+    """sfx.py Timeline from the pilot's beat rows and word-aligned caption cards (no timings.json here)."""
+    import sys
+    sys.path.insert(0,str(ROOT.parent/'pipeline'/'quality'))
+    import sfx as SFX
+    tl=SFX.Timeline(total=float(seconds))
+    ep={'id':episode.lower(),'page':episode,'beats':[]}
+    for i,(start,end,speech,cards) in enumerate(rows,1):
+        bid=f'b{i:02}'
+        tl.beats.append({'id':bid,'start':float(start),'end':float(end),'speech_start':float(start),'speech_end':float(end)})
+        ep['beats'].append({'id':bid,'text':speech})
+    for c in allcards:
+        bid=next((b['id'] for b in tl.beats if b['start']<=c['in']<b['end']),tl.beats[-1]['id'])
+        toks=c['text'].split()
+        for j,w in enumerate(toks):
+            tl.words.append({'word':w,'norm':re.sub(r'[^\w]','',w.lower()),'beat':bid,
+                             'start':c['in']+(c['out']-c['in'])*j/max(1,len(toks))})
+    return SFX,tl,ep
+
+
+def mix_sfx(episode,folder,rows,allcards,voice,seconds,work):
+    """Voice (24 kHz) + scene-matched SFX -> work/mix.wav (48 kHz mono, -14 LUFS). Cue sheet: <pilot>/sfx.json;
+    when missing, the suggester writes a draft there for review (BM keywords: hujan, paip, longkang, tukul, ...)."""
+    SFX,tl,ep=sfx_timeline(episode,rows,allcards,seconds)
+    side=folder/'sfx.json'
+    if side.exists():
+        sheet=json.loads(side.read_text())
+        if sheet.get('auto'):
+            auto=SFX.suggest(ep,tl,ep_path=str(folder))
+            dis=set(sheet.get('disable',[]))
+            for key in ('beds','cues'):
+                ids={c.get('id') for c in sheet.get(key,[]) if c.get('id')}
+                sheet[key]=[c for c in auto[key] if c['id'] not in dis and c['id'] not in ids]+sheet.get(key,[])
+            for k,v in auto.items(): sheet.setdefault(k,v)
+    else:
+        sheet=SFX.suggest(ep,tl,ep_path=str(folder))
+        sheet['_note']=('Draft from sfx.py suggest (auto, %s). Beats b01.. follow the SKRIP-BM-v2 rows. Review: prune '
+                        'cues on abstract words, time contacts to the shot, then rebuild audio.'%time.strftime('%Y-%m-%d %H:%M'))
+        side.write_text(json.dumps(sheet,ensure_ascii=False,indent=1)+'\n')
+        print(f'{episode}: no SFX cue sheet; wrote draft {side} ({len(sheet["beds"])} beds, {len(sheet["cues"])} cues)')
+    sheet['target_lufs']=-14.0
+    sheet.setdefault('limit_dbfs',-2.0)
+    write_wav(work/'voice.wav',np.clip(voice,-.99,.99))
+    v=SFX.read_audio(str(work/'voice.wav'))
+    n=int(round(seconds*SFX.SR)); v=np.pad(v,(0,max(0,n-len(v))))[:n]
+    y,stem,stats=SFX.mix(v,sheet,tl)
+    SFX.write_wav(str(work/'mix.wav'),y,bits=16)
+    SFX.write_wav(str(work/'sfx_stem.wav'),stem)
+    SFX.write_wav(str(work/'voice.wav'),v)
+    (work/'sfx_resolved.json').write_text(json.dumps(sheet,ensure_ascii=False,indent=1))
+    (work/'sfx_stats.json').write_text(json.dumps(stats,indent=1))
+
+
 def srt_time(t):
     ms=round(t*1000)
     return f'{ms//3600000:02}:{ms//60000%60:02}:{ms//1000%60:02},{ms%1000:03}'
@@ -303,17 +360,26 @@ def build_audio(episode,mode,project=None):
                 if b-a<.075: raise ValueError(f'Collapsed caption at beat {i}, card {j+1}')
                 allcards.append({'in':round(start+a,4),'out':round(start+b,4),'text':card})
             metadata.append({'source_project':None if guide else origin,'beat':i,'start':start,'end':end,'tempo':round(speed,4)})
-        # EBU loudness pass over speech + locally designed FX, with 1.5 dB true-peak headroom.
-        write_wav(work/'unmixed.wav',np.clip(mix*.80+sound_effects(episode,seconds),-.99,.99))
-        subprocess.run(['ffmpeg','-loglevel','error','-y','-i',str(work/'unmixed.wav'),'-af',
-                        'loudnorm=I=-16:TP=-1.5:LRA=8,aresample=48000,apad','-t',str(seconds),'-c:a','pcm_s16le',
-                        str(work/'mix.wav')],check=True)
+        if sfx_enabled():
+            # House audio (Irfan, 1 Dec 2026): scene-matched SFX (real CC0/PD samples, synthesis fallback) ducked
+            # under the voice, -14 LUFS / TP <= -1 like every other Page (pipeline/quality/sfx.py).
+            mix_sfx(episode,folder,rows,allcards,mix,seconds,work)
+        else:
+            # REEL_SFX=0: the original pilot path (re-assembling an already-approved cut byte-for-byte).
+            # EBU loudness pass over speech + locally designed FX, with 1.5 dB true-peak headroom.
+            write_wav(work/'unmixed.wav',np.clip(mix*.80+sound_effects(episode,seconds),-.99,.99))
+            subprocess.run(['ffmpeg','-loglevel','error','-y','-i',str(work/'unmixed.wav'),'-af',
+                            'loudnorm=I=-16:TP=-1.5:LRA=8,aresample=48000,apad','-t',str(seconds),'-c:a','pcm_s16le',
+                            str(work/'mix.wav')],check=True)
         manifest={'engine':'eSpeak NG' if guide else MODEL,'voice':('ms+m3' if episode=='KBD' else 'ms+m1') if guide else voice,
                   'google_project':project if not guide else None,'env_file':None,'duration':seconds,
                   'script_sha256':hashlib.sha256((folder/'SKRIP-BM-v2.md').read_bytes()).hexdigest(),'beats':metadata,'cards':allcards}
         (work/'cues.json').write_text(json.dumps(manifest,ensure_ascii=False,indent=2))
         (work/'sari-kata.srt').write_text(''.join(f"{n}\n{srt_time(c['in'])} --> {srt_time(c['out'])}\n{c['text']}\n\n" for n,c in enumerate(allcards,1)))
         for name in ('mix.wav','sari-kata.srt','cues.json'): (work/name).replace(target/name)
+        for name in ('voice.wav','sfx_stem.wav','sfx_stats.json','sfx_resolved.json'):
+            if (work/name).exists(): (work/name).replace(target/name)
+            elif (target/name).exists(): (target/name).unlink()   # no stale SFX stem after a REEL_SFX=0 rebuild
     if not guide: log_project(episode,project,voice)
     print(f'{episode}: {seconds}s; {len(allcards)} cards; {manifest["engine"]} {manifest["voice"]}')
 

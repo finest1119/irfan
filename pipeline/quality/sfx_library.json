@@ -1,0 +1,5277 @@
+{
+ "_about": "Real recorded SFX for pipeline/quality/sfx.py (Irfan, 1 Dec 2026: real sounds preferred, synthesis fallback). Audio lives in assets/sfx/ (git-ignored); fetch with: python pipeline/quality/fetch_sfx.py. Only CC0 or public-domain sources with no attribution requirement, fetched without login/API key. 'kinds' are sfx.py kind names; 'role' bed = long enough to loop as an ambience bed. Nobody has listened to every file yet: prune by id if one sounds wrong. Secondary tags were trimmed so each kind draws only files whose main content matches; a NASA STS-26/41D pair and a freight-train recording were dropped (speech / mixed content).",
+ "version": 1,
+ "sources": {
+  "kenney": {
+   "name": "Kenney audio packs (Impact Sounds, RPG Audio, Interface Sounds)",
+   "license": "CC0-1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "license_page": "https://kenney.nl/support",
+   "terms": "public domain (CC0); commercial use allowed; attribution not required"
+  },
+  "opengameart": {
+   "name": "OpenGameArt.org assets marked CC0 on their pages",
+   "license": "CC0-1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "license_page": "https://opengameart.org/content/faq",
+   "terms": "each listed page shows CC0 only (checked 1 Dec 2026)"
+  },
+  "wikimedia-commons": {
+   "name": "Wikimedia Commons audio files tagged CC0 or public domain with AttributionRequired=false",
+   "license": "per file (CC0-1.0, PD-self/PD-author incl. pdsounds.org, PD-USGov-NASA/NIOSH)",
+   "license_page": "https://commons.wikimedia.org/wiki/Commons:Licensing",
+   "terms": "license template read from each file page's wikitext on 1 Dec 2026"
+  }
+ },
+ "blocked": {
+  "bigsoundbank.com": "CC0 per https://bigsoundbank.com/licenses.html, but the site answers automated clients with a Cloudflare bot challenge (403); not worked around",
+  "sonniss-gdc": "multi-GB single archives; skipped (3 GB cap)",
+  "freesound": "needs an account/API key; not used directly"
+ },
+ "archives": {
+  "kenney:impact-sounds": {
+   "url": "kenney-signed:impact-sounds",
+   "page": "https://kenney.nl/assets/impact-sounds",
+   "license": "CC0-1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  "kenney:rpg-audio": {
+   "url": "kenney-signed:rpg-audio",
+   "page": "https://kenney.nl/assets/rpg-audio",
+   "license": "CC0-1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  "kenney:interface-sounds": {
+   "url": "kenney-signed:interface-sounds",
+   "page": "https://kenney.nl/assets/interface-sounds",
+   "license": "CC0-1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  "oga:swishes-sound-pack": {
+   "url": "https://opengameart.org/sites/default/files/swishes.zip",
+   "page": "https://opengameart.org/content/swishes-sound-pack",
+   "license": "CC0-1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  "oga:steam-release-sounds": {
+   "url": "https://opengameart.org/sites/default/files/steam_hisses.zip",
+   "page": "https://opengameart.org/content/steam-release-sounds",
+   "license": "CC0-1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  "oga:100-cc0-sfx": {
+   "url": "https://opengameart.org/sites/default/files/100-CC0-SFX_0.zip",
+   "page": "https://opengameart.org/content/100-cc0-sfx",
+   "license": "CC0-1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+  }
+ },
+ "files": [
+  {
+   "id": "kenney/impact-sounds/footstep_carpet_000",
+   "path": "kenney/impact-sounds/Audio/footstep_carpet_000.ogg",
+   "kinds": [
+    "footsteps"
+   ],
+   "role": "spot",
+   "dur": 0.145,
+   "bytes": 6353,
+   "sha256": "b9524658b52a99a20590f8feefc103088637fd13ea8ec35811aee785e1f2f330",
+   "source": "kenney",
+   "license": "CC0-1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://kenney.nl/assets/impact-sounds",
+   "author": "Kenney (kenney.nl)",
+   "archive": "kenney:impact-sounds",
+   "member": "Audio/footstep_carpet_000.ogg"
+  },
+  {
+   "id": "kenney/impact-sounds/footstep_carpet_001",
+   "path": "kenney/impact-sounds/Audio/footstep_carpet_001.ogg",
+   "kinds": [
+    "footsteps"
+   ],
+   "role": "spot",
+   "dur": 0.145,
+   "bytes": 6411,
+   "sha256": "9af3c3f76705107339e72036e4053bdca3eaa50ad31c8c929f42ce8d40e5d781",
+   "source": "kenney",
+   "license": "CC0-1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://kenney.nl/assets/impact-sounds",
+   "author": "Kenney (kenney.nl)",
+   "archive": "kenney:impact-sounds",
+   "member": "Audio/footstep_carpet_001.ogg"
+  },
+  {
+   "id": "kenney/impact-sounds/footstep_carpet_002",
+   "path": "kenney/impact-sounds/Audio/footstep_carpet_002.ogg",
+   "kinds": [
+    "footsteps"
+   ],
+   "role": "spot",
+   "dur": 0.145,
+   "bytes": 6411,
+   "sha256": "9af3c3f76705107339e72036e4053bdca3eaa50ad31c8c929f42ce8d40e5d781",
+   "source": "kenney",
+   "license": "CC0-1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://kenney.nl/assets/impact-sounds",
+   "author": "Kenney (kenney.nl)",
+   "archive": "kenney:impact-sounds",
+   "member": "Audio/footstep_carpet_002.ogg"
+  },
+  {
+   "id": "kenney/impact-sounds/footstep_carpet_003",
+   "path": "kenney/impact-sounds/Audio/footstep_carpet_003.ogg",
+   "kinds": [
+    "footsteps"
+   ],
+   "role": "spot",
+   "dur": 0.145,
+   "bytes": 6301,
+   "sha256": "4ae7454338d57c7d102145919ae653c7d010eb542797c4f25a1c7470be3a7e4c",
+   "source": "kenney",
+   "license": "CC0-1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://kenney.nl/assets/impact-sounds",
+   "author": "Kenney (kenney.nl)",
+   "archive": "kenney:impact-sounds",
+   "member": "Audio/footstep_carpet_003.ogg"
+  },
+  {
+   "id": "kenney/impact-sounds/footstep_carpet_004",
+   "path": "kenney/impact-sounds/Audio/footstep_carpet_004.ogg",
+   "kinds": [
+    "footsteps"
+   ],
+   "role": "spot",
+   "dur": 0.145,
+   "bytes": 6301,
+   "sha256": "4ae7454338d57c7d102145919ae653c7d010eb542797c4f25a1c7470be3a7e4c",
+   "source": "kenney",
+   "license": "CC0-1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://kenney.nl/assets/impact-sounds",
+   "author": "Kenney (kenney.nl)",
+   "archive": "kenney:impact-sounds",
+   "member": "Audio/footstep_carpet_004.ogg"
+  },
+  {
+   "id": "kenney/impact-sounds/footstep_concrete_000",
+   "path": "kenney/impact-sounds/Audio/footstep_concrete_000.ogg",
+   "kinds": [
+    "footsteps"
+   ],
+   "role": "spot",
+   "dur": 0.106,
+   "bytes": 5808,
+   "sha256": "d7267e183067757c92c169de2a379abea592cfca6b39bb2e8feea15221ad79fe",
+   "source": "kenney",
+   "license": "CC0-1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://kenney.nl/assets/impact-sounds",
+   "author": "Kenney (kenney.nl)",
+   "archive": "kenney:impact-sounds",
+   "member": "Audio/footstep_concrete_000.ogg"
+  },
+  {
+   "id": "kenney/impact-sounds/footstep_concrete_001",
+   "path": "kenney/impact-sounds/Audio/footstep_concrete_001.ogg",
+   "kinds": [
+    "footsteps"
+   ],
+   "role": "spot",
+   "dur": 0.108,
+   "bytes": 6308,
+   "sha256": "507a75eb19b897087855a3be3cf11a12d7fa37d143ad535eeebe0b8031c7325d",
+   "source": "kenney",
+   "license": "CC0-1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://kenney.nl/assets/impact-sounds",
+   "author": "Kenney (kenney.nl)",
+   "archive": "kenney:impact-sounds",
+   "member": "Audio/footstep_concrete_001.ogg"
+  },
+  {
+   "id": "kenney/impact-sounds/footstep_concrete_002",
+   "path": "kenney/impact-sounds/Audio/footstep_concrete_002.ogg",
+   "kinds": [
+    "footsteps"
+   ],
+   "role": "spot",
+   "dur": 0.113,
+   "bytes": 6255,
+   "sha256": "b21fa546d74941196b25da8a20b7010abd8c05c4fcf93545d1f344e66a664e13",
+   "source": "kenney",
+   "license": "CC0-1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://kenney.nl/assets/impact-sounds",
+   "author": "Kenney (kenney.nl)",
+   "archive": "kenney:impact-sounds",
+   "member": "Audio/footstep_concrete_002.ogg"
+  },
+  {
+   "id": "kenney/impact-sounds/footstep_concrete_003",
+   "path": "kenney/impact-sounds/Audio/footstep_concrete_003.ogg",
+   "kinds": [
+    "footsteps"
+   ],
+   "role": "spot",
+   "dur": 0.11,
+   "bytes": 5805,
+   "sha256": "8b513c2f0316324060b9174b8f28df6c2147418c506e6a53b77f18e149a5547b",
+   "source": "kenney",
+   "license": "CC0-1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://kenney.nl/assets/impact-sounds",
+   "author": "Kenney (kenney.nl)",
+   "archive": "kenney:impact-sounds",
+   "member": "Audio/footstep_concrete_003.ogg"
+  },
+  {
+   "id": "kenney/impact-sounds/footstep_concrete_004",
+   "path": "kenney/impact-sounds/Audio/footstep_concrete_004.ogg",
+   "kinds": [
+    "footsteps"
+   ],
+   "role": "spot",
+   "dur": 0.114,
+   "bytes": 5912,
+   "sha256": "24dd8db2413e5b81ad181e1205c12a1c7801da5f85715d471b92a4b2f632e45e",
+   "source": "kenney",
+   "license": "CC0-1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://kenney.nl/assets/impact-sounds",
+   "author": "Kenney (kenney.nl)",
+   "archive": "kenney:impact-sounds",
+   "member": "Audio/footstep_concrete_004.ogg"
+  },
+  {
+   "id": "kenney/impact-sounds/footstep_grass_000",
+   "path": "kenney/impact-sounds/Audio/footstep_grass_000.ogg",
+   "kinds": [
+    "footsteps"
+   ],
+   "role": "spot",
+   "dur": 0.778,
+   "bytes": 8290,
+   "sha256": "9d49497777405d78d7cf7f2888e28277f3a23192300cfd1d79d54876b20f479f",
+   "source": "kenney",
+   "license": "CC0-1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://kenney.nl/assets/impact-sounds",
+   "author": "Kenney (kenney.nl)",
+   "archive": "kenney:impact-sounds",
+   "member": "Audio/footstep_grass_000.ogg"
+  },
+  {
+   "id": "kenney/impact-sounds/footstep_grass_001",
+   "path": "kenney/impact-sounds/Audio/footstep_grass_001.ogg",
+   "kinds": [
+    "footsteps"
+   ],
+   "role": "spot",
+   "dur": 0.674,
+   "bytes": 8313,
+   "sha256": "fb28781bd22b2eefdc14077f1adf5c94d7fe9c3a130194633b55f3e0d39d9f04",
+   "source": "kenney",
+   "license": "CC0-1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://kenney.nl/assets/impact-sounds",
+   "author": "Kenney (kenney.nl)",
+   "archive": "kenney:impact-sounds",
+   "member": "Audio/footstep_grass_001.ogg"
+  },
+  {
+   "id": "kenney/impact-sounds/footstep_grass_002",
+   "path": "kenney/impact-sounds/Audio/footstep_grass_002.ogg",
+   "kinds": [
+    "footsteps"
+   ],
+   "role": "spot",
+   "dur": 0.692,
+   "bytes": 8278,
+   "sha256": "73a520139f5be716a403bfe9c80e0e94d1e61d8e9de04a354b336392164b53dc",
+   "source": "kenney",
+   "license": "CC0-1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://kenney.nl/assets/impact-sounds",
+   "author": "Kenney (kenney.nl)",
+   "archive": "kenney:impact-sounds",
+   "member": "Audio/footstep_grass_002.ogg"
+  },
+  {
+   "id": "kenney/impact-sounds/footstep_grass_003",
+   "path": "kenney/impact-sounds/Audio/footstep_grass_003.ogg",
+   "kinds": [
+    "footsteps"
+   ],
+   "role": "spot",
+   "dur": 0.669,
+   "bytes": 8129,
+   "sha256": "0546e1d8ab2def714425701a18bd34c5ee2794b12e858e5b595aabcf38a34137",
+   "source": "kenney",
+   "license": "CC0-1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://kenney.nl/assets/impact-sounds",
+   "author": "Kenney (kenney.nl)",
+   "archive": "kenney:impact-sounds",
+   "member": "Audio/footstep_grass_003.ogg"
+  },
+  {
+   "id": "kenney/impact-sounds/footstep_grass_004",
+   "path": "kenney/impact-sounds/Audio/footstep_grass_004.ogg",
+   "kinds": [
+    "footsteps"
+   ],
+   "role": "spot",
+   "dur": 0.59,
+   "bytes": 7800,
+   "sha256": "086fd4ab3546a507ea5f5c759a9a10e535c95ade13705c238bc0eeffd7d4e8ba",
+   "source": "kenney",
+   "license": "CC0-1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://kenney.nl/assets/impact-sounds",
+   "author": "Kenney (kenney.nl)",
+   "archive": "kenney:impact-sounds",
+   "member": "Audio/footstep_grass_004.ogg"
+  },
+  {
+   "id": "kenney/impact-sounds/footstep_snow_000",
+   "path": "kenney/impact-sounds/Audio/footstep_snow_000.ogg",
+   "kinds": [
+    "footsteps"
+   ],
+   "role": "spot",
+   "dur": 0.374,
+   "bytes": 7880,
+   "sha256": "c05fa4a9dc9a7aabc04996466fb589537e49af76de9998d8f9e6270ec92dcef7",
+   "source": "kenney",
+   "license": "CC0-1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://kenney.nl/assets/impact-sounds",
+   "author": "Kenney (kenney.nl)",
+   "archive": "kenney:impact-sounds",
+   "member": "Audio/footstep_snow_000.ogg"
+  },
+  {
+   "id": "kenney/impact-sounds/footstep_snow_001",
+   "path": "kenney/impact-sounds/Audio/footstep_snow_001.ogg",
+   "kinds": [
+    "footsteps"
+   ],
+   "role": "spot",
+   "dur": 0.374,
+   "bytes": 7794,
+   "sha256": "980fb9a1c9227aed7995067b0357f373053337f2416316db8ea0438418542fb4",
+   "source": "kenney",
+   "license": "CC0-1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://kenney.nl/assets/impact-sounds",
+   "author": "Kenney (kenney.nl)",
+   "archive": "kenney:impact-sounds",
+   "member": "Audio/footstep_snow_001.ogg"
+  },
+  {
+   "id": "kenney/impact-sounds/footstep_snow_002",
+   "path": "kenney/impact-sounds/Audio/footstep_snow_002.ogg",
+   "kinds": [
+    "footsteps"
+   ],
+   "role": "spot",
+   "dur": 0.374,
+   "bytes": 7694,
+   "sha256": "db52bafdc66304f3b999f2c29227826c65993916e630ac2ffbca17d07b263178",
+   "source": "kenney",
+   "license": "CC0-1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://kenney.nl/assets/impact-sounds",
+   "author": "Kenney (kenney.nl)",
+   "archive": "kenney:impact-sounds",
+   "member": "Audio/footstep_snow_002.ogg"
+  },
+  {
+   "id": "kenney/impact-sounds/footstep_snow_003",
+   "path": "kenney/impact-sounds/Audio/footstep_snow_003.ogg",
+   "kinds": [
+    "footsteps"
+   ],
+   "role": "spot",
+   "dur": 0.374,
+   "bytes": 7860,
+   "sha256": "68272e3f1cabcabd02d328fd344454d7c04cb58b5a86972fcdd858f845e3d007",
+   "source": "kenney",
+   "license": "CC0-1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://kenney.nl/assets/impact-sounds",
+   "author": "Kenney (kenney.nl)",
+   "archive": "kenney:impact-sounds",
+   "member": "Audio/footstep_snow_003.ogg"
+  },
+  {
+   "id": "kenney/impact-sounds/footstep_snow_004",
+   "path": "kenney/impact-sounds/Audio/footstep_snow_004.ogg",
+   "kinds": [
+    "footsteps"
+   ],
+   "role": "spot",
+   "dur": 0.374,
+   "bytes": 7630,
+   "sha256": "7fe9ce5f5732aaa0a50ef02bb1ac162c27f6bd85214e86aaea6e13e7a41dbc00",
+   "source": "kenney",
+   "license": "CC0-1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://kenney.nl/assets/impact-sounds",
+   "author": "Kenney (kenney.nl)",
+   "archive": "kenney:impact-sounds",
+   "member": "Audio/footstep_snow_004.ogg"
+  },
+  {
+   "id": "kenney/impact-sounds/footstep_wood_000",
+   "path": "kenney/impact-sounds/Audio/footstep_wood_000.ogg",
+   "kinds": [
+    "footsteps"
+   ],
+   "role": "spot",
+   "dur": 0.25,
+   "bytes": 5949,
+   "sha256": "5f1c252942a220d658121bd9417448cd19649ded9fff2ff15f6e50899373ce8e",
+   "source": "kenney",
+   "license": "CC0-1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://kenney.nl/assets/impact-sounds",
+   "author": "Kenney (kenney.nl)",
+   "archive": "kenney:impact-sounds",
+   "member": "Audio/footstep_wood_000.ogg"
+  },
+  {
+   "id": "kenney/impact-sounds/footstep_wood_001",
+   "path": "kenney/impact-sounds/Audio/footstep_wood_001.ogg",
+   "kinds": [
+    "footsteps"
+   ],
+   "role": "spot",
+   "dur": 0.252,
+   "bytes": 5929,
+   "sha256": "e4f68e1c9fd55b4dc8ca89ed2bbab6f200171bc54bdc18aa96b80d8e7336f462",
+   "source": "kenney",
+   "license": "CC0-1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://kenney.nl/assets/impact-sounds",
+   "author": "Kenney (kenney.nl)",
+   "archive": "kenney:impact-sounds",
+   "member": "Audio/footstep_wood_001.ogg"
+  },
+  {
+   "id": "kenney/impact-sounds/footstep_wood_002",
+   "path": "kenney/impact-sounds/Audio/footstep_wood_002.ogg",
+   "kinds": [
+    "footsteps"
+   ],
+   "role": "spot",
+   "dur": 0.251,
+   "bytes": 5895,
+   "sha256": "9ff095b05cee5eec40b081defe3f0eef7232bb16d4865ce03b9f6dbab875cfdd",
+   "source": "kenney",
+   "license": "CC0-1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://kenney.nl/assets/impact-sounds",
+   "author": "Kenney (kenney.nl)",
+   "archive": "kenney:impact-sounds",
+   "member": "Audio/footstep_wood_002.ogg"
+  },
+  {
+   "id": "kenney/impact-sounds/footstep_wood_003",
+   "path": "kenney/impact-sounds/Audio/footstep_wood_003.ogg",
+   "kinds": [
+    "footsteps"
+   ],
+   "role": "spot",
+   "dur": 0.252,
+   "bytes": 6207,
+   "sha256": "2a68a083daa9eda08fed0ea5da5280dfbe0de226196c576be02f95259dd139d9",
+   "source": "kenney",
+   "license": "CC0-1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://kenney.nl/assets/impact-sounds",
+   "author": "Kenney (kenney.nl)",
+   "archive": "kenney:impact-sounds",
+   "member": "Audio/footstep_wood_003.ogg"
+  },
+  {
+   "id": "kenney/impact-sounds/footstep_wood_004",
+   "path": "kenney/impact-sounds/Audio/footstep_wood_004.ogg",
+   "kinds": [
+    "footsteps"
+   ],
+   "role": "spot",
+   "dur": 0.248,
+   "bytes": 5799,
+   "sha256": "b33e0854e2b3f6b6492e25c25ef8f90447a332f7c6bb25dd02edced9581d3441",
+   "source": "kenney",
+   "license": "CC0-1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://kenney.nl/assets/impact-sounds",
+   "author": "Kenney (kenney.nl)",
+   "archive": "kenney:impact-sounds",
+   "member": "Audio/footstep_wood_004.ogg"
+  },
+  {
+   "id": "kenney/impact-sounds/impactGeneric_light_000",
+   "path": "kenney/impact-sounds/Audio/impactGeneric_light_000.ogg",
+   "kinds": [
+    "impact"
+   ],
+   "role": "spot",
+   "dur": 0.139,
+   "bytes": 5827,
+   "sha256": "f0e982611e97512fee5f777986b67e8b435434b601f94992ec044f7e89fb5acb",
+   "source": "kenney",
+   "license": "CC0-1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://kenney.nl/assets/impact-sounds",
+   "author": "Kenney (kenney.nl)",
+   "archive": "kenney:impact-sounds",
+   "member": "Audio/impactGeneric_light_000.ogg"
+  },
+  {
+   "id": "kenney/impact-sounds/impactGeneric_light_001",
+   "path": "kenney/impact-sounds/Audio/impactGeneric_light_001.ogg",
+   "kinds": [
+    "impact"
+   ],
+   "role": "spot",
+   "dur": 0.118,
+   "bytes": 5636,
+   "sha256": "c3cd1c073d186ae8fa35788ba94de581f1826e7427a7bb26490b2695fac18efa",
+   "source": "kenney",
+   "license": "CC0-1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://kenney.nl/assets/impact-sounds",
+   "author": "Kenney (kenney.nl)",
+   "archive": "kenney:impact-sounds",
+   "member": "Audio/impactGeneric_light_001.ogg"
+  },
+  {
+   "id": "kenney/impact-sounds/impactGeneric_light_002",
+   "path": "kenney/impact-sounds/Audio/impactGeneric_light_002.ogg",
+   "kinds": [
+    "impact"
+   ],
+   "role": "spot",
+   "dur": 0.14,
+   "bytes": 5795,
+   "sha256": "d0bf60905b59ff630ffe01eb0edeeacd2504eaa8fb6523aeef7d2458b78264d3",
+   "source": "kenney",
+   "license": "CC0-1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://kenney.nl/assets/impact-sounds",
+   "author": "Kenney (kenney.nl)",
+   "archive": "kenney:impact-sounds",
+   "member": "Audio/impactGeneric_light_002.ogg"
+  },
+  {
+   "id": "kenney/impact-sounds/impactGeneric_light_003",
+   "path": "kenney/impact-sounds/Audio/impactGeneric_light_003.ogg",
+   "kinds": [
+    "impact"
+   ],
+   "role": "spot",
+   "dur": 0.138,
+   "bytes": 5792,
+   "sha256": "0e8896706130f6bc88cdf1f0157aaacdbe88dce86cf0330f9136e44eb1209e81",
+   "source": "kenney",
+   "license": "CC0-1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://kenney.nl/assets/impact-sounds",
+   "author": "Kenney (kenney.nl)",
+   "archive": "kenney:impact-sounds",
+   "member": "Audio/impactGeneric_light_003.ogg"
+  },
+  {
+   "id": "kenney/impact-sounds/impactGeneric_light_004",
+   "path": "kenney/impact-sounds/Audio/impactGeneric_light_004.ogg",
+   "kinds": [
+    "impact"
+   ],
+   "role": "spot",
+   "dur": 0.14,
+   "bytes": 5747,
+   "sha256": "f906fa3a37acc4372787b496efcedefa2856045d5ec9456a3bd6c303c0eabb41",
+   "source": "kenney",
+   "license": "CC0-1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://kenney.nl/assets/impact-sounds",
+   "author": "Kenney (kenney.nl)",
+   "archive": "kenney:impact-sounds",
+   "member": "Audio/impactGeneric_light_004.ogg"
+  },
+  {
+   "id": "kenney/impact-sounds/impactMetal_heavy_000",
+   "path": "kenney/impact-sounds/Audio/impactMetal_heavy_000.ogg",
+   "kinds": [
+    "metal_clank"
+   ],
+   "role": "spot",
+   "dur": 0.168,
+   "bytes": 6110,
+   "sha256": "e07045693e4a2b3d165c424e3dab4c781d9ff8880a386880ac89a51315d7f831",
+   "source": "kenney",
+   "license": "CC0-1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://kenney.nl/assets/impact-sounds",
+   "author": "Kenney (kenney.nl)",
+   "archive": "kenney:impact-sounds",
+   "member": "Audio/impactMetal_heavy_000.ogg"
+  },
+  {
+   "id": "kenney/impact-sounds/impactMetal_heavy_001",
+   "path": "kenney/impact-sounds/Audio/impactMetal_heavy_001.ogg",
+   "kinds": [
+    "metal_clank"
+   ],
+   "role": "spot",
+   "dur": 0.359,
+   "bytes": 7279,
+   "sha256": "83554049f81f4db9209379e103c30bfa63f65c42189a03f300b045c2c82e23ae",
+   "source": "kenney",
+   "license": "CC0-1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://kenney.nl/assets/impact-sounds",
+   "author": "Kenney (kenney.nl)",
+   "archive": "kenney:impact-sounds",
+   "member": "Audio/impactMetal_heavy_001.ogg"
+  },
+  {
+   "id": "kenney/impact-sounds/impactMetal_heavy_002",
+   "path": "kenney/impact-sounds/Audio/impactMetal_heavy_002.ogg",
+   "kinds": [
+    "metal_clank"
+   ],
+   "role": "spot",
+   "dur": 0.117,
+   "bytes": 5634,
+   "sha256": "b914c8f1eb7c0f34bb165d7c77f4be0351f6be0660c13c53e65424e262e2c093",
+   "source": "kenney",
+   "license": "CC0-1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://kenney.nl/assets/impact-sounds",
+   "author": "Kenney (kenney.nl)",
+   "archive": "kenney:impact-sounds",
+   "member": "Audio/impactMetal_heavy_002.ogg"
+  },
+  {
+   "id": "kenney/impact-sounds/impactMetal_heavy_003",
+   "path": "kenney/impact-sounds/Audio/impactMetal_heavy_003.ogg",
+   "kinds": [
+    "metal_clank"
+   ],
+   "role": "spot",
+   "dur": 0.207,
+   "bytes": 6209,
+   "sha256": "b0f2ba4dabde9a87eb9c188a19d31e0c2300fd321adeba08d3b9b8aa011d7037",
+   "source": "kenney",
+   "license": "CC0-1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://kenney.nl/assets/impact-sounds",
+   "author": "Kenney (kenney.nl)",
+   "archive": "kenney:impact-sounds",
+   "member": "Audio/impactMetal_heavy_003.ogg"
+  },
+  {
+   "id": "kenney/impact-sounds/impactMetal_heavy_004",
+   "path": "kenney/impact-sounds/Audio/impactMetal_heavy_004.ogg",
+   "kinds": [
+    "metal_clank"
+   ],
+   "role": "spot",
+   "dur": 0.134,
+   "bytes": 5788,
+   "sha256": "6d65b463c0555dd5be16b8db6d2cbe23a94e07a4637779b8ad17d0db3e500a87",
+   "source": "kenney",
+   "license": "CC0-1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://kenney.nl/assets/impact-sounds",
+   "author": "Kenney (kenney.nl)",
+   "archive": "kenney:impact-sounds",
+   "member": "Audio/impactMetal_heavy_004.ogg"
+  },
+  {
+   "id": "kenney/impact-sounds/impactMetal_light_000",
+   "path": "kenney/impact-sounds/Audio/impactMetal_light_000.ogg",
+   "kinds": [
+    "metal_clank"
+   ],
+   "role": "spot",
+   "dur": 0.351,
+   "bytes": 7651,
+   "sha256": "33b5e6e37c6e9d54e07bf5a89b12c76e879f40c1ea83cdd82714df1d6f9fec6d",
+   "source": "kenney",
+   "license": "CC0-1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://kenney.nl/assets/impact-sounds",
+   "author": "Kenney (kenney.nl)",
+   "archive": "kenney:impact-sounds",
+   "member": "Audio/impactMetal_light_000.ogg"
+  },
+  {
+   "id": "kenney/impact-sounds/impactMetal_light_001",
+   "path": "kenney/impact-sounds/Audio/impactMetal_light_001.ogg",
+   "kinds": [
+    "metal_clank"
+   ],
+   "role": "spot",
+   "dur": 0.252,
+   "bytes": 6967,
+   "sha256": "fba69c467ddd85da7b1d82e259f936b876d9ba6a3d6f1b24bdd10468e46bfe08",
+   "source": "kenney",
+   "license": "CC0-1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://kenney.nl/assets/impact-sounds",
+   "author": "Kenney (kenney.nl)",
+   "archive": "kenney:impact-sounds",
+   "member": "Audio/impactMetal_light_001.ogg"
+  },
+  {
+   "id": "kenney/impact-sounds/impactMetal_light_002",
+   "path": "kenney/impact-sounds/Audio/impactMetal_light_002.ogg",
+   "kinds": [
+    "metal_clank"
+   ],
+   "role": "spot",
+   "dur": 0.236,
+   "bytes": 6804,
+   "sha256": "25a96f90a9a1f88a531e824e126f0519504625e5635e65a72e4f31611428db29",
+   "source": "kenney",
+   "license": "CC0-1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://kenney.nl/assets/impact-sounds",
+   "author": "Kenney (kenney.nl)",
+   "archive": "kenney:impact-sounds",
+   "member": "Audio/impactMetal_light_002.ogg"
+  },
+  {
+   "id": "kenney/impact-sounds/impactMetal_light_003",
+   "path": "kenney/impact-sounds/Audio/impactMetal_light_003.ogg",
+   "kinds": [
+    "metal_clank"
+   ],
+   "role": "spot",
+   "dur": 0.482,
+   "bytes": 9023,
+   "sha256": "92d5db6bfc672d9dc1b4f390b2900504f013187fa36335472554fafefa9050b1",
+   "source": "kenney",
+   "license": "CC0-1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://kenney.nl/assets/impact-sounds",
+   "author": "Kenney (kenney.nl)",
+   "archive": "kenney:impact-sounds",
+   "member": "Audio/impactMetal_light_003.ogg"
+  },
+  {
+   "id": "kenney/impact-sounds/impactMetal_light_004",
+   "path": "kenney/impact-sounds/Audio/impactMetal_light_004.ogg",
+   "kinds": [
+    "metal_clank"
+   ],
+   "role": "spot",
+   "dur": 0.213,
+   "bytes": 6675,
+   "sha256": "9b1c35820fba507081261f19ab5f461f69a5e2627a7d91acdb73ca3cfc997979",
+   "source": "kenney",
+   "license": "CC0-1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://kenney.nl/assets/impact-sounds",
+   "author": "Kenney (kenney.nl)",
+   "archive": "kenney:impact-sounds",
+   "member": "Audio/impactMetal_light_004.ogg"
+  },
+  {
+   "id": "kenney/impact-sounds/impactMetal_medium_000",
+   "path": "kenney/impact-sounds/Audio/impactMetal_medium_000.ogg",
+   "kinds": [
+    "metal_clank"
+   ],
+   "role": "spot",
+   "dur": 0.272,
+   "bytes": 7117,
+   "sha256": "a96f879fec0864a8938e0c745b6996a6c5679c16a234ce31a01cc995e8401003",
+   "source": "kenney",
+   "license": "CC0-1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://kenney.nl/assets/impact-sounds",
+   "author": "Kenney (kenney.nl)",
+   "archive": "kenney:impact-sounds",
+   "member": "Audio/impactMetal_medium_000.ogg"
+  },
+  {
+   "id": "kenney/impact-sounds/impactMetal_medium_001",
+   "path": "kenney/impact-sounds/Audio/impactMetal_medium_001.ogg",
+   "kinds": [
+    "metal_clank"
+   ],
+   "role": "spot",
+   "dur": 0.143,
+   "bytes": 6151,
+   "sha256": "e8a9eaba7c4d27422e4eeb3e6c7100d5d7dc0f83e005efc98c960adcc5265337",
+   "source": "kenney",
+   "license": "CC0-1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://kenney.nl/assets/impact-sounds",
+   "author": "Kenney (kenney.nl)",
+   "archive": "kenney:impact-sounds",
+   "member": "Audio/impactMetal_medium_001.ogg"
+  },
+  {
+   "id": "kenney/impact-sounds/impactMetal_medium_002",
+   "path": "kenney/impact-sounds/Audio/impactMetal_medium_002.ogg",
+   "kinds": [
+    "metal_clank"
+   ],
+   "role": "spot",
+   "dur": 0.119,
+   "bytes": 5857,
+   "sha256": "7e89ce2ca0dbda95ea2b78d4b50791cab35c10d20e9f5ccd45dd0b00e99ff548",
+   "source": "kenney",
+   "license": "CC0-1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://kenney.nl/assets/impact-sounds",
+   "author": "Kenney (kenney.nl)",
+   "archive": "kenney:impact-sounds",
+   "member": "Audio/impactMetal_medium_002.ogg"
+  },
+  {
+   "id": "kenney/impact-sounds/impactMetal_medium_003",
+   "path": "kenney/impact-sounds/Audio/impactMetal_medium_003.ogg",
+   "kinds": [
+    "metal_clank"
+   ],
+   "role": "spot",
+   "dur": 0.254,
+   "bytes": 6964,
+   "sha256": "2a185e2e57211d02c1bdd33b872d6b6a2fe83e6c14f4e56f426a95e717acf08e",
+   "source": "kenney",
+   "license": "CC0-1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://kenney.nl/assets/impact-sounds",
+   "author": "Kenney (kenney.nl)",
+   "archive": "kenney:impact-sounds",
+   "member": "Audio/impactMetal_medium_003.ogg"
+  },
+  {
+   "id": "kenney/impact-sounds/impactMetal_medium_004",
+   "path": "kenney/impact-sounds/Audio/impactMetal_medium_004.ogg",
+   "kinds": [
+    "metal_clank"
+   ],
+   "role": "spot",
+   "dur": 0.109,
+   "bytes": 5744,
+   "sha256": "03e10f800199c7166208e41c11cf4acfac6cc265467f02357da71972bc967295",
+   "source": "kenney",
+   "license": "CC0-1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://kenney.nl/assets/impact-sounds",
+   "author": "Kenney (kenney.nl)",
+   "archive": "kenney:impact-sounds",
+   "member": "Audio/impactMetal_medium_004.ogg"
+  },
+  {
+   "id": "kenney/impact-sounds/impactMining_000",
+   "path": "kenney/impact-sounds/Audio/impactMining_000.ogg",
+   "kinds": [
+    "hammer"
+   ],
+   "role": "spot",
+   "dur": 0.937,
+   "bytes": 12035,
+   "sha256": "36b4ea107222d073c67ca64dde26944975609202d5090b2f2021213c1a7e35cd",
+   "source": "kenney",
+   "license": "CC0-1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://kenney.nl/assets/impact-sounds",
+   "author": "Kenney (kenney.nl)",
+   "archive": "kenney:impact-sounds",
+   "member": "Audio/impactMining_000.ogg"
+  },
+  {
+   "id": "kenney/impact-sounds/impactMining_001",
+   "path": "kenney/impact-sounds/Audio/impactMining_001.ogg",
+   "kinds": [
+    "hammer"
+   ],
+   "role": "spot",
+   "dur": 0.869,
+   "bytes": 11481,
+   "sha256": "61235a18de3f3d92118235398222dbf51d448f1be70b1c8bc962b10b86f2d9c6",
+   "source": "kenney",
+   "license": "CC0-1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://kenney.nl/assets/impact-sounds",
+   "author": "Kenney (kenney.nl)",
+   "archive": "kenney:impact-sounds",
+   "member": "Audio/impactMining_001.ogg"
+  },
+  {
+   "id": "kenney/impact-sounds/impactMining_002",
+   "path": "kenney/impact-sounds/Audio/impactMining_002.ogg",
+   "kinds": [
+    "hammer"
+   ],
+   "role": "spot",
+   "dur": 0.805,
+   "bytes": 11235,
+   "sha256": "059558ec751115ca6b1441e00f0adc837c1a3eeb0a066b109e0fd879fc5d0b0c",
+   "source": "kenney",
+   "license": "CC0-1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://kenney.nl/assets/impact-sounds",
+   "author": "Kenney (kenney.nl)",
+   "archive": "kenney:impact-sounds",
+   "member": "Audio/impactMining_002.ogg"
+  },
+  {
+   "id": "kenney/impact-sounds/impactMining_003",
+   "path": "kenney/impact-sounds/Audio/impactMining_003.ogg",
+   "kinds": [
+    "hammer"
+   ],
+   "role": "spot",
+   "dur": 0.992,
+   "bytes": 12160,
+   "sha256": "4237fa2cd80364ad81cd0af44f67d7497f1c5edcc7bdb02cd22be2ba4580c83d",
+   "source": "kenney",
+   "license": "CC0-1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://kenney.nl/assets/impact-sounds",
+   "author": "Kenney (kenney.nl)",
+   "archive": "kenney:impact-sounds",
+   "member": "Audio/impactMining_003.ogg"
+  },
+  {
+   "id": "kenney/impact-sounds/impactMining_004",
+   "path": "kenney/impact-sounds/Audio/impactMining_004.ogg",
+   "kinds": [
+    "hammer"
+   ],
+   "role": "spot",
+   "dur": 0.83,
+   "bytes": 11668,
+   "sha256": "8ca3a99d85d845751ad8ce7b40509da58263a62e48cde70e5a30b5ccef4c9a3b",
+   "source": "kenney",
+   "license": "CC0-1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://kenney.nl/assets/impact-sounds",
+   "author": "Kenney (kenney.nl)",
+   "archive": "kenney:impact-sounds",
+   "member": "Audio/impactMining_004.ogg"
+  },
+  {
+   "id": "kenney/impact-sounds/impactPlank_medium_000",
+   "path": "kenney/impact-sounds/Audio/impactPlank_medium_000.ogg",
+   "kinds": [
+    "impact"
+   ],
+   "role": "spot",
+   "dur": 0.779,
+   "bytes": 12016,
+   "sha256": "8403cd7a043f0391574c88c55dd205743725b5363d2407f6de145f201690b68f",
+   "source": "kenney",
+   "license": "CC0-1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://kenney.nl/assets/impact-sounds",
+   "author": "Kenney (kenney.nl)",
+   "archive": "kenney:impact-sounds",
+   "member": "Audio/impactPlank_medium_000.ogg"
+  },
+  {
+   "id": "kenney/impact-sounds/impactPlank_medium_001",
+   "path": "kenney/impact-sounds/Audio/impactPlank_medium_001.ogg",
+   "kinds": [
+    "impact"
+   ],
+   "role": "spot",
+   "dur": 0.779,
+   "bytes": 12082,
+   "sha256": "d7c304319f8beac616231b62041fa8da74045b62d7155965516efb9b19303df4",
+   "source": "kenney",
+   "license": "CC0-1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://kenney.nl/assets/impact-sounds",
+   "author": "Kenney (kenney.nl)",
+   "archive": "kenney:impact-sounds",
+   "member": "Audio/impactPlank_medium_001.ogg"
+  },
+  {
+   "id": "kenney/impact-sounds/impactPlank_medium_002",
+   "path": "kenney/impact-sounds/Audio/impactPlank_medium_002.ogg",
+   "kinds": [
+    "impact"
+   ],
+   "role": "spot",
+   "dur": 0.779,
+   "bytes": 12313,
+   "sha256": "f6a14da45994229676b4f29e6a35f504b5c2ec2b8166fb1a3b1aa004bc6911ef",
+   "source": "kenney",
+   "license": "CC0-1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://kenney.nl/assets/impact-sounds",
+   "author": "Kenney (kenney.nl)",
+   "archive": "kenney:impact-sounds",
+   "member": "Audio/impactPlank_medium_002.ogg"
+  },
+  {
+   "id": "kenney/impact-sounds/impactPlank_medium_003",
+   "path": "kenney/impact-sounds/Audio/impactPlank_medium_003.ogg",
+   "kinds": [
+    "impact"
+   ],
+   "role": "spot",
+   "dur": 0.779,
+   "bytes": 12138,
+   "sha256": "0602a7b3eab5f53484f10fe775ee4204e7a2ba9703c886b302e012f7f6fab8de",
+   "source": "kenney",
+   "license": "CC0-1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://kenney.nl/assets/impact-sounds",
+   "author": "Kenney (kenney.nl)",
+   "archive": "kenney:impact-sounds",
+   "member": "Audio/impactPlank_medium_003.ogg"
+  },
+  {
+   "id": "kenney/impact-sounds/impactPlank_medium_004",
+   "path": "kenney/impact-sounds/Audio/impactPlank_medium_004.ogg",
+   "kinds": [
+    "impact"
+   ],
+   "role": "spot",
+   "dur": 0.779,
+   "bytes": 12084,
+   "sha256": "6a51318c1c63821ea757622b57fafbf44c16c28129f6d39406a784260d87c447",
+   "source": "kenney",
+   "license": "CC0-1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://kenney.nl/assets/impact-sounds",
+   "author": "Kenney (kenney.nl)",
+   "archive": "kenney:impact-sounds",
+   "member": "Audio/impactPlank_medium_004.ogg"
+  },
+  {
+   "id": "kenney/impact-sounds/impactPlate_heavy_000",
+   "path": "kenney/impact-sounds/Audio/impactPlate_heavy_000.ogg",
+   "kinds": [
+    "metal_clank"
+   ],
+   "role": "spot",
+   "dur": 0.489,
+   "bytes": 10032,
+   "sha256": "112d4f93ddcc370b410630f971c0f5d991856102da9c76bc5c5540d388e75aaa",
+   "source": "kenney",
+   "license": "CC0-1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://kenney.nl/assets/impact-sounds",
+   "author": "Kenney (kenney.nl)",
+   "archive": "kenney:impact-sounds",
+   "member": "Audio/impactPlate_heavy_000.ogg"
+  },
+  {
+   "id": "kenney/impact-sounds/impactPlate_heavy_001",
+   "path": "kenney/impact-sounds/Audio/impactPlate_heavy_001.ogg",
+   "kinds": [
+    "metal_clank"
+   ],
+   "role": "spot",
+   "dur": 0.352,
+   "bytes": 8713,
+   "sha256": "142fd6c77f13d25f318265901163f70f8dfe12f87829169a570025be43de7011",
+   "source": "kenney",
+   "license": "CC0-1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://kenney.nl/assets/impact-sounds",
+   "author": "Kenney (kenney.nl)",
+   "archive": "kenney:impact-sounds",
+   "member": "Audio/impactPlate_heavy_001.ogg"
+  },
+  {
+   "id": "kenney/impact-sounds/impactPlate_heavy_002",
+   "path": "kenney/impact-sounds/Audio/impactPlate_heavy_002.ogg",
+   "kinds": [
+    "metal_clank"
+   ],
+   "role": "spot",
+   "dur": 0.494,
+   "bytes": 10188,
+   "sha256": "b0cab75d1befa32b4cf215d8ee7e1c400a39182e8b105963b8e310f825b198a1",
+   "source": "kenney",
+   "license": "CC0-1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://kenney.nl/assets/impact-sounds",
+   "author": "Kenney (kenney.nl)",
+   "archive": "kenney:impact-sounds",
+   "member": "Audio/impactPlate_heavy_002.ogg"
+  },
+  {
+   "id": "kenney/impact-sounds/impactPlate_heavy_003",
+   "path": "kenney/impact-sounds/Audio/impactPlate_heavy_003.ogg",
+   "kinds": [
+    "metal_clank"
+   ],
+   "role": "spot",
+   "dur": 0.347,
+   "bytes": 8490,
+   "sha256": "59775f8979a396c8a793b0a1db206d5bdc651eae808d858e9acaee8ebda5bc6d",
+   "source": "kenney",
+   "license": "CC0-1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://kenney.nl/assets/impact-sounds",
+   "author": "Kenney (kenney.nl)",
+   "archive": "kenney:impact-sounds",
+   "member": "Audio/impactPlate_heavy_003.ogg"
+  },
+  {
+   "id": "kenney/impact-sounds/impactPlate_heavy_004",
+   "path": "kenney/impact-sounds/Audio/impactPlate_heavy_004.ogg",
+   "kinds": [
+    "metal_clank"
+   ],
+   "role": "spot",
+   "dur": 0.559,
+   "bytes": 11092,
+   "sha256": "e31bfec90630155bcc6af541d1d14ae8202c435c52b42e6b6183fdb6ffb248b0",
+   "source": "kenney",
+   "license": "CC0-1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://kenney.nl/assets/impact-sounds",
+   "author": "Kenney (kenney.nl)",
+   "archive": "kenney:impact-sounds",
+   "member": "Audio/impactPlate_heavy_004.ogg"
+  },
+  {
+   "id": "kenney/impact-sounds/impactPlate_light_000",
+   "path": "kenney/impact-sounds/Audio/impactPlate_light_000.ogg",
+   "kinds": [
+    "metal_clank"
+   ],
+   "role": "spot",
+   "dur": 0.542,
+   "bytes": 10474,
+   "sha256": "6e797cf8a5bfc52d7ed5eb47c227974c1cf2a674954fec5b539cea7d62c7282c",
+   "source": "kenney",
+   "license": "CC0-1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://kenney.nl/assets/impact-sounds",
+   "author": "Kenney (kenney.nl)",
+   "archive": "kenney:impact-sounds",
+   "member": "Audio/impactPlate_light_000.ogg"
+  },
+  {
+   "id": "kenney/impact-sounds/impactPlate_light_001",
+   "path": "kenney/impact-sounds/Audio/impactPlate_light_001.ogg",
+   "kinds": [
+    "metal_clank"
+   ],
+   "role": "spot",
+   "dur": 0.655,
+   "bytes": 11730,
+   "sha256": "947915c2eb6ac57ee08fd3a48b297fd108d69abc72076e79882c21cad0eef56e",
+   "source": "kenney",
+   "license": "CC0-1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://kenney.nl/assets/impact-sounds",
+   "author": "Kenney (kenney.nl)",
+   "archive": "kenney:impact-sounds",
+   "member": "Audio/impactPlate_light_001.ogg"
+  },
+  {
+   "id": "kenney/impact-sounds/impactPlate_light_002",
+   "path": "kenney/impact-sounds/Audio/impactPlate_light_002.ogg",
+   "kinds": [
+    "metal_clank"
+   ],
+   "role": "spot",
+   "dur": 0.489,
+   "bytes": 9932,
+   "sha256": "8ac5869ea434cf0d364872774efe70b2d666a4f02ba35ddfc1e051d336721be8",
+   "source": "kenney",
+   "license": "CC0-1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://kenney.nl/assets/impact-sounds",
+   "author": "Kenney (kenney.nl)",
+   "archive": "kenney:impact-sounds",
+   "member": "Audio/impactPlate_light_002.ogg"
+  },
+  {
+   "id": "kenney/impact-sounds/impactPlate_light_003",
+   "path": "kenney/impact-sounds/Audio/impactPlate_light_003.ogg",
+   "kinds": [
+    "metal_clank"
+   ],
+   "role": "spot",
+   "dur": 0.528,
+   "bytes": 10626,
+   "sha256": "dbfb7c1d002576696df3e9a43d6639ee3f342068398b5e7b55bc2389d20508a9",
+   "source": "kenney",
+   "license": "CC0-1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://kenney.nl/assets/impact-sounds",
+   "author": "Kenney (kenney.nl)",
+   "archive": "kenney:impact-sounds",
+   "member": "Audio/impactPlate_light_003.ogg"
+  },
+  {
+   "id": "kenney/impact-sounds/impactPlate_light_004",
+   "path": "kenney/impact-sounds/Audio/impactPlate_light_004.ogg",
+   "kinds": [
+    "metal_clank"
+   ],
+   "role": "spot",
+   "dur": 0.657,
+   "bytes": 11928,
+   "sha256": "9cb33b0c0cce948313f078b60769d2f8e4075472494fc8f8129aa4a23c951897",
+   "source": "kenney",
+   "license": "CC0-1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://kenney.nl/assets/impact-sounds",
+   "author": "Kenney (kenney.nl)",
+   "archive": "kenney:impact-sounds",
+   "member": "Audio/impactPlate_light_004.ogg"
+  },
+  {
+   "id": "kenney/impact-sounds/impactPlate_medium_000",
+   "path": "kenney/impact-sounds/Audio/impactPlate_medium_000.ogg",
+   "kinds": [
+    "metal_clank"
+   ],
+   "role": "spot",
+   "dur": 0.609,
+   "bytes": 10921,
+   "sha256": "b670d30452983369771081319c268475edaaafe782bf4e8d70bd7eef09d8823c",
+   "source": "kenney",
+   "license": "CC0-1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://kenney.nl/assets/impact-sounds",
+   "author": "Kenney (kenney.nl)",
+   "archive": "kenney:impact-sounds",
+   "member": "Audio/impactPlate_medium_000.ogg"
+  },
+  {
+   "id": "kenney/impact-sounds/impactPlate_medium_001",
+   "path": "kenney/impact-sounds/Audio/impactPlate_medium_001.ogg",
+   "kinds": [
+    "metal_clank"
+   ],
+   "role": "spot",
+   "dur": 0.616,
+   "bytes": 11491,
+   "sha256": "68ba7701b71ef620f498f3038e832157d71ac8db7ad59424545890b250ceb24e",
+   "source": "kenney",
+   "license": "CC0-1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://kenney.nl/assets/impact-sounds",
+   "author": "Kenney (kenney.nl)",
+   "archive": "kenney:impact-sounds",
+   "member": "Audio/impactPlate_medium_001.ogg"
+  },
+  {
+   "id": "kenney/impact-sounds/impactPlate_medium_002",
+   "path": "kenney/impact-sounds/Audio/impactPlate_medium_002.ogg",
+   "kinds": [
+    "metal_clank"
+   ],
+   "role": "spot",
+   "dur": 0.515,
+   "bytes": 10250,
+   "sha256": "68762e1ed49bb59ae6602fad6ce2ebac61958478ddb2668de9106f010cd4b6b0",
+   "source": "kenney",
+   "license": "CC0-1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://kenney.nl/assets/impact-sounds",
+   "author": "Kenney (kenney.nl)",
+   "archive": "kenney:impact-sounds",
+   "member": "Audio/impactPlate_medium_002.ogg"
+  },
+  {
+   "id": "kenney/impact-sounds/impactPlate_medium_003",
+   "path": "kenney/impact-sounds/Audio/impactPlate_medium_003.ogg",
+   "kinds": [
+    "metal_clank"
+   ],
+   "role": "spot",
+   "dur": 0.654,
+   "bytes": 11616,
+   "sha256": "964c5fcfb91e7710e2af25c2243c8b7160756b223b0984bacc9eb25bfeea057b",
+   "source": "kenney",
+   "license": "CC0-1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://kenney.nl/assets/impact-sounds",
+   "author": "Kenney (kenney.nl)",
+   "archive": "kenney:impact-sounds",
+   "member": "Audio/impactPlate_medium_003.ogg"
+  },
+  {
+   "id": "kenney/impact-sounds/impactPlate_medium_004",
+   "path": "kenney/impact-sounds/Audio/impactPlate_medium_004.ogg",
+   "kinds": [
+    "metal_clank"
+   ],
+   "role": "spot",
+   "dur": 0.534,
+   "bytes": 10803,
+   "sha256": "f0e8164081190839caff6c2958361b22780ffba5617f77f2d4ee3a4275b318bf",
+   "source": "kenney",
+   "license": "CC0-1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://kenney.nl/assets/impact-sounds",
+   "author": "Kenney (kenney.nl)",
+   "archive": "kenney:impact-sounds",
+   "member": "Audio/impactPlate_medium_004.ogg"
+  },
+  {
+   "id": "kenney/impact-sounds/impactSoft_heavy_000",
+   "path": "kenney/impact-sounds/Audio/impactSoft_heavy_000.ogg",
+   "kinds": [
+    "impact"
+   ],
+   "role": "spot",
+   "dur": 0.505,
+   "bytes": 6570,
+   "sha256": "49e7ca88743fca974bb8676ea138b751cfd8f9033b5e7af8736c2a215d6edbc1",
+   "source": "kenney",
+   "license": "CC0-1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://kenney.nl/assets/impact-sounds",
+   "author": "Kenney (kenney.nl)",
+   "archive": "kenney:impact-sounds",
+   "member": "Audio/impactSoft_heavy_000.ogg"
+  },
+  {
+   "id": "kenney/impact-sounds/impactSoft_heavy_001",
+   "path": "kenney/impact-sounds/Audio/impactSoft_heavy_001.ogg",
+   "kinds": [
+    "impact"
+   ],
+   "role": "spot",
+   "dur": 0.572,
+   "bytes": 6689,
+   "sha256": "4d0096364ba9e46119d2ff6df493fdc101bd2e1efae061da5e5f77a53b3fdcb6",
+   "source": "kenney",
+   "license": "CC0-1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://kenney.nl/assets/impact-sounds",
+   "author": "Kenney (kenney.nl)",
+   "archive": "kenney:impact-sounds",
+   "member": "Audio/impactSoft_heavy_001.ogg"
+  },
+  {
+   "id": "kenney/impact-sounds/impactSoft_heavy_002",
+   "path": "kenney/impact-sounds/Audio/impactSoft_heavy_002.ogg",
+   "kinds": [
+    "impact"
+   ],
+   "role": "spot",
+   "dur": 0.572,
+   "bytes": 6749,
+   "sha256": "d130ae541951243d3f6ed963d0057450a445ffe117fbf9a084d34eb1635cb563",
+   "source": "kenney",
+   "license": "CC0-1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://kenney.nl/assets/impact-sounds",
+   "author": "Kenney (kenney.nl)",
+   "archive": "kenney:impact-sounds",
+   "member": "Audio/impactSoft_heavy_002.ogg"
+  },
+  {
+   "id": "kenney/impact-sounds/impactSoft_heavy_003",
+   "path": "kenney/impact-sounds/Audio/impactSoft_heavy_003.ogg",
+   "kinds": [
+    "impact"
+   ],
+   "role": "spot",
+   "dur": 0.544,
+   "bytes": 6665,
+   "sha256": "d00286a2dc62ee5cb4d42bf56120e7050a855f69e655fc1294410aadd337eba3",
+   "source": "kenney",
+   "license": "CC0-1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://kenney.nl/assets/impact-sounds",
+   "author": "Kenney (kenney.nl)",
+   "archive": "kenney:impact-sounds",
+   "member": "Audio/impactSoft_heavy_003.ogg"
+  },
+  {
+   "id": "kenney/impact-sounds/impactSoft_heavy_004",
+   "path": "kenney/impact-sounds/Audio/impactSoft_heavy_004.ogg",
+   "kinds": [
+    "impact"
+   ],
+   "role": "spot",
+   "dur": 0.501,
+   "bytes": 6478,
+   "sha256": "e008f0b6b14f62339c8fe9f9b45cbd6317ba4f66604c4899053b8017020a36f0",
+   "source": "kenney",
+   "license": "CC0-1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://kenney.nl/assets/impact-sounds",
+   "author": "Kenney (kenney.nl)",
+   "archive": "kenney:impact-sounds",
+   "member": "Audio/impactSoft_heavy_004.ogg"
+  },
+  {
+   "id": "kenney/impact-sounds/impactSoft_medium_000",
+   "path": "kenney/impact-sounds/Audio/impactSoft_medium_000.ogg",
+   "kinds": [
+    "impact"
+   ],
+   "role": "spot",
+   "dur": 0.118,
+   "bytes": 5351,
+   "sha256": "7d3ba0bb5e60a11b5d3e558c141303dcf494256675fbf753c0d252d2cf0481e3",
+   "source": "kenney",
+   "license": "CC0-1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://kenney.nl/assets/impact-sounds",
+   "author": "Kenney (kenney.nl)",
+   "archive": "kenney:impact-sounds",
+   "member": "Audio/impactSoft_medium_000.ogg"
+  },
+  {
+   "id": "kenney/impact-sounds/impactSoft_medium_001",
+   "path": "kenney/impact-sounds/Audio/impactSoft_medium_001.ogg",
+   "kinds": [
+    "impact"
+   ],
+   "role": "spot",
+   "dur": 0.183,
+   "bytes": 5506,
+   "sha256": "7642a4fd43e547afe4f7adfadb3dabb681c0ff512f52c1674bae30a726841faf",
+   "source": "kenney",
+   "license": "CC0-1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://kenney.nl/assets/impact-sounds",
+   "author": "Kenney (kenney.nl)",
+   "archive": "kenney:impact-sounds",
+   "member": "Audio/impactSoft_medium_001.ogg"
+  },
+  {
+   "id": "kenney/impact-sounds/impactSoft_medium_002",
+   "path": "kenney/impact-sounds/Audio/impactSoft_medium_002.ogg",
+   "kinds": [
+    "impact"
+   ],
+   "role": "spot",
+   "dur": 0.135,
+   "bytes": 5358,
+   "sha256": "5069e3571a77d7f7aae9ef71d0364aa245fb7d64a7c8cc9956f221d03088c089",
+   "source": "kenney",
+   "license": "CC0-1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://kenney.nl/assets/impact-sounds",
+   "author": "Kenney (kenney.nl)",
+   "archive": "kenney:impact-sounds",
+   "member": "Audio/impactSoft_medium_002.ogg"
+  },
+  {
+   "id": "kenney/impact-sounds/impactSoft_medium_003",
+   "path": "kenney/impact-sounds/Audio/impactSoft_medium_003.ogg",
+   "kinds": [
+    "impact"
+   ],
+   "role": "spot",
+   "dur": 0.14,
+   "bytes": 5392,
+   "sha256": "5c4a1f35fde7e14046931da7bc3d1b23736541b7190ba107e08a379c4ca43cd6",
+   "source": "kenney",
+   "license": "CC0-1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://kenney.nl/assets/impact-sounds",
+   "author": "Kenney (kenney.nl)",
+   "archive": "kenney:impact-sounds",
+   "member": "Audio/impactSoft_medium_003.ogg"
+  },
+  {
+   "id": "kenney/impact-sounds/impactSoft_medium_004",
+   "path": "kenney/impact-sounds/Audio/impactSoft_medium_004.ogg",
+   "kinds": [
+    "impact"
+   ],
+   "role": "spot",
+   "dur": 0.147,
+   "bytes": 5438,
+   "sha256": "b0a4dea90eed47accf50b768beff1166f2f1486fb139e4d025b2427637624bca",
+   "source": "kenney",
+   "license": "CC0-1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://kenney.nl/assets/impact-sounds",
+   "author": "Kenney (kenney.nl)",
+   "archive": "kenney:impact-sounds",
+   "member": "Audio/impactSoft_medium_004.ogg"
+  },
+  {
+   "id": "kenney/impact-sounds/impactTin_medium_000",
+   "path": "kenney/impact-sounds/Audio/impactTin_medium_000.ogg",
+   "kinds": [
+    "metal_clank"
+   ],
+   "role": "spot",
+   "dur": 0.159,
+   "bytes": 6509,
+   "sha256": "f4bbee66ca191ec744b84fc07ac9ed2a6fda955d51cfed8360f12b62815d3cbd",
+   "source": "kenney",
+   "license": "CC0-1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://kenney.nl/assets/impact-sounds",
+   "author": "Kenney (kenney.nl)",
+   "archive": "kenney:impact-sounds",
+   "member": "Audio/impactTin_medium_000.ogg"
+  },
+  {
+   "id": "kenney/impact-sounds/impactTin_medium_001",
+   "path": "kenney/impact-sounds/Audio/impactTin_medium_001.ogg",
+   "kinds": [
+    "metal_clank"
+   ],
+   "role": "spot",
+   "dur": 0.174,
+   "bytes": 6603,
+   "sha256": "84253095543c094d83cd749f42ecfbc96e356b60385f18a192c18eafb25b3cc6",
+   "source": "kenney",
+   "license": "CC0-1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://kenney.nl/assets/impact-sounds",
+   "author": "Kenney (kenney.nl)",
+   "archive": "kenney:impact-sounds",
+   "member": "Audio/impactTin_medium_001.ogg"
+  },
+  {
+   "id": "kenney/impact-sounds/impactTin_medium_002",
+   "path": "kenney/impact-sounds/Audio/impactTin_medium_002.ogg",
+   "kinds": [
+    "metal_clank"
+   ],
+   "role": "spot",
+   "dur": 0.134,
+   "bytes": 6156,
+   "sha256": "c1d2c4f9910d4529581ae56a9a9a01454c4619fbb7d6da7616221d8ec58cc0c4",
+   "source": "kenney",
+   "license": "CC0-1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://kenney.nl/assets/impact-sounds",
+   "author": "Kenney (kenney.nl)",
+   "archive": "kenney:impact-sounds",
+   "member": "Audio/impactTin_medium_002.ogg"
+  },
+  {
+   "id": "kenney/impact-sounds/impactTin_medium_003",
+   "path": "kenney/impact-sounds/Audio/impactTin_medium_003.ogg",
+   "kinds": [
+    "metal_clank"
+   ],
+   "role": "spot",
+   "dur": 0.215,
+   "bytes": 6541,
+   "sha256": "0d18737d93ba7aa0669f751094cbc1671bbebac4fe207783922938ce75e24334",
+   "source": "kenney",
+   "license": "CC0-1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://kenney.nl/assets/impact-sounds",
+   "author": "Kenney (kenney.nl)",
+   "archive": "kenney:impact-sounds",
+   "member": "Audio/impactTin_medium_003.ogg"
+  },
+  {
+   "id": "kenney/impact-sounds/impactTin_medium_004",
+   "path": "kenney/impact-sounds/Audio/impactTin_medium_004.ogg",
+   "kinds": [
+    "metal_clank"
+   ],
+   "role": "spot",
+   "dur": 0.179,
+   "bytes": 6362,
+   "sha256": "fd53e24efec3d5c1cee5a46fee70f97efd4bd01e53ac5d9b5f3b6719dfe9f5aa",
+   "source": "kenney",
+   "license": "CC0-1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://kenney.nl/assets/impact-sounds",
+   "author": "Kenney (kenney.nl)",
+   "archive": "kenney:impact-sounds",
+   "member": "Audio/impactTin_medium_004.ogg"
+  },
+  {
+   "id": "kenney/impact-sounds/impactWood_heavy_000",
+   "path": "kenney/impact-sounds/Audio/impactWood_heavy_000.ogg",
+   "kinds": [
+    "impact"
+   ],
+   "role": "spot",
+   "dur": 0.313,
+   "bytes": 6233,
+   "sha256": "15ff82332f342c30e469215539e1cc57e11b221aa2cf7e11e811d313a9927f3d",
+   "source": "kenney",
+   "license": "CC0-1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://kenney.nl/assets/impact-sounds",
+   "author": "Kenney (kenney.nl)",
+   "archive": "kenney:impact-sounds",
+   "member": "Audio/impactWood_heavy_000.ogg"
+  },
+  {
+   "id": "kenney/impact-sounds/impactWood_heavy_001",
+   "path": "kenney/impact-sounds/Audio/impactWood_heavy_001.ogg",
+   "kinds": [
+    "impact"
+   ],
+   "role": "spot",
+   "dur": 0.313,
+   "bytes": 6239,
+   "sha256": "f1b07a53ac10c615fff9ba470511fdeb722b5902e1a8520759fc20ad6f546015",
+   "source": "kenney",
+   "license": "CC0-1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://kenney.nl/assets/impact-sounds",
+   "author": "Kenney (kenney.nl)",
+   "archive": "kenney:impact-sounds",
+   "member": "Audio/impactWood_heavy_001.ogg"
+  },
+  {
+   "id": "kenney/impact-sounds/impactWood_heavy_002",
+   "path": "kenney/impact-sounds/Audio/impactWood_heavy_002.ogg",
+   "kinds": [
+    "impact"
+   ],
+   "role": "spot",
+   "dur": 0.313,
+   "bytes": 6146,
+   "sha256": "ce1e06f2a05f2634c645cb72f6a1623e64bc2d92be34917430a61031fb6597d4",
+   "source": "kenney",
+   "license": "CC0-1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://kenney.nl/assets/impact-sounds",
+   "author": "Kenney (kenney.nl)",
+   "archive": "kenney:impact-sounds",
+   "member": "Audio/impactWood_heavy_002.ogg"
+  },
+  {
+   "id": "kenney/impact-sounds/impactWood_heavy_003",
+   "path": "kenney/impact-sounds/Audio/impactWood_heavy_003.ogg",
+   "kinds": [
+    "impact"
+   ],
+   "role": "spot",
+   "dur": 0.313,
+   "bytes": 6181,
+   "sha256": "af07511902b309b3f6d8f0e1fafbe93869127fb88099ebdc0aa6a00a98dc3cb0",
+   "source": "kenney",
+   "license": "CC0-1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://kenney.nl/assets/impact-sounds",
+   "author": "Kenney (kenney.nl)",
+   "archive": "kenney:impact-sounds",
+   "member": "Audio/impactWood_heavy_003.ogg"
+  },
+  {
+   "id": "kenney/impact-sounds/impactWood_heavy_004",
+   "path": "kenney/impact-sounds/Audio/impactWood_heavy_004.ogg",
+   "kinds": [
+    "impact"
+   ],
+   "role": "spot",
+   "dur": 0.313,
+   "bytes": 6253,
+   "sha256": "2c647ae6bd29c72ae2523f7e16e325d8d331b75cc99ab4f637c48a0e11c34677",
+   "source": "kenney",
+   "license": "CC0-1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://kenney.nl/assets/impact-sounds",
+   "author": "Kenney (kenney.nl)",
+   "archive": "kenney:impact-sounds",
+   "member": "Audio/impactWood_heavy_004.ogg"
+  },
+  {
+   "id": "kenney/impact-sounds/impactWood_light_000",
+   "path": "kenney/impact-sounds/Audio/impactWood_light_000.ogg",
+   "kinds": [
+    "impact"
+   ],
+   "role": "spot",
+   "dur": 0.266,
+   "bytes": 6343,
+   "sha256": "eb45e35b4bed784d3f120de4afec4b0d6ac09d9e143cce8cfcb7d739e1b1f3c3",
+   "source": "kenney",
+   "license": "CC0-1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://kenney.nl/assets/impact-sounds",
+   "author": "Kenney (kenney.nl)",
+   "archive": "kenney:impact-sounds",
+   "member": "Audio/impactWood_light_000.ogg"
+  },
+  {
+   "id": "kenney/impact-sounds/impactWood_light_001",
+   "path": "kenney/impact-sounds/Audio/impactWood_light_001.ogg",
+   "kinds": [
+    "impact"
+   ],
+   "role": "spot",
+   "dur": 0.266,
+   "bytes": 6373,
+   "sha256": "4b76bf3ccc8e60d19188f3165b778a7817786faa6887c55d9049bcbeef3b425f",
+   "source": "kenney",
+   "license": "CC0-1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://kenney.nl/assets/impact-sounds",
+   "author": "Kenney (kenney.nl)",
+   "archive": "kenney:impact-sounds",
+   "member": "Audio/impactWood_light_001.ogg"
+  },
+  {
+   "id": "kenney/impact-sounds/impactWood_light_002",
+   "path": "kenney/impact-sounds/Audio/impactWood_light_002.ogg",
+   "kinds": [
+    "impact"
+   ],
+   "role": "spot",
+   "dur": 0.266,
+   "bytes": 6366,
+   "sha256": "b183cf7a5bd783817e0e4b82af34ac6658fa1927049089dadc8b15c2ecc771dc",
+   "source": "kenney",
+   "license": "CC0-1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://kenney.nl/assets/impact-sounds",
+   "author": "Kenney (kenney.nl)",
+   "archive": "kenney:impact-sounds",
+   "member": "Audio/impactWood_light_002.ogg"
+  },
+  {
+   "id": "kenney/impact-sounds/impactWood_light_003",
+   "path": "kenney/impact-sounds/Audio/impactWood_light_003.ogg",
+   "kinds": [
+    "impact"
+   ],
+   "role": "spot",
+   "dur": 0.266,
+   "bytes": 6381,
+   "sha256": "cdfbe8af2fe7ff9ee28f337a0a989deee0f327620da456c8413644880e9d0004",
+   "source": "kenney",
+   "license": "CC0-1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://kenney.nl/assets/impact-sounds",
+   "author": "Kenney (kenney.nl)",
+   "archive": "kenney:impact-sounds",
+   "member": "Audio/impactWood_light_003.ogg"
+  },
+  {
+   "id": "kenney/impact-sounds/impactWood_light_004",
+   "path": "kenney/impact-sounds/Audio/impactWood_light_004.ogg",
+   "kinds": [
+    "impact"
+   ],
+   "role": "spot",
+   "dur": 0.266,
+   "bytes": 6395,
+   "sha256": "e10009f67ddaeb3a59a3e1129cfc1615d84ba60ab578eae07e7092ac223f099c",
+   "source": "kenney",
+   "license": "CC0-1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://kenney.nl/assets/impact-sounds",
+   "author": "Kenney (kenney.nl)",
+   "archive": "kenney:impact-sounds",
+   "member": "Audio/impactWood_light_004.ogg"
+  },
+  {
+   "id": "kenney/impact-sounds/impactWood_medium_000",
+   "path": "kenney/impact-sounds/Audio/impactWood_medium_000.ogg",
+   "kinds": [
+    "impact"
+   ],
+   "role": "spot",
+   "dur": 0.333,
+   "bytes": 6575,
+   "sha256": "1723a9fd25103ed41af06054814e84e65f4a772bac86ab2dc927da93d9592ff5",
+   "source": "kenney",
+   "license": "CC0-1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://kenney.nl/assets/impact-sounds",
+   "author": "Kenney (kenney.nl)",
+   "archive": "kenney:impact-sounds",
+   "member": "Audio/impactWood_medium_000.ogg"
+  },
+  {
+   "id": "kenney/impact-sounds/impactWood_medium_001",
+   "path": "kenney/impact-sounds/Audio/impactWood_medium_001.ogg",
+   "kinds": [
+    "impact"
+   ],
+   "role": "spot",
+   "dur": 0.333,
+   "bytes": 6555,
+   "sha256": "15271dbe8e2872dbb0ff1aeb7b12b2d2b92b7c1951c88532b9ab9158c36dfc73",
+   "source": "kenney",
+   "license": "CC0-1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://kenney.nl/assets/impact-sounds",
+   "author": "Kenney (kenney.nl)",
+   "archive": "kenney:impact-sounds",
+   "member": "Audio/impactWood_medium_001.ogg"
+  },
+  {
+   "id": "kenney/impact-sounds/impactWood_medium_002",
+   "path": "kenney/impact-sounds/Audio/impactWood_medium_002.ogg",
+   "kinds": [
+    "impact"
+   ],
+   "role": "spot",
+   "dur": 0.333,
+   "bytes": 6607,
+   "sha256": "3f3f1917428b828f733a963167833c707bf88296ff158e1559c57c5cb813d799",
+   "source": "kenney",
+   "license": "CC0-1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://kenney.nl/assets/impact-sounds",
+   "author": "Kenney (kenney.nl)",
+   "archive": "kenney:impact-sounds",
+   "member": "Audio/impactWood_medium_002.ogg"
+  },
+  {
+   "id": "kenney/impact-sounds/impactWood_medium_003",
+   "path": "kenney/impact-sounds/Audio/impactWood_medium_003.ogg",
+   "kinds": [
+    "impact"
+   ],
+   "role": "spot",
+   "dur": 0.333,
+   "bytes": 6598,
+   "sha256": "635c37cfcd854b187d643d450ff0397798dcc29ae94da32192b814fae6bd854c",
+   "source": "kenney",
+   "license": "CC0-1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://kenney.nl/assets/impact-sounds",
+   "author": "Kenney (kenney.nl)",
+   "archive": "kenney:impact-sounds",
+   "member": "Audio/impactWood_medium_003.ogg"
+  },
+  {
+   "id": "kenney/impact-sounds/impactWood_medium_004",
+   "path": "kenney/impact-sounds/Audio/impactWood_medium_004.ogg",
+   "kinds": [
+    "impact"
+   ],
+   "role": "spot",
+   "dur": 0.333,
+   "bytes": 6481,
+   "sha256": "7ba48f2f99c91c71be420841a91f1e69c0cbc4fe887fcd7213144d67bb87b13a",
+   "source": "kenney",
+   "license": "CC0-1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://kenney.nl/assets/impact-sounds",
+   "author": "Kenney (kenney.nl)",
+   "archive": "kenney:impact-sounds",
+   "member": "Audio/impactWood_medium_004.ogg"
+  },
+  {
+   "id": "kenney/rpg-audio/chop",
+   "path": "kenney/rpg-audio/Audio/chop.ogg",
+   "kinds": [
+    "impact"
+   ],
+   "role": "spot",
+   "dur": 0.24,
+   "bytes": 9370,
+   "sha256": "d00c2b3c9fff07e376145c8c8c45c90e5084ec192f6ce0387db233f7b86f1486",
+   "source": "kenney",
+   "license": "CC0-1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://kenney.nl/assets/rpg-audio",
+   "author": "Kenney (kenney.nl)",
+   "archive": "kenney:rpg-audio",
+   "member": "Audio/chop.ogg"
+  },
+  {
+   "id": "kenney/rpg-audio/creak1",
+   "path": "kenney/rpg-audio/Audio/creak1.ogg",
+   "kinds": [
+    "metal_creak"
+   ],
+   "role": "spot",
+   "dur": 0.661,
+   "bytes": 15761,
+   "sha256": "8a346186fd297254248cab8e8117060a52a5cf2a84f603153a762108550ea95e",
+   "source": "kenney",
+   "license": "CC0-1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://kenney.nl/assets/rpg-audio",
+   "author": "Kenney (kenney.nl)",
+   "archive": "kenney:rpg-audio",
+   "member": "Audio/creak1.ogg"
+  },
+  {
+   "id": "kenney/rpg-audio/creak2",
+   "path": "kenney/rpg-audio/Audio/creak2.ogg",
+   "kinds": [
+    "metal_creak"
+   ],
+   "role": "spot",
+   "dur": 0.83,
+   "bytes": 19012,
+   "sha256": "8a990afdc03aebb91d528f5385e2f95582dbfa8e2c12c71098ab01be9142294a",
+   "source": "kenney",
+   "license": "CC0-1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://kenney.nl/assets/rpg-audio",
+   "author": "Kenney (kenney.nl)",
+   "archive": "kenney:rpg-audio",
+   "member": "Audio/creak2.ogg"
+  },
+  {
+   "id": "kenney/rpg-audio/creak3",
+   "path": "kenney/rpg-audio/Audio/creak3.ogg",
+   "kinds": [
+    "metal_creak"
+   ],
+   "role": "spot",
+   "dur": 0.338,
+   "bytes": 10408,
+   "sha256": "f9638787f95004b9d2d06f8eff8e99d4e594c21b51947daf562856fbcec905d1",
+   "source": "kenney",
+   "license": "CC0-1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://kenney.nl/assets/rpg-audio",
+   "author": "Kenney (kenney.nl)",
+   "archive": "kenney:rpg-audio",
+   "member": "Audio/creak3.ogg"
+  },
+  {
+   "id": "kenney/rpg-audio/doorClose_1",
+   "path": "kenney/rpg-audio/Audio/doorClose_1.ogg",
+   "kinds": [
+    "door"
+   ],
+   "role": "spot",
+   "dur": 0.675,
+   "bytes": 18564,
+   "sha256": "834d29c60a8a8bfb50b158cdb6b7dfa8f02812a408a1ee9703d038dfab0b1aeb",
+   "source": "kenney",
+   "license": "CC0-1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://kenney.nl/assets/rpg-audio",
+   "author": "Kenney (kenney.nl)",
+   "archive": "kenney:rpg-audio",
+   "member": "Audio/doorClose_1.ogg"
+  },
+  {
+   "id": "kenney/rpg-audio/doorClose_2",
+   "path": "kenney/rpg-audio/Audio/doorClose_2.ogg",
+   "kinds": [
+    "door"
+   ],
+   "role": "spot",
+   "dur": 0.612,
+   "bytes": 17598,
+   "sha256": "4aa4fe79836c53cd6d0cb0b22ddc33b9901429463ae1bb75131f072683f63f21",
+   "source": "kenney",
+   "license": "CC0-1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://kenney.nl/assets/rpg-audio",
+   "author": "Kenney (kenney.nl)",
+   "archive": "kenney:rpg-audio",
+   "member": "Audio/doorClose_2.ogg"
+  },
+  {
+   "id": "kenney/rpg-audio/doorClose_3",
+   "path": "kenney/rpg-audio/Audio/doorClose_3.ogg",
+   "kinds": [
+    "door"
+   ],
+   "role": "spot",
+   "dur": 0.714,
+   "bytes": 20889,
+   "sha256": "d0a2540e5e1639bc2fbeef34e76f28e9f9cb8a151736a0ac4c13859994328d0e",
+   "source": "kenney",
+   "license": "CC0-1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://kenney.nl/assets/rpg-audio",
+   "author": "Kenney (kenney.nl)",
+   "archive": "kenney:rpg-audio",
+   "member": "Audio/doorClose_3.ogg"
+  },
+  {
+   "id": "kenney/rpg-audio/doorClose_4",
+   "path": "kenney/rpg-audio/Audio/doorClose_4.ogg",
+   "kinds": [
+    "door"
+   ],
+   "role": "spot",
+   "dur": 0.603,
+   "bytes": 16902,
+   "sha256": "fd21c0e7a9d0317375d2561590f0770dd3380ee35507d064862cb44d6f71595b",
+   "source": "kenney",
+   "license": "CC0-1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://kenney.nl/assets/rpg-audio",
+   "author": "Kenney (kenney.nl)",
+   "archive": "kenney:rpg-audio",
+   "member": "Audio/doorClose_4.ogg"
+  },
+  {
+   "id": "kenney/rpg-audio/doorOpen_1",
+   "path": "kenney/rpg-audio/Audio/doorOpen_1.ogg",
+   "kinds": [
+    "door"
+   ],
+   "role": "spot",
+   "dur": 0.919,
+   "bytes": 22848,
+   "sha256": "4ab93bab96522d8eb109ff96dc57cb6765deb02448fe14c10472084be5bb2a0b",
+   "source": "kenney",
+   "license": "CC0-1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://kenney.nl/assets/rpg-audio",
+   "author": "Kenney (kenney.nl)",
+   "archive": "kenney:rpg-audio",
+   "member": "Audio/doorOpen_1.ogg"
+  },
+  {
+   "id": "kenney/rpg-audio/doorOpen_2",
+   "path": "kenney/rpg-audio/Audio/doorOpen_2.ogg",
+   "kinds": [
+    "door"
+   ],
+   "role": "spot",
+   "dur": 1.413,
+   "bytes": 30280,
+   "sha256": "68962fb0458c9bac59dec3adefa9849703c7c89d34712de03dd0075d095e79e9",
+   "source": "kenney",
+   "license": "CC0-1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://kenney.nl/assets/rpg-audio",
+   "author": "Kenney (kenney.nl)",
+   "archive": "kenney:rpg-audio",
+   "member": "Audio/doorOpen_2.ogg"
+  },
+  {
+   "id": "kenney/rpg-audio/footstep00",
+   "path": "kenney/rpg-audio/Audio/footstep00.ogg",
+   "kinds": [
+    "footsteps"
+   ],
+   "role": "spot",
+   "dur": 0.249,
+   "bytes": 9475,
+   "sha256": "6fe61ef1fc3bcf0e253bf2eb64759db6cb69e2fe452f4d88cc597ecf78a3d601",
+   "source": "kenney",
+   "license": "CC0-1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://kenney.nl/assets/rpg-audio",
+   "author": "Kenney (kenney.nl)",
+   "archive": "kenney:rpg-audio",
+   "member": "Audio/footstep00.ogg"
+  },
+  {
+   "id": "kenney/rpg-audio/footstep01",
+   "path": "kenney/rpg-audio/Audio/footstep01.ogg",
+   "kinds": [
+    "footsteps"
+   ],
+   "role": "spot",
+   "dur": 0.282,
+   "bytes": 9900,
+   "sha256": "313472dba31fd0c855376069fa368bb5a198c27251cc8398ef464578b7047a4c",
+   "source": "kenney",
+   "license": "CC0-1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://kenney.nl/assets/rpg-audio",
+   "author": "Kenney (kenney.nl)",
+   "archive": "kenney:rpg-audio",
+   "member": "Audio/footstep01.ogg"
+  },
+  {
+   "id": "kenney/rpg-audio/footstep02",
+   "path": "kenney/rpg-audio/Audio/footstep02.ogg",
+   "kinds": [
+    "footsteps"
+   ],
+   "role": "spot",
+   "dur": 0.242,
+   "bytes": 9528,
+   "sha256": "2d9575b7dead6e1217ca113991fc5229e9b6d998ea0726ebbb277e7398ab888f",
+   "source": "kenney",
+   "license": "CC0-1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://kenney.nl/assets/rpg-audio",
+   "author": "Kenney (kenney.nl)",
+   "archive": "kenney:rpg-audio",
+   "member": "Audio/footstep02.ogg"
+  },
+  {
+   "id": "kenney/rpg-audio/footstep03",
+   "path": "kenney/rpg-audio/Audio/footstep03.ogg",
+   "kinds": [
+    "footsteps"
+   ],
+   "role": "spot",
+   "dur": 0.269,
+   "bytes": 10559,
+   "sha256": "a86756b9af9f370455ab47844239bb07fd1bee7a113068c91f0fcd9b72703fae",
+   "source": "kenney",
+   "license": "CC0-1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://kenney.nl/assets/rpg-audio",
+   "author": "Kenney (kenney.nl)",
+   "archive": "kenney:rpg-audio",
+   "member": "Audio/footstep03.ogg"
+  },
+  {
+   "id": "kenney/rpg-audio/footstep04",
+   "path": "kenney/rpg-audio/Audio/footstep04.ogg",
+   "kinds": [
+    "footsteps"
+   ],
+   "role": "spot",
+   "dur": 0.323,
+   "bytes": 11303,
+   "sha256": "fd264d72a7cd622b82abde202f4ed09fa7de95d34c36473ee938ce66cdf39830",
+   "source": "kenney",
+   "license": "CC0-1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://kenney.nl/assets/rpg-audio",
+   "author": "Kenney (kenney.nl)",
+   "archive": "kenney:rpg-audio",
+   "member": "Audio/footstep04.ogg"
+  },
+  {
+   "id": "kenney/rpg-audio/footstep05",
+   "path": "kenney/rpg-audio/Audio/footstep05.ogg",
+   "kinds": [
+    "footsteps"
+   ],
+   "role": "spot",
+   "dur": 0.276,
+   "bytes": 10288,
+   "sha256": "817957e1f95d97fd36870064c41673895575cde17bccb245f50364c86ed10198",
+   "source": "kenney",
+   "license": "CC0-1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://kenney.nl/assets/rpg-audio",
+   "author": "Kenney (kenney.nl)",
+   "archive": "kenney:rpg-audio",
+   "member": "Audio/footstep05.ogg"
+  },
+  {
+   "id": "kenney/rpg-audio/footstep06",
+   "path": "kenney/rpg-audio/Audio/footstep06.ogg",
+   "kinds": [
+    "footsteps"
+   ],
+   "role": "spot",
+   "dur": 0.242,
+   "bytes": 9885,
+   "sha256": "6cabfe7ae95d227a84066c6e17014ac31cc7c89b14ef51d7877e98352d4a64fb",
+   "source": "kenney",
+   "license": "CC0-1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://kenney.nl/assets/rpg-audio",
+   "author": "Kenney (kenney.nl)",
+   "archive": "kenney:rpg-audio",
+   "member": "Audio/footstep06.ogg"
+  },
+  {
+   "id": "kenney/rpg-audio/footstep07",
+   "path": "kenney/rpg-audio/Audio/footstep07.ogg",
+   "kinds": [
+    "footsteps"
+   ],
+   "role": "spot",
+   "dur": 0.256,
+   "bytes": 10264,
+   "sha256": "42924cdbf998d5b3db180a339fd74afc94c570d594a536687e337ef1bdfdb346",
+   "source": "kenney",
+   "license": "CC0-1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://kenney.nl/assets/rpg-audio",
+   "author": "Kenney (kenney.nl)",
+   "archive": "kenney:rpg-audio",
+   "member": "Audio/footstep07.ogg"
+  },
+  {
+   "id": "kenney/rpg-audio/footstep08",
+   "path": "kenney/rpg-audio/Audio/footstep08.ogg",
+   "kinds": [
+    "footsteps"
+   ],
+   "role": "spot",
+   "dur": 0.256,
+   "bytes": 9242,
+   "sha256": "668f14dc1254d0d0f33025e9c7dbcdf2c2f00462ed0e07fb8f099c1d711c1337",
+   "source": "kenney",
+   "license": "CC0-1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://kenney.nl/assets/rpg-audio",
+   "author": "Kenney (kenney.nl)",
+   "archive": "kenney:rpg-audio",
+   "member": "Audio/footstep08.ogg"
+  },
+  {
+   "id": "kenney/rpg-audio/footstep09",
+   "path": "kenney/rpg-audio/Audio/footstep09.ogg",
+   "kinds": [
+    "footsteps"
+   ],
+   "role": "spot",
+   "dur": 0.215,
+   "bytes": 9356,
+   "sha256": "9324ebb9b2c5bcd078dcb523c6518d38a9f34081069d511602c2efb14ce06ce2",
+   "source": "kenney",
+   "license": "CC0-1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://kenney.nl/assets/rpg-audio",
+   "author": "Kenney (kenney.nl)",
+   "archive": "kenney:rpg-audio",
+   "member": "Audio/footstep09.ogg"
+  },
+  {
+   "id": "kenney/rpg-audio/metalClick",
+   "path": "kenney/rpg-audio/Audio/metalClick.ogg",
+   "kinds": [
+    "click"
+   ],
+   "role": "spot",
+   "dur": 0.446,
+   "bytes": 13615,
+   "sha256": "9851a69d0c613e13bceef08060ecc4148f098ef487927cbebe270d642398a3b3",
+   "source": "kenney",
+   "license": "CC0-1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://kenney.nl/assets/rpg-audio",
+   "author": "Kenney (kenney.nl)",
+   "archive": "kenney:rpg-audio",
+   "member": "Audio/metalClick.ogg"
+  },
+  {
+   "id": "kenney/rpg-audio/metalLatch",
+   "path": "kenney/rpg-audio/Audio/metalLatch.ogg",
+   "kinds": [
+    "click"
+   ],
+   "role": "spot",
+   "dur": 0.261,
+   "bytes": 10208,
+   "sha256": "ba9ba60b172b3ebc131a940f25793cd2e207aca7af73dc80d637277f060f1708",
+   "source": "kenney",
+   "license": "CC0-1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://kenney.nl/assets/rpg-audio",
+   "author": "Kenney (kenney.nl)",
+   "archive": "kenney:rpg-audio",
+   "member": "Audio/metalLatch.ogg"
+  },
+  {
+   "id": "kenney/rpg-audio/metalPot1",
+   "path": "kenney/rpg-audio/Audio/metalPot1.ogg",
+   "kinds": [
+    "metal_clank"
+   ],
+   "role": "spot",
+   "dur": 1.46,
+   "bytes": 31619,
+   "sha256": "159def979e8e386c2c539f5e99cc30a080eb2dcb6c911fa2e4ccc0785b2522fd",
+   "source": "kenney",
+   "license": "CC0-1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://kenney.nl/assets/rpg-audio",
+   "author": "Kenney (kenney.nl)",
+   "archive": "kenney:rpg-audio",
+   "member": "Audio/metalPot1.ogg"
+  },
+  {
+   "id": "kenney/rpg-audio/metalPot2",
+   "path": "kenney/rpg-audio/Audio/metalPot2.ogg",
+   "kinds": [
+    "metal_clank"
+   ],
+   "role": "spot",
+   "dur": 0.938,
+   "bytes": 22471,
+   "sha256": "8e1f820d217d380fde10e969d109db34303e3f4d11c3951926eddef813d04ae2",
+   "source": "kenney",
+   "license": "CC0-1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://kenney.nl/assets/rpg-audio",
+   "author": "Kenney (kenney.nl)",
+   "archive": "kenney:rpg-audio",
+   "member": "Audio/metalPot2.ogg"
+  },
+  {
+   "id": "kenney/rpg-audio/metalPot3",
+   "path": "kenney/rpg-audio/Audio/metalPot3.ogg",
+   "kinds": [
+    "metal_clank"
+   ],
+   "role": "spot",
+   "dur": 0.907,
+   "bytes": 23142,
+   "sha256": "d306e5b848f6843332d0ca19f8f7dfe5796aeb56d8273902b085df463273f1dc",
+   "source": "kenney",
+   "license": "CC0-1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://kenney.nl/assets/rpg-audio",
+   "author": "Kenney (kenney.nl)",
+   "archive": "kenney:rpg-audio",
+   "member": "Audio/metalPot3.ogg"
+  },
+  {
+   "id": "kenney/interface-sounds/click_001",
+   "path": "kenney/interface-sounds/Audio/click_001.ogg",
+   "kinds": [
+    "click"
+   ],
+   "role": "spot",
+   "dur": 0.1,
+   "bytes": 4876,
+   "sha256": "ccfb7fa0cccdd9faec0eb16033c732b1e308d139d80f799161495d58f7adcdb9",
+   "source": "kenney",
+   "license": "CC0-1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://kenney.nl/assets/interface-sounds",
+   "author": "Kenney (kenney.nl)",
+   "archive": "kenney:interface-sounds",
+   "member": "Audio/click_001.ogg"
+  },
+  {
+   "id": "kenney/interface-sounds/click_002",
+   "path": "kenney/interface-sounds/Audio/click_002.ogg",
+   "kinds": [
+    "click"
+   ],
+   "role": "spot",
+   "dur": 0.01,
+   "bytes": 4275,
+   "sha256": "adcd1f4adc35f1b41bc1b5bbefeff7aa44f2f3f0d96d3199b544140c7c1e761c",
+   "source": "kenney",
+   "license": "CC0-1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://kenney.nl/assets/interface-sounds",
+   "author": "Kenney (kenney.nl)",
+   "archive": "kenney:interface-sounds",
+   "member": "Audio/click_002.ogg"
+  },
+  {
+   "id": "kenney/interface-sounds/click_003",
+   "path": "kenney/interface-sounds/Audio/click_003.ogg",
+   "kinds": [
+    "click"
+   ],
+   "role": "spot",
+   "dur": 0.01,
+   "bytes": 4371,
+   "sha256": "2fa929138bc3a0f432696588f66eac94b8f6d463905ec8808c6461ce4b054292",
+   "source": "kenney",
+   "license": "CC0-1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://kenney.nl/assets/interface-sounds",
+   "author": "Kenney (kenney.nl)",
+   "archive": "kenney:interface-sounds",
+   "member": "Audio/click_003.ogg"
+  },
+  {
+   "id": "kenney/interface-sounds/click_004",
+   "path": "kenney/interface-sounds/Audio/click_004.ogg",
+   "kinds": [
+    "click"
+   ],
+   "role": "spot",
+   "dur": 0.01,
+   "bytes": 4486,
+   "sha256": "09e2c1b643b71b9aff9932b4e02d78db116446b9a14b00a5b2a9b28d2668fd8e",
+   "source": "kenney",
+   "license": "CC0-1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://kenney.nl/assets/interface-sounds",
+   "author": "Kenney (kenney.nl)",
+   "archive": "kenney:interface-sounds",
+   "member": "Audio/click_004.ogg"
+  },
+  {
+   "id": "kenney/interface-sounds/click_005",
+   "path": "kenney/interface-sounds/Audio/click_005.ogg",
+   "kinds": [
+    "click"
+   ],
+   "role": "spot",
+   "dur": 0.01,
+   "bytes": 4410,
+   "sha256": "a3ee7ebb036bc3cdc218ae52bb27548c4f49bcf07505274f8b61b1af8236acc2",
+   "source": "kenney",
+   "license": "CC0-1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://kenney.nl/assets/interface-sounds",
+   "author": "Kenney (kenney.nl)",
+   "archive": "kenney:interface-sounds",
+   "member": "Audio/click_005.ogg"
+  },
+  {
+   "id": "kenney/interface-sounds/switch_001",
+   "path": "kenney/interface-sounds/Audio/switch_001.ogg",
+   "kinds": [
+    "click"
+   ],
+   "role": "spot",
+   "dur": 0.618,
+   "bytes": 6753,
+   "sha256": "3b74efad87f1e69dbd1d05c5ad952ab90859b5a3d11da6ec5bd79b4f03b42afa",
+   "source": "kenney",
+   "license": "CC0-1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://kenney.nl/assets/interface-sounds",
+   "author": "Kenney (kenney.nl)",
+   "archive": "kenney:interface-sounds",
+   "member": "Audio/switch_001.ogg"
+  },
+  {
+   "id": "kenney/interface-sounds/switch_002",
+   "path": "kenney/interface-sounds/Audio/switch_002.ogg",
+   "kinds": [
+    "click"
+   ],
+   "role": "spot",
+   "dur": 0.611,
+   "bytes": 7097,
+   "sha256": "6fc395be2ad1f99ce318a5d28f98fb76dbeb676d83a0b28239d8c1fb90736180",
+   "source": "kenney",
+   "license": "CC0-1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://kenney.nl/assets/interface-sounds",
+   "author": "Kenney (kenney.nl)",
+   "archive": "kenney:interface-sounds",
+   "member": "Audio/switch_002.ogg"
+  },
+  {
+   "id": "kenney/interface-sounds/switch_003",
+   "path": "kenney/interface-sounds/Audio/switch_003.ogg",
+   "kinds": [
+    "click"
+   ],
+   "role": "spot",
+   "dur": 0.5,
+   "bytes": 9653,
+   "sha256": "ca12dd32103f401481d5aff56d5e9831174e99bb577139c09b07d046eb8b837e",
+   "source": "kenney",
+   "license": "CC0-1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://kenney.nl/assets/interface-sounds",
+   "author": "Kenney (kenney.nl)",
+   "archive": "kenney:interface-sounds",
+   "member": "Audio/switch_003.ogg"
+  },
+  {
+   "id": "kenney/interface-sounds/switch_004",
+   "path": "kenney/interface-sounds/Audio/switch_004.ogg",
+   "kinds": [
+    "click"
+   ],
+   "role": "spot",
+   "dur": 0.5,
+   "bytes": 7248,
+   "sha256": "541c19cc1ab712a9efc5765df602e7d0da09d9cafdd297ce1e19b092289fd62f",
+   "source": "kenney",
+   "license": "CC0-1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://kenney.nl/assets/interface-sounds",
+   "author": "Kenney (kenney.nl)",
+   "archive": "kenney:interface-sounds",
+   "member": "Audio/switch_004.ogg"
+  },
+  {
+   "id": "kenney/interface-sounds/switch_005",
+   "path": "kenney/interface-sounds/Audio/switch_005.ogg",
+   "kinds": [
+    "click"
+   ],
+   "role": "spot",
+   "dur": 0.612,
+   "bytes": 7814,
+   "sha256": "e94dfab6fd6558068ab3ea97e22e4b4f16b83ee440e6abf33ec4c4e9fbe8a70e",
+   "source": "kenney",
+   "license": "CC0-1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://kenney.nl/assets/interface-sounds",
+   "author": "Kenney (kenney.nl)",
+   "archive": "kenney:interface-sounds",
+   "member": "Audio/switch_005.ogg"
+  },
+  {
+   "id": "kenney/interface-sounds/switch_006",
+   "path": "kenney/interface-sounds/Audio/switch_006.ogg",
+   "kinds": [
+    "click"
+   ],
+   "role": "spot",
+   "dur": 0.611,
+   "bytes": 7873,
+   "sha256": "2676ddc4e341ee557b4d1dc8767ef8655540d66fb3ded6a1614080dbc4dc6f18",
+   "source": "kenney",
+   "license": "CC0-1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://kenney.nl/assets/interface-sounds",
+   "author": "Kenney (kenney.nl)",
+   "archive": "kenney:interface-sounds",
+   "member": "Audio/switch_006.ogg"
+  },
+  {
+   "id": "kenney/interface-sounds/switch_007",
+   "path": "kenney/interface-sounds/Audio/switch_007.ogg",
+   "kinds": [
+    "click"
+   ],
+   "role": "spot",
+   "dur": 0.614,
+   "bytes": 7921,
+   "sha256": "eeaf60c2abc7e1b715e2b032401bcbf6b3753b77f96b238f861a034a75515967",
+   "source": "kenney",
+   "license": "CC0-1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://kenney.nl/assets/interface-sounds",
+   "author": "Kenney (kenney.nl)",
+   "archive": "kenney:interface-sounds",
+   "member": "Audio/switch_007.ogg"
+  },
+  {
+   "id": "kenney/interface-sounds/tick_001",
+   "path": "kenney/interface-sounds/Audio/tick_001.ogg",
+   "kinds": [
+    "click"
+   ],
+   "role": "spot",
+   "dur": 0.023,
+   "bytes": 4497,
+   "sha256": "9d057b918024c787bbe6c00beed13a7ef72a3fa0c259add3cef36582792f4230",
+   "source": "kenney",
+   "license": "CC0-1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://kenney.nl/assets/interface-sounds",
+   "author": "Kenney (kenney.nl)",
+   "archive": "kenney:interface-sounds",
+   "member": "Audio/tick_001.ogg"
+  },
+  {
+   "id": "kenney/interface-sounds/tick_002",
+   "path": "kenney/interface-sounds/Audio/tick_002.ogg",
+   "kinds": [
+    "click"
+   ],
+   "role": "spot",
+   "dur": 0.023,
+   "bytes": 4514,
+   "sha256": "869442f54214be902ec7437f79e400dc91c1bfd90d18a6dd2d5b7e41ffbf457b",
+   "source": "kenney",
+   "license": "CC0-1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://kenney.nl/assets/interface-sounds",
+   "author": "Kenney (kenney.nl)",
+   "archive": "kenney:interface-sounds",
+   "member": "Audio/tick_002.ogg"
+  },
+  {
+   "id": "kenney/interface-sounds/tick_004",
+   "path": "kenney/interface-sounds/Audio/tick_004.ogg",
+   "kinds": [
+    "click"
+   ],
+   "role": "spot",
+   "dur": 0.055,
+   "bytes": 5031,
+   "sha256": "0253d5f7d8d2afbbc370eac2a4539bb844239f0c98343e516d376b137c06d27c",
+   "source": "kenney",
+   "license": "CC0-1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://kenney.nl/assets/interface-sounds",
+   "author": "Kenney (kenney.nl)",
+   "archive": "kenney:interface-sounds",
+   "member": "Audio/tick_004.ogg"
+  },
+  {
+   "id": "oga/air-whoosh/whoosh2_0",
+   "path": "opengameart/air-whoosh--whoosh2_0.wav",
+   "kinds": [
+    "whoosh"
+   ],
+   "role": "spot",
+   "dur": 5.247,
+   "bytes": 925662,
+   "sha256": "d3fbff5bb78b289af16b2dfa29083f07ef83b0cbaff4514c48dfda16d082b468",
+   "source": "opengameart",
+   "license": "CC0-1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://opengameart.org/content/air-whoosh",
+   "author": "see page",
+   "url": "https://opengameart.org/sites/default/files/whoosh2_0.wav"
+  },
+  {
+   "id": "oga/air-woosh-move/air_move",
+   "path": "opengameart/air-woosh-move--air_move.wav",
+   "kinds": [
+    "whoosh",
+    "whip"
+   ],
+   "role": "spot",
+   "dur": 1.399,
+   "bytes": 126928,
+   "sha256": "b4e7bdf9f0c3d79dd4d48a0d56a5861847256b31e97bb74b948e95d5cb2fa26e",
+   "source": "opengameart",
+   "license": "CC0-1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://opengameart.org/content/air-woosh-move",
+   "author": "see page",
+   "url": "https://opengameart.org/sites/default/files/air_move.wav"
+  },
+  {
+   "id": "oga/electronic-device-loop/qubodup-edev",
+   "path": "opengameart/electronic-device-loop--qubodup-edev.flac",
+   "kinds": [
+    "electrical_buzz",
+    "hum"
+   ],
+   "role": "spot",
+   "dur": 1.735,
+   "bytes": 357155,
+   "sha256": "d361ad8b7762bde722c5c941cc754c9bb1a07e6b6f02029a499d23713100f9f0",
+   "source": "opengameart",
+   "license": "CC0-1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://opengameart.org/content/electronic-device-loop",
+   "author": "see page",
+   "url": "https://opengameart.org/sites/default/files/qubodup-edev.flac"
+  },
+  {
+   "id": "oga/explosion-somewhere-far/explosion_somewhere_far",
+   "path": "opengameart/explosion-somewhere-far--explosion_somewhere_far.mp3",
+   "kinds": [
+    "rumble"
+   ],
+   "role": "spot",
+   "dur": 2.955,
+   "bytes": 122304,
+   "sha256": "43ad87bd003fb82d1b5b822e4689a6529e61ffe9842b0e9e390ba6fb3a168a9c",
+   "source": "opengameart",
+   "license": "CC0-1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://opengameart.org/content/explosion-somewhere-far",
+   "author": "see page",
+   "url": "https://opengameart.org/sites/default/files/explosion_somewhere_far.mp3"
+  },
+  {
+   "id": "oga/fire-crackling/fire-1",
+   "path": "opengameart/fire-crackling--fire-1.wav",
+   "kinds": [
+    "crackle"
+   ],
+   "role": "spot",
+   "dur": 2.871,
+   "bytes": 253232,
+   "sha256": "26702de8a195bcbafeae72034861d875a1b7917168a25106f4e1957ecdddf7e5",
+   "source": "opengameart",
+   "license": "CC0-1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://opengameart.org/content/fire-crackling",
+   "author": "see page",
+   "url": "https://opengameart.org/sites/default/files/fire-1.wav"
+  },
+  {
+   "id": "oga/fireplace-sound-loop/fire",
+   "path": "opengameart/fireplace-sound-loop--fire.wav",
+   "kinds": [
+    "crackle"
+   ],
+   "role": "spot",
+   "dur": 29.264,
+   "bytes": 10324410,
+   "sha256": "85ca0cc60d0c037fff8b185e31ad1fcdbda6ce45eee17c3ee1318d1b8f59e330",
+   "source": "opengameart",
+   "license": "CC0-1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://opengameart.org/content/fireplace-sound-loop",
+   "author": "see page",
+   "url": "https://opengameart.org/sites/default/files/fire.wav"
+  },
+  {
+   "id": "oga/machine-shutting-down/MachinePowerOff",
+   "path": "opengameart/machine-shutting-down--MachinePowerOff.ogg",
+   "kinds": [
+    "machinery",
+    "hydraulic"
+   ],
+   "role": "spot",
+   "dur": 2.207,
+   "bytes": 127692,
+   "sha256": "95850bb053f906ab086c49f57f81bc861a2d9dc478fd7b5056a3997ce7359c3d",
+   "source": "opengameart",
+   "license": "CC0-1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://opengameart.org/content/machine-shutting-down",
+   "author": "see page",
+   "url": "https://opengameart.org/sites/default/files/MachinePowerOff.ogg"
+  },
+  {
+   "id": "oga/muffled-distant-explosion/NenadSimic_-_Muffled_Distant_Explosion",
+   "path": "opengameart/muffled-distant-explosion--NenadSimic_-_Muffled_Distant_Explosion.wav",
+   "kinds": [
+    "rumble"
+   ],
+   "role": "spot",
+   "dur": 5.143,
+   "bytes": 907518,
+   "sha256": "13a0bf75af94ec6d332bc71cba489b573466e05c4b17288158b3d683b41de39f",
+   "source": "opengameart",
+   "license": "CC0-1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://opengameart.org/content/muffled-distant-explosion",
+   "author": "see page",
+   "url": "https://opengameart.org/sites/default/files/NenadSimic%20-%20Muffled%20Distant%20Explosion.wav"
+  },
+  {
+   "id": "oga/quick-drill-fix/roboticsqueeze",
+   "path": "opengameart/quick-drill-fix--roboticsqueeze.flac",
+   "kinds": [
+    "hydraulic"
+   ],
+   "role": "spot",
+   "dur": 0.526,
+   "bytes": 256627,
+   "sha256": "a7b78d2ac9f2169e912f0f2efc635f42370b2abebee7569a56faaca932766480",
+   "source": "opengameart",
+   "license": "CC0-1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://opengameart.org/content/quick-drill-fix",
+   "author": "see page",
+   "url": "https://opengameart.org/sites/default/files/roboticsqueeze.flac"
+  },
+  {
+   "id": "oga/racing-car-engine-sound-loops/loop_0",
+   "path": "opengameart/racing-car-engine-sound-loops--loop_0.wav",
+   "kinds": [
+    "engine"
+   ],
+   "role": "spot",
+   "dur": 0.864,
+   "bytes": 76332,
+   "sha256": "69d74b106509037ce547429e4c3f9ae906b0fffe88d0bb8b3b5a8b0cfc239048",
+   "source": "opengameart",
+   "license": "CC0-1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://opengameart.org/content/racing-car-engine-sound-loops",
+   "author": "see page",
+   "url": "https://opengameart.org/sites/default/files/loop_0.wav"
+  },
+  {
+   "id": "oga/racing-car-engine-sound-loops/loop_3_0",
+   "path": "opengameart/racing-car-engine-sound-loops--loop_3_0.wav",
+   "kinds": [
+    "engine"
+   ],
+   "role": "spot",
+   "dur": 0.616,
+   "bytes": 54454,
+   "sha256": "015aee5cd2dec394b28ff0994360c780cfbe29c3cddfb16dba8df81b4a68eea2",
+   "source": "opengameart",
+   "license": "CC0-1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://opengameart.org/content/racing-car-engine-sound-loops",
+   "author": "see page",
+   "url": "https://opengameart.org/sites/default/files/loop_3_0.wav"
+  },
+  {
+   "id": "oga/rocket-engine/rocket_engine.001",
+   "path": "opengameart/rocket-engine--rocket_engine.001.wav",
+   "kinds": [
+    "rocket_roar"
+   ],
+   "role": "spot",
+   "dur": 6.09,
+   "bytes": 1169268,
+   "sha256": "dc82ef86d6af2278d6592d20372737c32620f1c1957290c79f6643af5381f277",
+   "source": "opengameart",
+   "license": "CC0-1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://opengameart.org/content/rocket-engine",
+   "author": "see page",
+   "url": "https://opengameart.org/sites/default/files/rocket_engine.001.wav"
+  },
+  {
+   "id": "oga/steam-boiler-sound-loop/generator_loop",
+   "path": "opengameart/steam-boiler-sound-loop--generator_loop.wav",
+   "kinds": [
+    "machinery",
+    "hum"
+   ],
+   "role": "bed",
+   "dur": 22.154,
+   "bytes": 3908118,
+   "sha256": "64b174cf8ef71e7f71aa03cf29864ab489f7be1f624456cab916043da38911bd",
+   "source": "opengameart",
+   "license": "CC0-1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://opengameart.org/content/steam-boiler-sound-loop",
+   "author": "see page",
+   "url": "https://opengameart.org/sites/default/files/generator_loop.wav"
+  },
+  {
+   "id": "oga/steamboat-engine-sound/steamboat_engine",
+   "path": "opengameart/steamboat-engine-sound--steamboat_engine.wav",
+   "kinds": [
+    "engine",
+    "machinery"
+   ],
+   "role": "bed",
+   "dur": 7.141,
+   "bytes": 2742502,
+   "sha256": "6f96a92170ec7bccffde3236b7ce020b9e692bd607c398441dcbdbaf2db90677",
+   "source": "opengameart",
+   "license": "CC0-1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://opengameart.org/content/steamboat-engine-sound",
+   "author": "see page",
+   "url": "https://opengameart.org/sites/default/files/steamboat_engine.wav"
+  },
+  {
+   "id": "oga/wind-whoosh-loop/wind_woosh_loop",
+   "path": "opengameart/wind-whoosh-loop--wind_woosh_loop.ogg",
+   "kinds": [
+    "wind",
+    "whoosh"
+   ],
+   "role": "spot",
+   "dur": 5.959,
+   "bytes": 251584,
+   "sha256": "0cfdbd3f21ed449689a9024264edf267d0037a6495813a7010827672ec191dac",
+   "source": "opengameart",
+   "license": "CC0-1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://opengameart.org/content/wind-whoosh-loop",
+   "author": "see page",
+   "url": "https://opengameart.org/sites/default/files/wind%20woosh%20loop.ogg"
+  },
+  {
+   "id": "oga/swishes-sound-pack/swish-1",
+   "path": "opengameart/swishes-sound-pack/swish-1.wav",
+   "kinds": [
+    "whoosh",
+    "whip"
+   ],
+   "role": "spot",
+   "dur": 0.126,
+   "bytes": 34138,
+   "sha256": "9a15c881345c1ce1c39cc31f52f081c8c4dc81fa41111e0079400f39d3ba0e45",
+   "source": "opengameart",
+   "license": "CC0-1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://opengameart.org/content/swishes-sound-pack",
+   "author": "see page",
+   "archive": "oga:swishes-sound-pack",
+   "member": "swishes/swish-1.wav"
+  },
+  {
+   "id": "oga/swishes-sound-pack/swish-10",
+   "path": "opengameart/swishes-sound-pack/swish-10.wav",
+   "kinds": [
+    "whoosh",
+    "whip"
+   ],
+   "role": "spot",
+   "dur": 0.125,
+   "bytes": 33862,
+   "sha256": "4f7381a76f280d3f36f962ac3f44f16f77eec44797f30715d063c81ea3859024",
+   "source": "opengameart",
+   "license": "CC0-1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://opengameart.org/content/swishes-sound-pack",
+   "author": "see page",
+   "archive": "oga:swishes-sound-pack",
+   "member": "swishes/swish-10.wav"
+  },
+  {
+   "id": "oga/swishes-sound-pack/swish-11",
+   "path": "opengameart/swishes-sound-pack/swish-11.wav",
+   "kinds": [
+    "whoosh",
+    "whip"
+   ],
+   "role": "spot",
+   "dur": 0.104,
+   "bytes": 28346,
+   "sha256": "9e81d548d8215fbb36f7a41b5771d4b52c2fd02fbb9b5ff9a4c65118fd88ee4d",
+   "source": "opengameart",
+   "license": "CC0-1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://opengameart.org/content/swishes-sound-pack",
+   "author": "see page",
+   "archive": "oga:swishes-sound-pack",
+   "member": "swishes/swish-11.wav"
+  },
+  {
+   "id": "oga/swishes-sound-pack/swish-12",
+   "path": "opengameart/swishes-sound-pack/swish-12.wav",
+   "kinds": [
+    "whoosh",
+    "whip"
+   ],
+   "role": "spot",
+   "dur": 0.076,
+   "bytes": 20892,
+   "sha256": "0513a86d428d9ed8601e93b8554580a5932c6c1a82d39d81a8f48883f1807a67",
+   "source": "opengameart",
+   "license": "CC0-1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://opengameart.org/content/swishes-sound-pack",
+   "author": "see page",
+   "archive": "oga:swishes-sound-pack",
+   "member": "swishes/swish-12.wav"
+  },
+  {
+   "id": "oga/swishes-sound-pack/swish-13",
+   "path": "opengameart/swishes-sound-pack/swish-13.wav",
+   "kinds": [
+    "whoosh",
+    "whip"
+   ],
+   "role": "spot",
+   "dur": 0.071,
+   "bytes": 19516,
+   "sha256": "698230ba3fe05a68c18d68cd6b3a07fb98e6c1198bb1a4238592ee9912c02c77",
+   "source": "opengameart",
+   "license": "CC0-1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://opengameart.org/content/swishes-sound-pack",
+   "author": "see page",
+   "archive": "oga:swishes-sound-pack",
+   "member": "swishes/swish-13.wav"
+  },
+  {
+   "id": "oga/swishes-sound-pack/swish-2",
+   "path": "opengameart/swishes-sound-pack/swish-2.wav",
+   "kinds": [
+    "whoosh",
+    "whip"
+   ],
+   "role": "spot",
+   "dur": 0.096,
+   "bytes": 26136,
+   "sha256": "1ce7752cce3d43f16fc222ad7f7ffb69d9a5fc01e64b93d205765fc37b8e9b0d",
+   "source": "opengameart",
+   "license": "CC0-1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://opengameart.org/content/swishes-sound-pack",
+   "author": "see page",
+   "archive": "oga:swishes-sound-pack",
+   "member": "swishes/swish-2.wav"
+  },
+  {
+   "id": "oga/swishes-sound-pack/swish-3",
+   "path": "opengameart/swishes-sound-pack/swish-3.wav",
+   "kinds": [
+    "whoosh",
+    "whip"
+   ],
+   "role": "spot",
+   "dur": 0.146,
+   "bytes": 39390,
+   "sha256": "55b100e2c67fa43dad8510e31e85bbd51a68d5ce84a6e0259e21e19030083e24",
+   "source": "opengameart",
+   "license": "CC0-1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://opengameart.org/content/swishes-sound-pack",
+   "author": "see page",
+   "archive": "oga:swishes-sound-pack",
+   "member": "swishes/swish-3.wav"
+  },
+  {
+   "id": "oga/swishes-sound-pack/swish-4",
+   "path": "opengameart/swishes-sound-pack/swish-4.wav",
+   "kinds": [
+    "whoosh",
+    "whip"
+   ],
+   "role": "spot",
+   "dur": 0.146,
+   "bytes": 39384,
+   "sha256": "0060f4a7040edce4cc50d1daa10a9cb76764128a942e4688339e69cd1d5d784c",
+   "source": "opengameart",
+   "license": "CC0-1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://opengameart.org/content/swishes-sound-pack",
+   "author": "see page",
+   "archive": "oga:swishes-sound-pack",
+   "member": "swishes/swish-4.wav"
+  },
+  {
+   "id": "oga/swishes-sound-pack/swish-5",
+   "path": "opengameart/swishes-sound-pack/swish-5.wav",
+   "kinds": [
+    "whoosh",
+    "whip"
+   ],
+   "role": "spot",
+   "dur": 0.127,
+   "bytes": 34414,
+   "sha256": "4db41f2d2f97caf94627be05ff2870217fecc86534cf30f2aab413b847a0d50a",
+   "source": "opengameart",
+   "license": "CC0-1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://opengameart.org/content/swishes-sound-pack",
+   "author": "see page",
+   "archive": "oga:swishes-sound-pack",
+   "member": "swishes/swish-5.wav"
+  },
+  {
+   "id": "oga/swishes-sound-pack/swish-6",
+   "path": "opengameart/swishes-sound-pack/swish-6.wav",
+   "kinds": [
+    "whoosh",
+    "whip"
+   ],
+   "role": "spot",
+   "dur": 0.138,
+   "bytes": 37310,
+   "sha256": "edcaacf008da7ae692566f4fe0d6023ea68d0a014149889e95209be7ee0b746d",
+   "source": "opengameart",
+   "license": "CC0-1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://opengameart.org/content/swishes-sound-pack",
+   "author": "see page",
+   "archive": "oga:swishes-sound-pack",
+   "member": "swishes/swish-6.wav"
+  },
+  {
+   "id": "oga/swishes-sound-pack/swish-7",
+   "path": "opengameart/swishes-sound-pack/swish-7.wav",
+   "kinds": [
+    "whoosh",
+    "whip"
+   ],
+   "role": "spot",
+   "dur": 0.187,
+   "bytes": 50420,
+   "sha256": "e6de737a34de16afed094d6170d7679149022f149e0a8356d2f029b0e8f4a4d7",
+   "source": "opengameart",
+   "license": "CC0-1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://opengameart.org/content/swishes-sound-pack",
+   "author": "see page",
+   "archive": "oga:swishes-sound-pack",
+   "member": "swishes/swish-7.wav"
+  },
+  {
+   "id": "oga/swishes-sound-pack/swish-8",
+   "path": "opengameart/swishes-sound-pack/swish-8.wav",
+   "kinds": [
+    "whoosh",
+    "whip"
+   ],
+   "role": "spot",
+   "dur": 0.154,
+   "bytes": 41456,
+   "sha256": "113a3709ad889ad2fcf38eaceaf4eb9d67ffe1e96713fed93a6f0aed08769980",
+   "source": "opengameart",
+   "license": "CC0-1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://opengameart.org/content/swishes-sound-pack",
+   "author": "see page",
+   "archive": "oga:swishes-sound-pack",
+   "member": "swishes/swish-8.wav"
+  },
+  {
+   "id": "oga/swishes-sound-pack/swish-9",
+   "path": "opengameart/swishes-sound-pack/swish-9.wav",
+   "kinds": [
+    "whoosh",
+    "whip"
+   ],
+   "role": "spot",
+   "dur": 0.197,
+   "bytes": 52906,
+   "sha256": "123883f006ce55feecbff11eea5f87c4493df4399989983037144570a23723c1",
+   "source": "opengameart",
+   "license": "CC0-1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://opengameart.org/content/swishes-sound-pack",
+   "author": "see page",
+   "archive": "oga:swishes-sound-pack",
+   "member": "swishes/swish-9.wav"
+  },
+  {
+   "id": "oga/steam-release-sounds/steam_hisses_-_Marker_1",
+   "path": "opengameart/steam-release-sounds/steam_hisses_-_Marker_1.wav",
+   "kinds": [
+    "pressure_hiss"
+   ],
+   "role": "spot",
+   "dur": 1.846,
+   "bytes": 325956,
+   "sha256": "1dd3462e1320c9a620c35328fee71d4ca30a5284dd9948b24da0faecb476817c",
+   "source": "opengameart",
+   "license": "CC0-1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://opengameart.org/content/steam-release-sounds",
+   "author": "see page",
+   "archive": "oga:steam-release-sounds",
+   "member": "steam hisses - Marker #1.wav"
+  },
+  {
+   "id": "oga/steam-release-sounds/steam_hisses_-_Marker_2",
+   "path": "opengameart/steam-release-sounds/steam_hisses_-_Marker_2.wav",
+   "kinds": [
+    "pressure_hiss"
+   ],
+   "role": "spot",
+   "dur": 1.846,
+   "bytes": 325960,
+   "sha256": "e0f94117729588440da6f56fec934fc637b299266556fd6a27df68a03277ef6a",
+   "source": "opengameart",
+   "license": "CC0-1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://opengameart.org/content/steam-release-sounds",
+   "author": "see page",
+   "archive": "oga:steam-release-sounds",
+   "member": "steam hisses - Marker #2.wav"
+  },
+  {
+   "id": "oga/steam-release-sounds/steam_hisses_-_Marker_3",
+   "path": "opengameart/steam-release-sounds/steam_hisses_-_Marker_3.wav",
+   "kinds": [
+    "pressure_hiss"
+   ],
+   "role": "spot",
+   "dur": 1.846,
+   "bytes": 325956,
+   "sha256": "f064442e7f7974f7f526f5d7dafc62015ea2d0ad7b1ca252e2841df4709ebe24",
+   "source": "opengameart",
+   "license": "CC0-1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://opengameart.org/content/steam-release-sounds",
+   "author": "see page",
+   "archive": "oga:steam-release-sounds",
+   "member": "steam hisses - Marker #3.wav"
+  },
+  {
+   "id": "oga/steam-release-sounds/steam_hisses_-_Marker_4",
+   "path": "opengameart/steam-release-sounds/steam_hisses_-_Marker_4.wav",
+   "kinds": [
+    "pressure_hiss"
+   ],
+   "role": "spot",
+   "dur": 1.846,
+   "bytes": 325960,
+   "sha256": "f3e7573a11cc6403974eaba2467b19fd10c14bf712f879db84ee597934048398",
+   "source": "opengameart",
+   "license": "CC0-1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://opengameart.org/content/steam-release-sounds",
+   "author": "see page",
+   "archive": "oga:steam-release-sounds",
+   "member": "steam hisses - Marker #4.wav"
+  },
+  {
+   "id": "oga/steam-release-sounds/steam_hisses_-_Marker_5",
+   "path": "opengameart/steam-release-sounds/steam_hisses_-_Marker_5.wav",
+   "kinds": [
+    "pressure_hiss"
+   ],
+   "role": "spot",
+   "dur": 1.846,
+   "bytes": 325956,
+   "sha256": "eef1eaa97198ae5abf4f9961116658e60575eb10fd77aa3dae9cad05313f14c5",
+   "source": "opengameart",
+   "license": "CC0-1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://opengameart.org/content/steam-release-sounds",
+   "author": "see page",
+   "archive": "oga:steam-release-sounds",
+   "member": "steam hisses - Marker #5.wav"
+  },
+  {
+   "id": "oga/100-cc0-sfx/door_01",
+   "path": "opengameart/100-cc0-sfx/door_01.ogg",
+   "kinds": [
+    "door"
+   ],
+   "role": "spot",
+   "dur": 2.78,
+   "bytes": 110059,
+   "sha256": "a1a7fd61ccd03dd58151f5429d6447ad80c2f31c3e357c4756609a0c6c945391",
+   "source": "opengameart",
+   "license": "CC0-1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://opengameart.org/content/100-cc0-sfx",
+   "author": "see page",
+   "archive": "oga:100-cc0-sfx",
+   "member": "door_01.ogg"
+  },
+  {
+   "id": "oga/100-cc0-sfx/door_02",
+   "path": "opengameart/100-cc0-sfx/door_02.ogg",
+   "kinds": [
+    "door"
+   ],
+   "role": "spot",
+   "dur": 2.643,
+   "bytes": 93578,
+   "sha256": "89c12f714e596cd14498896f3afc02f14dea5707ded94472d98b4e71a041b9d3",
+   "source": "opengameart",
+   "license": "CC0-1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://opengameart.org/content/100-cc0-sfx",
+   "author": "see page",
+   "archive": "oga:100-cc0-sfx",
+   "member": "door_02.ogg"
+  },
+  {
+   "id": "oga/100-cc0-sfx/door_close_01",
+   "path": "opengameart/100-cc0-sfx/door_close_01.ogg",
+   "kinds": [
+    "door"
+   ],
+   "role": "spot",
+   "dur": 0.497,
+   "bytes": 24225,
+   "sha256": "9c779ae637542e5b9cdfdd62a93e611e116e60205ef68b5b244aaf69fbfaeba8",
+   "source": "opengameart",
+   "license": "CC0-1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://opengameart.org/content/100-cc0-sfx",
+   "author": "see page",
+   "archive": "oga:100-cc0-sfx",
+   "member": "door_close_01.ogg"
+  },
+  {
+   "id": "oga/100-cc0-sfx/door_close_02",
+   "path": "opengameart/100-cc0-sfx/door_close_02.ogg",
+   "kinds": [
+    "door"
+   ],
+   "role": "spot",
+   "dur": 0.859,
+   "bytes": 38319,
+   "sha256": "3f4ce43f7a676d8907258908c90e88caecffd4526fce43e40df6726bf67ed91b",
+   "source": "opengameart",
+   "license": "CC0-1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://opengameart.org/content/100-cc0-sfx",
+   "author": "see page",
+   "archive": "oga:100-cc0-sfx",
+   "member": "door_close_02.ogg"
+  },
+  {
+   "id": "oga/100-cc0-sfx/door_close_03",
+   "path": "opengameart/100-cc0-sfx/door_close_03.ogg",
+   "kinds": [
+    "door"
+   ],
+   "role": "spot",
+   "dur": 0.424,
+   "bytes": 20918,
+   "sha256": "36f3e2337d7e606c431049f12704f42b9f2582a5b9149b7f682fcd2ee42fe4b4",
+   "source": "opengameart",
+   "license": "CC0-1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://opengameart.org/content/100-cc0-sfx",
+   "author": "see page",
+   "archive": "oga:100-cc0-sfx",
+   "member": "door_close_03.ogg"
+  },
+  {
+   "id": "oga/100-cc0-sfx/door_close_04",
+   "path": "opengameart/100-cc0-sfx/door_close_04.ogg",
+   "kinds": [
+    "door"
+   ],
+   "role": "spot",
+   "dur": 0.537,
+   "bytes": 24912,
+   "sha256": "db9247416558f6758aef358342ae5f96eb2be6ad3b9e39a230e7c46174ed733a",
+   "source": "opengameart",
+   "license": "CC0-1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://opengameart.org/content/100-cc0-sfx",
+   "author": "see page",
+   "archive": "oga:100-cc0-sfx",
+   "member": "door_close_04.ogg"
+  },
+  {
+   "id": "oga/100-cc0-sfx/door_open",
+   "path": "opengameart/100-cc0-sfx/door_open.ogg",
+   "kinds": [
+    "door"
+   ],
+   "role": "spot",
+   "dur": 0.452,
+   "bytes": 18227,
+   "sha256": "62b42cdf0d8b25ef80c0f3bc815aa65977b78b20225481461ea134798172f59d",
+   "source": "opengameart",
+   "license": "CC0-1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://opengameart.org/content/100-cc0-sfx",
+   "author": "see page",
+   "archive": "oga:100-cc0-sfx",
+   "member": "door_open.ogg"
+  },
+  {
+   "id": "oga/100-cc0-sfx/hit_01",
+   "path": "opengameart/100-cc0-sfx/hit_01.ogg",
+   "kinds": [
+    "impact"
+   ],
+   "role": "spot",
+   "dur": 0.265,
+   "bytes": 14762,
+   "sha256": "fee785537678a33d150310e8ae75eeaa439b0e1e9aa55aef19651d12013a067f",
+   "source": "opengameart",
+   "license": "CC0-1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://opengameart.org/content/100-cc0-sfx",
+   "author": "see page",
+   "archive": "oga:100-cc0-sfx",
+   "member": "hit_01.ogg"
+  },
+  {
+   "id": "oga/100-cc0-sfx/hit_02",
+   "path": "opengameart/100-cc0-sfx/hit_02.ogg",
+   "kinds": [
+    "impact"
+   ],
+   "role": "spot",
+   "dur": 0.327,
+   "bytes": 17176,
+   "sha256": "22f2bfcfb8e211ea19b0af0adc1ae7df7bce137a7a159303840f9b95992d5d61",
+   "source": "opengameart",
+   "license": "CC0-1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://opengameart.org/content/100-cc0-sfx",
+   "author": "see page",
+   "archive": "oga:100-cc0-sfx",
+   "member": "hit_02.ogg"
+  },
+  {
+   "id": "oga/100-cc0-sfx/hit_03",
+   "path": "opengameart/100-cc0-sfx/hit_03.ogg",
+   "kinds": [
+    "impact"
+   ],
+   "role": "spot",
+   "dur": 0.426,
+   "bytes": 20643,
+   "sha256": "c8948294e7885ada74bcab6efb6c60613b74241cc58eacd18e81aa6bd33449b8",
+   "source": "opengameart",
+   "license": "CC0-1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://opengameart.org/content/100-cc0-sfx",
+   "author": "see page",
+   "archive": "oga:100-cc0-sfx",
+   "member": "hit_03.ogg"
+  },
+  {
+   "id": "oga/100-cc0-sfx/hit_04",
+   "path": "opengameart/100-cc0-sfx/hit_04.ogg",
+   "kinds": [
+    "impact"
+   ],
+   "role": "spot",
+   "dur": 0.451,
+   "bytes": 22089,
+   "sha256": "8b3001d958d87d386b70288075b4025c751798ab0a4b12de7675da79096c51ea",
+   "source": "opengameart",
+   "license": "CC0-1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://opengameart.org/content/100-cc0-sfx",
+   "author": "see page",
+   "archive": "oga:100-cc0-sfx",
+   "member": "hit_04.ogg"
+  },
+  {
+   "id": "oga/100-cc0-sfx/key_open_01",
+   "path": "opengameart/100-cc0-sfx/key_open_01.ogg",
+   "kinds": [
+    "door"
+   ],
+   "role": "spot",
+   "dur": 0.432,
+   "bytes": 22976,
+   "sha256": "47f5317c0e76cb7e5873e24e9a4a6596e06454b7a278c103b3e07ab902001497",
+   "source": "opengameart",
+   "license": "CC0-1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://opengameart.org/content/100-cc0-sfx",
+   "author": "see page",
+   "archive": "oga:100-cc0-sfx",
+   "member": "key_open_01.ogg"
+  },
+  {
+   "id": "oga/100-cc0-sfx/key_open_02",
+   "path": "opengameart/100-cc0-sfx/key_open_02.ogg",
+   "kinds": [
+    "door"
+   ],
+   "role": "spot",
+   "dur": 0.337,
+   "bytes": 18092,
+   "sha256": "d1bdc1f001837e370902bf332bf3c08eef16bb9356d0c41e8ea1670fca76fa72",
+   "source": "opengameart",
+   "license": "CC0-1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://opengameart.org/content/100-cc0-sfx",
+   "author": "see page",
+   "archive": "oga:100-cc0-sfx",
+   "member": "key_open_02.ogg"
+  },
+  {
+   "id": "oga/100-cc0-sfx/machine_01",
+   "path": "opengameart/100-cc0-sfx/machine_01.ogg",
+   "kinds": [
+    "machinery"
+   ],
+   "role": "spot",
+   "dur": 0.554,
+   "bytes": 25914,
+   "sha256": "9b4ee1e0737a99c63b1ada16766f22231484de244a5deb53986e93957634eff6",
+   "source": "opengameart",
+   "license": "CC0-1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://opengameart.org/content/100-cc0-sfx",
+   "author": "see page",
+   "archive": "oga:100-cc0-sfx",
+   "member": "machine_01.ogg"
+  },
+  {
+   "id": "oga/100-cc0-sfx/machine_02",
+   "path": "opengameart/100-cc0-sfx/machine_02.ogg",
+   "kinds": [
+    "machinery"
+   ],
+   "role": "spot",
+   "dur": 0.526,
+   "bytes": 24450,
+   "sha256": "247891c065b1c487571d7edc9759c4c2394649c8a919a4e525346bc9f376603b",
+   "source": "opengameart",
+   "license": "CC0-1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://opengameart.org/content/100-cc0-sfx",
+   "author": "see page",
+   "archive": "oga:100-cc0-sfx",
+   "member": "machine_02.ogg"
+  },
+  {
+   "id": "oga/100-cc0-sfx/machine_03",
+   "path": "opengameart/100-cc0-sfx/machine_03.ogg",
+   "kinds": [
+    "machinery"
+   ],
+   "role": "spot",
+   "dur": 0.462,
+   "bytes": 22359,
+   "sha256": "41534a39fc6187eb696a851ad0cac5495cafc964eb5195050102fe55b02cf377",
+   "source": "opengameart",
+   "license": "CC0-1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://opengameart.org/content/100-cc0-sfx",
+   "author": "see page",
+   "archive": "oga:100-cc0-sfx",
+   "member": "machine_03.ogg"
+  },
+  {
+   "id": "oga/100-cc0-sfx/metal_01",
+   "path": "opengameart/100-cc0-sfx/metal_01.ogg",
+   "kinds": [
+    "metal_clank"
+   ],
+   "role": "spot",
+   "dur": 0.607,
+   "bytes": 27067,
+   "sha256": "f638423b1c67c9aeb0db9410b968ca1a89de728f3117f1bdd35a4fc7be4130ed",
+   "source": "opengameart",
+   "license": "CC0-1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://opengameart.org/content/100-cc0-sfx",
+   "author": "see page",
+   "archive": "oga:100-cc0-sfx",
+   "member": "metal_01.ogg"
+  },
+  {
+   "id": "oga/100-cc0-sfx/metal_02",
+   "path": "opengameart/100-cc0-sfx/metal_02.ogg",
+   "kinds": [
+    "metal_clank"
+   ],
+   "role": "spot",
+   "dur": 0.286,
+   "bytes": 15991,
+   "sha256": "545c2d698e72e1a3f0f22407fc0567a1f1041d9dbeff528bef0947284b45fdf2",
+   "source": "opengameart",
+   "license": "CC0-1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://opengameart.org/content/100-cc0-sfx",
+   "author": "see page",
+   "archive": "oga:100-cc0-sfx",
+   "member": "metal_02.ogg"
+  },
+  {
+   "id": "oga/100-cc0-sfx/metal_03",
+   "path": "opengameart/100-cc0-sfx/metal_03.ogg",
+   "kinds": [
+    "metal_clank"
+   ],
+   "role": "spot",
+   "dur": 0.35,
+   "bytes": 17804,
+   "sha256": "35ec56e5136e7091f36470c3e502e714819c9ff843baff0910b095571459f274",
+   "source": "opengameart",
+   "license": "CC0-1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://opengameart.org/content/100-cc0-sfx",
+   "author": "see page",
+   "archive": "oga:100-cc0-sfx",
+   "member": "metal_03.ogg"
+  },
+  {
+   "id": "oga/100-cc0-sfx/metal_04",
+   "path": "opengameart/100-cc0-sfx/metal_04.ogg",
+   "kinds": [
+    "metal_clank"
+   ],
+   "role": "spot",
+   "dur": 1.003,
+   "bytes": 33808,
+   "sha256": "e5ac67a63335d849ffbc4a02fa60ceede0747e7854ebc3554c745b2d52f652cd",
+   "source": "opengameart",
+   "license": "CC0-1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://opengameart.org/content/100-cc0-sfx",
+   "author": "see page",
+   "archive": "oga:100-cc0-sfx",
+   "member": "metal_04.ogg"
+  },
+  {
+   "id": "oga/100-cc0-sfx/metal_05",
+   "path": "opengameart/100-cc0-sfx/metal_05.ogg",
+   "kinds": [
+    "metal_clank"
+   ],
+   "role": "spot",
+   "dur": 0.837,
+   "bytes": 34713,
+   "sha256": "b00d199e024b2d5f336bb3fee7ed2f890770caca739a497cb1bdc517119ea380",
+   "source": "opengameart",
+   "license": "CC0-1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://opengameart.org/content/100-cc0-sfx",
+   "author": "see page",
+   "archive": "oga:100-cc0-sfx",
+   "member": "metal_05.ogg"
+  },
+  {
+   "id": "oga/100-cc0-sfx/metal_06",
+   "path": "opengameart/100-cc0-sfx/metal_06.ogg",
+   "kinds": [
+    "metal_clank"
+   ],
+   "role": "spot",
+   "dur": 0.679,
+   "bytes": 29683,
+   "sha256": "5409b5a3a21e800b9dbfafe1ab0dfb219a53eca2a0654fa932ff04b4b5d4371b",
+   "source": "opengameart",
+   "license": "CC0-1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://opengameart.org/content/100-cc0-sfx",
+   "author": "see page",
+   "archive": "oga:100-cc0-sfx",
+   "member": "metal_06.ogg"
+  },
+  {
+   "id": "oga/100-cc0-sfx/metal_07",
+   "path": "opengameart/100-cc0-sfx/metal_07.ogg",
+   "kinds": [
+    "metal_clank"
+   ],
+   "role": "spot",
+   "dur": 0.736,
+   "bytes": 30116,
+   "sha256": "16b6d8272f13ee84b40cb9e0863d412fcbf88e1ce46a5c59691eb53e18ed7d17",
+   "source": "opengameart",
+   "license": "CC0-1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://opengameart.org/content/100-cc0-sfx",
+   "author": "see page",
+   "archive": "oga:100-cc0-sfx",
+   "member": "metal_07.ogg"
+  },
+  {
+   "id": "oga/100-cc0-sfx/metal_08",
+   "path": "opengameart/100-cc0-sfx/metal_08.ogg",
+   "kinds": [
+    "metal_clank"
+   ],
+   "role": "spot",
+   "dur": 0.834,
+   "bytes": 34506,
+   "sha256": "e563b1e5b137484250d70b800d2dab329dab601532f5aab9eef6db659d128a84",
+   "source": "opengameart",
+   "license": "CC0-1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://opengameart.org/content/100-cc0-sfx",
+   "author": "see page",
+   "archive": "oga:100-cc0-sfx",
+   "member": "metal_08.ogg"
+  },
+  {
+   "id": "oga/100-cc0-sfx/metal_09",
+   "path": "opengameart/100-cc0-sfx/metal_09.ogg",
+   "kinds": [
+    "metal_clank"
+   ],
+   "role": "spot",
+   "dur": 0.667,
+   "bytes": 29385,
+   "sha256": "0ac29c1f345c41ee6880876ccf4f69c66d1043b11d6c2f20cff49e78ae5d583b",
+   "source": "opengameart",
+   "license": "CC0-1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://opengameart.org/content/100-cc0-sfx",
+   "author": "see page",
+   "archive": "oga:100-cc0-sfx",
+   "member": "metal_09.ogg"
+  },
+  {
+   "id": "oga/100-cc0-sfx/metal_10",
+   "path": "opengameart/100-cc0-sfx/metal_10.ogg",
+   "kinds": [
+    "metal_clank"
+   ],
+   "role": "spot",
+   "dur": 0.727,
+   "bytes": 31011,
+   "sha256": "b11b6242c609bd61f3286c76ef9e2045f7323fa8d0c771309dd9409a6be59de5",
+   "source": "opengameart",
+   "license": "CC0-1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://opengameart.org/content/100-cc0-sfx",
+   "author": "see page",
+   "archive": "oga:100-cc0-sfx",
+   "member": "metal_10.ogg"
+  },
+  {
+   "id": "oga/100-cc0-sfx/metal_11",
+   "path": "opengameart/100-cc0-sfx/metal_11.ogg",
+   "kinds": [
+    "metal_clank"
+   ],
+   "role": "spot",
+   "dur": 0.415,
+   "bytes": 18922,
+   "sha256": "8f52c3a878e87ea2abb8f7a9fba90d0ec32034393661ddf87ba2b2b086024195",
+   "source": "opengameart",
+   "license": "CC0-1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://opengameart.org/content/100-cc0-sfx",
+   "author": "see page",
+   "archive": "oga:100-cc0-sfx",
+   "member": "metal_11.ogg"
+  },
+  {
+   "id": "oga/100-cc0-sfx/metal_12",
+   "path": "opengameart/100-cc0-sfx/metal_12.ogg",
+   "kinds": [
+    "metal_clank"
+   ],
+   "role": "spot",
+   "dur": 1.232,
+   "bytes": 50650,
+   "sha256": "ec09cebdd44a49ab1b744e86b7f881bbfb16a0ebb79e36b9a1ae3bf9a1612366",
+   "source": "opengameart",
+   "license": "CC0-1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://opengameart.org/content/100-cc0-sfx",
+   "author": "see page",
+   "archive": "oga:100-cc0-sfx",
+   "member": "metal_12.ogg"
+  },
+  {
+   "id": "oga/100-cc0-sfx/microwave_door_close",
+   "path": "opengameart/100-cc0-sfx/microwave_door_close.ogg",
+   "kinds": [
+    "door"
+   ],
+   "role": "spot",
+   "dur": 0.725,
+   "bytes": 13194,
+   "sha256": "5bd10f6deec1cdf6eff3531370b611454a0c9bba266d9531cbbf7c5fa4970ac0",
+   "source": "opengameart",
+   "license": "CC0-1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://opengameart.org/content/100-cc0-sfx",
+   "author": "see page",
+   "archive": "oga:100-cc0-sfx",
+   "member": "microwave_door_close.ogg"
+  },
+  {
+   "id": "oga/100-cc0-sfx/microwave_door_open",
+   "path": "opengameart/100-cc0-sfx/microwave_door_open.ogg",
+   "kinds": [
+    "door"
+   ],
+   "role": "spot",
+   "dur": 0.747,
+   "bytes": 14881,
+   "sha256": "30dab76dc8bbbd770840594ecc826e0e1cc8574ea84c2e3cb2891bf48c54a0b6",
+   "source": "opengameart",
+   "license": "CC0-1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://opengameart.org/content/100-cc0-sfx",
+   "author": "see page",
+   "archive": "oga:100-cc0-sfx",
+   "member": "microwave_door_open.ogg"
+  },
+  {
+   "id": "oga/100-cc0-sfx/pot_01",
+   "path": "opengameart/100-cc0-sfx/pot_01.ogg",
+   "kinds": [
+    "metal_clank"
+   ],
+   "role": "spot",
+   "dur": 0.406,
+   "bytes": 16370,
+   "sha256": "5ceca8a2a860e8c8c0e96f74714b4b4f66a562e76353fdbf62bc94868e797778",
+   "source": "opengameart",
+   "license": "CC0-1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://opengameart.org/content/100-cc0-sfx",
+   "author": "see page",
+   "archive": "oga:100-cc0-sfx",
+   "member": "pot_01.ogg"
+  },
+  {
+   "id": "oga/100-cc0-sfx/pot_02",
+   "path": "opengameart/100-cc0-sfx/pot_02.ogg",
+   "kinds": [
+    "metal_clank"
+   ],
+   "role": "spot",
+   "dur": 0.629,
+   "bytes": 27874,
+   "sha256": "d91aaf0c5f98e8c5380a8c28085d1f77ecdfba0a7307879abd72faaebefa3e94",
+   "source": "opengameart",
+   "license": "CC0-1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://opengameart.org/content/100-cc0-sfx",
+   "author": "see page",
+   "archive": "oga:100-cc0-sfx",
+   "member": "pot_02.ogg"
+  },
+  {
+   "id": "oga/100-cc0-sfx/slam_01",
+   "path": "opengameart/100-cc0-sfx/slam_01.ogg",
+   "kinds": [
+    "impact"
+   ],
+   "role": "spot",
+   "dur": 0.474,
+   "bytes": 24469,
+   "sha256": "30aad7b563efd45dbd652247c1c45a809a4f0cac3f7ea13e68893104431c5dca",
+   "source": "opengameart",
+   "license": "CC0-1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://opengameart.org/content/100-cc0-sfx",
+   "author": "see page",
+   "archive": "oga:100-cc0-sfx",
+   "member": "slam_01.ogg"
+  },
+  {
+   "id": "oga/100-cc0-sfx/slam_02",
+   "path": "opengameart/100-cc0-sfx/slam_02.ogg",
+   "kinds": [
+    "impact"
+   ],
+   "role": "spot",
+   "dur": 0.637,
+   "bytes": 28190,
+   "sha256": "a81f7be947b01821b9170df068f0dd4af63fb8ee695b4043cfaf1a31fcf5c929",
+   "source": "opengameart",
+   "license": "CC0-1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://opengameart.org/content/100-cc0-sfx",
+   "author": "see page",
+   "archive": "oga:100-cc0-sfx",
+   "member": "slam_02.ogg"
+  },
+  {
+   "id": "oga/100-cc0-sfx/slam_03",
+   "path": "opengameart/100-cc0-sfx/slam_03.ogg",
+   "kinds": [
+    "impact"
+   ],
+   "role": "spot",
+   "dur": 0.563,
+   "bytes": 27735,
+   "sha256": "55ffcee85bae3555425a51b828891b6621fe1cbe792bf41e61f66a39b97345f0",
+   "source": "opengameart",
+   "license": "CC0-1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://opengameart.org/content/100-cc0-sfx",
+   "author": "see page",
+   "archive": "oga:100-cc0-sfx",
+   "member": "slam_03.ogg"
+  },
+  {
+   "id": "oga/100-cc0-sfx/slam_04",
+   "path": "opengameart/100-cc0-sfx/slam_04.ogg",
+   "kinds": [
+    "impact"
+   ],
+   "role": "spot",
+   "dur": 0.302,
+   "bytes": 16551,
+   "sha256": "2bb8a5ddbe612ca930f449c05c60c0f80af023f497e9aef4af1ba5303fca30fd",
+   "source": "opengameart",
+   "license": "CC0-1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://opengameart.org/content/100-cc0-sfx",
+   "author": "see page",
+   "archive": "oga:100-cc0-sfx",
+   "member": "slam_04.ogg"
+  },
+  {
+   "id": "oga/100-cc0-sfx/slam_05",
+   "path": "opengameart/100-cc0-sfx/slam_05.ogg",
+   "kinds": [
+    "impact"
+   ],
+   "role": "spot",
+   "dur": 0.359,
+   "bytes": 18245,
+   "sha256": "3b796f84c86ee1c2607841831345804f27f1af2537cd1fbefa37d568208e1a1d",
+   "source": "opengameart",
+   "license": "CC0-1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://opengameart.org/content/100-cc0-sfx",
+   "author": "see page",
+   "archive": "oga:100-cc0-sfx",
+   "member": "slam_05.ogg"
+  },
+  {
+   "id": "oga/100-cc0-sfx/slam_06",
+   "path": "opengameart/100-cc0-sfx/slam_06.ogg",
+   "kinds": [
+    "impact"
+   ],
+   "role": "spot",
+   "dur": 0.447,
+   "bytes": 23331,
+   "sha256": "46852b9233249ea9c146f8f49780ab0cb585d6d509f56f4ab3ca46fd6f8648ed",
+   "source": "opengameart",
+   "license": "CC0-1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://opengameart.org/content/100-cc0-sfx",
+   "author": "see page",
+   "archive": "oga:100-cc0-sfx",
+   "member": "slam_06.ogg"
+  },
+  {
+   "id": "oga/100-cc0-sfx/slam_07",
+   "path": "opengameart/100-cc0-sfx/slam_07.ogg",
+   "kinds": [
+    "impact"
+   ],
+   "role": "spot",
+   "dur": 0.672,
+   "bytes": 30270,
+   "sha256": "8e263749ef16492768db136acf87ee533d2472a85dda5f8898316d48b6785a94",
+   "source": "opengameart",
+   "license": "CC0-1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://opengameart.org/content/100-cc0-sfx",
+   "author": "see page",
+   "archive": "oga:100-cc0-sfx",
+   "member": "slam_07.ogg"
+  },
+  {
+   "id": "oga/100-cc0-sfx/splash_01",
+   "path": "opengameart/100-cc0-sfx/splash_01.ogg",
+   "kinds": [
+    "splash"
+   ],
+   "role": "spot",
+   "dur": 0.739,
+   "bytes": 27767,
+   "sha256": "8d48e8da680fbdfd3c885aa2f69d8e83ad16717bae43d178861d7af08d142849",
+   "source": "opengameart",
+   "license": "CC0-1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://opengameart.org/content/100-cc0-sfx",
+   "author": "see page",
+   "archive": "oga:100-cc0-sfx",
+   "member": "splash_01.ogg"
+  },
+  {
+   "id": "oga/100-cc0-sfx/splash_02",
+   "path": "opengameart/100-cc0-sfx/splash_02.ogg",
+   "kinds": [
+    "splash"
+   ],
+   "role": "spot",
+   "dur": 0.649,
+   "bytes": 29916,
+   "sha256": "e515b7da00b2a268263824dbea9b7bc0c2e972fbd189fe3c02576d2e29af3aa5",
+   "source": "opengameart",
+   "license": "CC0-1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://opengameart.org/content/100-cc0-sfx",
+   "author": "see page",
+   "archive": "oga:100-cc0-sfx",
+   "member": "splash_02.ogg"
+  },
+  {
+   "id": "oga/100-cc0-sfx/switch_01",
+   "path": "opengameart/100-cc0-sfx/switch_01.ogg",
+   "kinds": [
+    "click"
+   ],
+   "role": "spot",
+   "dur": 0.231,
+   "bytes": 12076,
+   "sha256": "a24004ad0adbc08571324456963533c496bd27cf4808b40cb90833dc06b95792",
+   "source": "opengameart",
+   "license": "CC0-1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://opengameart.org/content/100-cc0-sfx",
+   "author": "see page",
+   "archive": "oga:100-cc0-sfx",
+   "member": "switch_01.ogg"
+  },
+  {
+   "id": "oga/100-cc0-sfx/switch_02",
+   "path": "opengameart/100-cc0-sfx/switch_02.ogg",
+   "kinds": [
+    "click"
+   ],
+   "role": "spot",
+   "dur": 0.457,
+   "bytes": 22050,
+   "sha256": "769dca6ccbea5c33cef602cdaa6ab0350b0dc2b093f02eae36f33e2552036f67",
+   "source": "opengameart",
+   "license": "CC0-1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://opengameart.org/content/100-cc0-sfx",
+   "author": "see page",
+   "archive": "oga:100-cc0-sfx",
+   "member": "switch_02.ogg"
+  },
+  {
+   "id": "oga/100-cc0-sfx/wooden_01",
+   "path": "opengameart/100-cc0-sfx/wooden_01.ogg",
+   "kinds": [
+    "impact"
+   ],
+   "role": "spot",
+   "dur": 0.374,
+   "bytes": 9357,
+   "sha256": "e7f7b1243ecd6ff3487eee1540de56f38fac606fe6218bdd49a91efc29ae1b9a",
+   "source": "opengameart",
+   "license": "CC0-1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://opengameart.org/content/100-cc0-sfx",
+   "author": "see page",
+   "archive": "oga:100-cc0-sfx",
+   "member": "wooden_01.ogg"
+  },
+  {
+   "id": "oga/100-cc0-sfx/wooden_02",
+   "path": "opengameart/100-cc0-sfx/wooden_02.ogg",
+   "kinds": [
+    "impact"
+   ],
+   "role": "spot",
+   "dur": 0.4,
+   "bytes": 19447,
+   "sha256": "a6f6edf91a63c5af9059f70df0ac4e3fcee2c57342dc41dd3a166810365392fd",
+   "source": "opengameart",
+   "license": "CC0-1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://opengameart.org/content/100-cc0-sfx",
+   "author": "see page",
+   "archive": "oga:100-cc0-sfx",
+   "member": "wooden_02.ogg"
+  },
+  {
+   "id": "oga/100-cc0-sfx/wooden_03",
+   "path": "opengameart/100-cc0-sfx/wooden_03.ogg",
+   "kinds": [
+    "impact"
+   ],
+   "role": "spot",
+   "dur": 0.426,
+   "bytes": 20716,
+   "sha256": "864c68b8622eaf900f2b9932d2998cc9840dc95b61a148e37550ddb382c92777",
+   "source": "opengameart",
+   "license": "CC0-1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://opengameart.org/content/100-cc0-sfx",
+   "author": "see page",
+   "archive": "oga:100-cc0-sfx",
+   "member": "wooden_03.ogg"
+  },
+  {
+   "id": "commons/Rain",
+   "path": "commons/Rain.ogg",
+   "kinds": [
+    "rain"
+   ],
+   "role": "bed",
+   "dur": 10.331,
+   "bytes": 198913,
+   "sha256": "c34d12243125c28f09426c076019f8321b602347a8564c38be771cb997c1a152",
+   "source": "wikimedia-commons",
+   "license": "Public domain (author dedication: PD-self)",
+   "license_url": "https://commons.wikimedia.org/wiki/Template:PD-self",
+   "page": "https://commons.wikimedia.org/wiki/File:Rain.ogg",
+   "author": "ジダネ ",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Rain.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "notes": null
+  },
+  {
+   "id": "commons/Rain_1_",
+   "path": "commons/Rain_1_.ogg",
+   "kinds": [
+    "rain"
+   ],
+   "role": "bed",
+   "dur": 44.957,
+   "bytes": 585522,
+   "sha256": "31efcbe952a3989a9276774e2d7be61a2dc98fdd785a94d1435fc19cda9a84d1",
+   "source": "wikimedia-commons",
+   "license": "Public domain (author dedication: PD-pdsounds.org;PD-author|ezwa)",
+   "license_url": "https://commons.wikimedia.org/wiki/Template:PD-self",
+   "page": "https://commons.wikimedia.org/wiki/File:Rain_(1).ogg",
+   "author": "ezwa",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/0/0e/Rain_%281%29.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "notes": "pdsounds.org public-domain archive"
+  },
+  {
+   "id": "commons/Rain_against_the_window",
+   "path": "commons/Rain_against_the_window.ogg",
+   "kinds": [
+    "rain"
+   ],
+   "role": "bed",
+   "dur": 81.659,
+   "bytes": 1208332,
+   "sha256": "85be295e9936fbf003ae5dbc0e106b77e60854ea4b19bfb7b232420f291a737e",
+   "source": "wikimedia-commons",
+   "license": "Public domain (author dedication: PD-pdsounds.org;PD-author|cori)",
+   "license_url": "https://commons.wikimedia.org/wiki/Template:PD-self",
+   "page": "https://commons.wikimedia.org/wiki/File:Rain_against_the_window.ogg",
+   "author": "cori",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/4/41/Rain_against_the_window.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "notes": "pdsounds.org public-domain archive"
+  },
+  {
+   "id": "commons/SV100344",
+   "path": "commons/SV100344.ogg",
+   "kinds": [
+    "rain"
+   ],
+   "role": "bed",
+   "dur": 29.762,
+   "bytes": 315126,
+   "sha256": "9b450ab63ee42a5225a46f8ab2737f46d9f5c8a62bb270c93efdf9f3d4e9ce5e",
+   "source": "wikimedia-commons",
+   "license": "Public domain (author dedication: Self|PD-self|author=Shizhao)",
+   "license_url": "https://commons.wikimedia.org/wiki/Template:PD-self",
+   "page": "https://commons.wikimedia.org/wiki/File:SV100344.ogg",
+   "author": "{{Author assumed|Shizhao}}",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/a/a0/SV100344.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "notes": null
+  },
+  {
+   "id": "commons/Light_Rain_Distant_Thunder_July_5th_2016",
+   "path": "commons/Light_Rain_Distant_Thunder_July_5th_2016.wav",
+   "kinds": [
+    "rain"
+   ],
+   "role": "bed",
+   "dur": 110.137,
+   "bytes": 42295240,
+   "sha256": "aa85a4aa26b261b8d8d9da52df3cb1c7f09aa86f5253e835ff5e15513e2451cb",
+   "source": "wikimedia-commons",
+   "license": "CC0-1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Light_Rain_Distant_Thunder_July_5th_2016.wav",
+   "author": "https://freesound.org/people/kvgarlic/",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/b/b6/Light_Rain_Distant_Thunder_July_5th_2016.wav?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "notes": "originally from Freesound (CC0 there too); strike if Freesound-origin is unwanted"
+  },
+  {
+   "id": "commons/Rain_and_thunder",
+   "path": "commons/Rain_and_thunder.ogg",
+   "kinds": [
+    "rain"
+   ],
+   "role": "bed",
+   "dur": 18.904,
+   "bytes": 226945,
+   "sha256": "cbfd7b7504bc4e53d6e56ac8d933ba56f97cc28f15a46800c74c2d8eccb3fa89",
+   "source": "wikimedia-commons",
+   "license": "Public domain (author dedication: PD-self)",
+   "license_url": "https://commons.wikimedia.org/wiki/Template:PD-self",
+   "page": "https://commons.wikimedia.org/wiki/File:Rain_and_thunder.ogg",
+   "author": "",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/4/42/Rain_and_thunder.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "notes": null
+  },
+  {
+   "id": "commons/Tonitrus",
+   "path": "commons/Tonitrus.ogg",
+   "kinds": [
+    "rumble"
+   ],
+   "role": "spot",
+   "dur": 32.225,
+   "bytes": 394881,
+   "sha256": "75c4d3911eedd1370db6aa30c90aee9e2eee3d18b429862eee6db221bcd0f421",
+   "source": "wikimedia-commons",
+   "license": "Public domain (author dedication: PD-self)",
+   "license_url": "https://commons.wikimedia.org/wiki/Template:PD-self",
+   "page": "https://commons.wikimedia.org/wiki/File:Tonitrus.ogg",
+   "author": "Mysid",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Tonitrus.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "notes": null
+  },
+  {
+   "id": "commons/Flowing-water-100019",
+   "path": "commons/Flowing-water-100019.ogg",
+   "kinds": [
+    "water_flow"
+   ],
+   "role": "bed",
+   "dur": 18.856,
+   "bytes": 346900,
+   "sha256": "6cab6c85a0b9159aa9e98f30bef16e5f8976a3154d8cec4e00925aac21289f0b",
+   "source": "wikimedia-commons",
+   "license": "Public domain (author dedication: PD-self)",
+   "license_url": "https://commons.wikimedia.org/wiki/Template:PD-self",
+   "page": "https://commons.wikimedia.org/wiki/File:Flowing-water-100019.ogg",
+   "author": "Fg2",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/2/26/Flowing-water-100019.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "notes": null
+  },
+  {
+   "id": "commons/Water_flowing_pouring_trickling",
+   "path": "commons/Water_flowing_pouring_trickling.ogg",
+   "kinds": [
+    "water_flow"
+   ],
+   "role": "bed",
+   "dur": 96.287,
+   "bytes": 4765503,
+   "sha256": "39b32876bab48f0ed3626ffb88eb65c66f0b4d884332f7b5613d44ed62f7f924",
+   "source": "wikimedia-commons",
+   "license": "Public domain (author dedication: PD-pdsounds.org;PD-author|stephan)",
+   "license_url": "https://commons.wikimedia.org/wiki/Template:PD-self",
+   "page": "https://commons.wikimedia.org/wiki/File:Water_flowing_pouring_trickling.ogg",
+   "author": "stephan",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Water_flowing_pouring_trickling.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "notes": "pdsounds.org public-domain archive"
+  },
+  {
+   "id": "commons/Gutter",
+   "path": "commons/Gutter.ogg",
+   "kinds": [
+    "water_flow"
+   ],
+   "role": "bed",
+   "dur": 70.113,
+   "bytes": 2905623,
+   "sha256": "1a072b2ad75421e7bfa7259b7e828df8eba104d0d8980beafaaddc358133ed76",
+   "source": "wikimedia-commons",
+   "license": "Public domain (author dedication: PD-pdsounds.org;PD-author|aldor)",
+   "license_url": "https://commons.wikimedia.org/wiki/Template:PD-self",
+   "page": "https://commons.wikimedia.org/wiki/File:Gutter.ogg",
+   "author": "aldor",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/0/03/Gutter.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "notes": "pdsounds.org public-domain archive"
+  },
+  {
+   "id": "commons/Hemlock_stream",
+   "path": "commons/Hemlock_stream.ogg",
+   "kinds": [
+    "water_flow"
+   ],
+   "role": "bed",
+   "dur": 20.619,
+   "bytes": 76356,
+   "sha256": "cc1d7ea85c7494259ed79bc9ba0bb86d95109c93d74389d7b039dc987bb44733",
+   "source": "wikimedia-commons",
+   "license": "Public domain (author dedication: PD-self)",
+   "license_url": "https://commons.wikimedia.org/wiki/Template:PD-self",
+   "page": "https://commons.wikimedia.org/wiki/File:Hemlock_stream.ogg",
+   "author": "Dirtslayer",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/3/32/Hemlock_stream.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "notes": null
+  },
+  {
+   "id": "commons/Shallow_small_river_with_stony_riverbed",
+   "path": "commons/Shallow_small_river_with_stony_riverbed.ogg",
+   "kinds": [
+    "water_flow"
+   ],
+   "role": "bed",
+   "dur": 17.894,
+   "bytes": 483132,
+   "sha256": "ee414934684667f85bba98b15c20880e0a981d93cec9582f665b005a99ba49e0",
+   "source": "wikimedia-commons",
+   "license": "Public domain (author dedication: PD-pdsounds.org;PD-author|stephan)",
+   "license_url": "https://commons.wikimedia.org/wiki/Template:PD-self",
+   "page": "https://commons.wikimedia.org/wiki/File:Shallow_small_river_with_stony_riverbed.ogg",
+   "author": "stephan",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/2/21/Shallow_small_river_with_stony_riverbed.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "notes": "pdsounds.org public-domain archive"
+  },
+  {
+   "id": "commons/Welling_rivulet_in_the_woods",
+   "path": "commons/Welling_rivulet_in_the_woods.ogg",
+   "kinds": [
+    "water_flow"
+   ],
+   "role": "bed",
+   "dur": 10.998,
+   "bytes": 552177,
+   "sha256": "d296af602af87be13c68963801f375340173a4b1a803dc91724def93bc26e2eb",
+   "source": "wikimedia-commons",
+   "license": "Public domain (author dedication: PD-pdsounds.org;PD-author|stephan)",
+   "license_url": "https://commons.wikimedia.org/wiki/Template:PD-self",
+   "page": "https://commons.wikimedia.org/wiki/File:Welling_rivulet_in_the_woods.ogg",
+   "author": "stephan",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Welling_rivulet_in_the_woods.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "notes": "pdsounds.org public-domain archive"
+  },
+  {
+   "id": "commons/2024-07-26_Molln_Ober_sterreich_Bachlauf_pl_tschert_Krumme_Steyerling_bei_Piesslingerstra_e_",
+   "path": "commons/2024-07-26_Molln_Ober_sterreich_Bachlauf_pl_tschert_Krumme_Steyerling_bei_Piesslingerstra_e_.wav",
+   "kinds": [
+    "water_flow"
+   ],
+   "role": "bed",
+   "dur": 26.585,
+   "bytes": 2552578,
+   "sha256": "862d5754748e346ee127a0b0415f1ae8c92f57a516922896b51fc36f24f77f5f",
+   "source": "wikimedia-commons",
+   "license": "CC0-1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:2024-07-26_Molln_(Ober%C3%B6sterreich)_Bachlauf_pl%C3%A4tschert_(Krumme_Steyerling_bei_Piesslingerstra%C3%9Fe).wav",
+   "author": "DrTrumpet",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/2/29/2024-07-26_Molln_%28Ober%C3%B6sterreich%29_Bachlauf_pl%C3%A4tschert_%28Krumme_Steyerling_bei_Piesslingerstra%C3%9Fe%29.wav?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "notes": null
+  },
+  {
+   "id": "commons/Fountain_in_toulouse",
+   "path": "commons/Fountain_in_toulouse.ogg",
+   "kinds": [
+    "water_flow"
+   ],
+   "role": "bed",
+   "dur": 61.544,
+   "bytes": 2485096,
+   "sha256": "480b9da27f02b3b38e533f6a5e85e9992fc17b6139e12c5a0f999df1010b703a",
+   "source": "wikimedia-commons",
+   "license": "Public domain (author dedication: PD-pdsounds.org;PD-author|aldor)",
+   "license_url": "https://commons.wikimedia.org/wiki/Template:PD-self",
+   "page": "https://commons.wikimedia.org/wiki/File:Fountain_in_toulouse.ogg",
+   "author": "aldor",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/0/0f/Fountain_in_toulouse.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "notes": "pdsounds.org public-domain archive"
+  },
+  {
+   "id": "commons/Pouring_water_bottles",
+   "path": "commons/Pouring_water_bottles.ogg",
+   "kinds": [
+    "liquid_pour"
+   ],
+   "role": "spot",
+   "dur": 19.331,
+   "bytes": 744457,
+   "sha256": "a452360082ffe339cc28ebe5bb771956111c81479230993e1711616dc1689629",
+   "source": "wikimedia-commons",
+   "license": "Public domain (author dedication: PD-pdsounds.org;PD-author|stephan)",
+   "license_url": "https://commons.wikimedia.org/wiki/Template:PD-self",
+   "page": "https://commons.wikimedia.org/wiki/File:Pouring_water_bottles.ogg",
+   "author": "stephan",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/3/30/Pouring_water_bottles.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "notes": "pdsounds.org public-domain archive"
+  },
+  {
+   "id": "commons/Pouring_water_in_mug_in_sink",
+   "path": "commons/Pouring_water_in_mug_in_sink.ogg",
+   "kinds": [
+    "liquid_pour"
+   ],
+   "role": "spot",
+   "dur": 22.23,
+   "bytes": 620191,
+   "sha256": "2003f548384de6cde78373c6686b573993c8f025657e332bd9a50d4f577dc945",
+   "source": "wikimedia-commons",
+   "license": "Public domain (author dedication: PD-pdsounds.org;PD-author|earthcalling)",
+   "license_url": "https://commons.wikimedia.org/wiki/Template:PD-self",
+   "page": "https://commons.wikimedia.org/wiki/File:Pouring_water_in_mug_in_sink.ogg",
+   "author": "earthcalling",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/1/15/Pouring_water_in_mug_in_sink.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "notes": "pdsounds.org public-domain archive"
+  },
+  {
+   "id": "commons/Faucet_water_into_sink",
+   "path": "commons/Faucet_water_into_sink.ogg",
+   "kinds": [
+    "liquid_pour"
+   ],
+   "role": "spot",
+   "dur": 52.663,
+   "bytes": 1492492,
+   "sha256": "27f96eb4677dda993d66dc7b01f5fde99f76c0828e2484c265c198e71545c40f",
+   "source": "wikimedia-commons",
+   "license": "Public domain (author dedication: PD-pdsounds.org;PD-author|stephan)",
+   "license_url": "https://commons.wikimedia.org/wiki/Template:PD-self",
+   "page": "https://commons.wikimedia.org/wiki/File:Faucet_water_into_sink.ogg",
+   "author": "stephan",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/1/19/Faucet_water_into_sink.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "notes": "pdsounds.org public-domain archive"
+  },
+  {
+   "id": "commons/Boiling_water_being_poured_into_a_mug_for_tea",
+   "path": "commons/Boiling_water_being_poured_into_a_mug_for_tea.ogg",
+   "kinds": [
+    "liquid_pour"
+   ],
+   "role": "spot",
+   "dur": 13.244,
+   "bytes": 252347,
+   "sha256": "5580d3f8f6bde68b5215a99c7a8180536eb89be3a47b49e21da73e4e17e0906f",
+   "source": "wikimedia-commons",
+   "license": "Public domain (author dedication: PD-pdsounds.org;PD-author|cori)",
+   "license_url": "https://commons.wikimedia.org/wiki/Template:PD-self",
+   "page": "https://commons.wikimedia.org/wiki/File:Boiling_water_being_poured_into_a_mug_for_tea.ogg",
+   "author": "cori",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/6/69/Boiling_water_being_poured_into_a_mug_for_tea.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "notes": "pdsounds.org public-domain archive"
+  },
+  {
+   "id": "commons/Bathtub_water_splashes",
+   "path": "commons/Bathtub_water_splashes.ogg",
+   "kinds": [
+    "splash"
+   ],
+   "role": "spot",
+   "dur": 48.118,
+   "bytes": 768038,
+   "sha256": "471b9c2cc35a183d74af61abc1352c93ecc457450cef1c29aa79669113010f38",
+   "source": "wikimedia-commons",
+   "license": "Public domain (author dedication: PD-pdsounds.org;PD-author|gradha)",
+   "license_url": "https://commons.wikimedia.org/wiki/Template:PD-self",
+   "page": "https://commons.wikimedia.org/wiki/File:Bathtub_water_splashes.ogg",
+   "author": "gradha",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/8/83/Bathtub_water_splashes.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "notes": "pdsounds.org public-domain archive"
+  },
+  {
+   "id": "commons/2024-07-26_Molln_Ober_sterreich_Steinwurf_pl_tschern_im_Bach_Krumme_Steyerling_bei_Piesslingerstra_e_",
+   "path": "commons/2024-07-26_Molln_Ober_sterreich_Steinwurf_pl_tschern_im_Bach_Krumme_Steyerling_bei_Piesslingerstra_e_.wav",
+   "kinds": [
+    "splash"
+   ],
+   "role": "spot",
+   "dur": 4.13,
+   "bytes": 396862,
+   "sha256": "538b4c71865769c9e2f4779420cc0c111fdaa8e1719c6e9d4d81708da1388ecb",
+   "source": "wikimedia-commons",
+   "license": "CC0-1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:2024-07-26_Molln_(Ober%C3%B6sterreich)_Steinwurf_pl%C3%A4tschern_im_Bach_(Krumme_Steyerling_bei_Piesslingerstra%C3%9Fe).wav",
+   "author": "DrTrumpet",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/4/44/2024-07-26_Molln_%28Ober%C3%B6sterreich%29_Steinwurf_pl%C3%A4tschern_im_Bach_%28Krumme_Steyerling_bei_Piesslingerstra%C3%9Fe%29.wav?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "notes": null
+  },
+  {
+   "id": "commons/Water_sloshing_in_a_small_bottle",
+   "path": "commons/Water_sloshing_in_a_small_bottle.ogg",
+   "kinds": [
+    "splash"
+   ],
+   "role": "spot",
+   "dur": 7.497,
+   "bytes": 126424,
+   "sha256": "3afe275bdc8d333b9ef693d3e240decec1bd797746617d78c80e36a9fe0816ca",
+   "source": "wikimedia-commons",
+   "license": "Public domain (author dedication: PD-pdsounds.org;PD-author|tamanders)",
+   "license_url": "https://commons.wikimedia.org/wiki/Template:PD-self",
+   "page": "https://commons.wikimedia.org/wiki/File:Water_sloshing_in_a_small_bottle.ogg",
+   "author": "tamanders",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Water_sloshing_in_a_small_bottle.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "notes": "pdsounds.org public-domain archive"
+  },
+  {
+   "id": "commons/Water_over_rocks_as_tide_recedes",
+   "path": "commons/Water_over_rocks_as_tide_recedes.ogg",
+   "kinds": [
+    "waves"
+   ],
+   "role": "bed",
+   "dur": 30.407,
+   "bytes": 1232559,
+   "sha256": "07634cf0f0b5a8ed6e0b83222f41f84b36ca4cb482e3229abfe7a35b9e2b72b6",
+   "source": "wikimedia-commons",
+   "license": "Public domain (author dedication: PD-pdsounds.org;PD-author|earthcalling)",
+   "license_url": "https://commons.wikimedia.org/wiki/Template:PD-self",
+   "page": "https://commons.wikimedia.org/wiki/File:Water_over_rocks_as_tide_recedes.ogg",
+   "author": "earthcalling",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/6/60/Water_over_rocks_as_tide_recedes.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "notes": "pdsounds.org public-domain archive"
+  },
+  {
+   "id": "commons/On_a_pebble_beach",
+   "path": "commons/On_a_pebble_beach.ogg",
+   "kinds": [
+    "waves"
+   ],
+   "role": "bed",
+   "dur": 40.359,
+   "bytes": 1202713,
+   "sha256": "4e506141b9a285d03debdb8e0fbc9c1e30aaa29f82f8b2f368f70d5491a636b6",
+   "source": "wikimedia-commons",
+   "license": "Public domain (author dedication: PD-pdsounds.org;PD-author|earthcalling)",
+   "license_url": "https://commons.wikimedia.org/wiki/Template:PD-self",
+   "page": "https://commons.wikimedia.org/wiki/File:On_a_pebble_beach.ogg",
+   "author": "earthcalling",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/7/73/On_a_pebble_beach.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "notes": "pdsounds.org public-domain archive"
+  },
+  {
+   "id": "commons/Ocean_Waves_on_a_Tropical_Beach",
+   "path": "commons/Ocean_Waves_on_a_Tropical_Beach.ogg",
+   "kinds": [
+    "waves"
+   ],
+   "role": "bed",
+   "dur": 384.268,
+   "bytes": 17647690,
+   "sha256": "bae2fc0a0c1d36f43494883d9455ad151fc747a0770876b25436422ea8736e55",
+   "source": "wikimedia-commons",
+   "license": "CC0-1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Ocean_Waves_on_a_Tropical_Beach.ogg",
+   "author": "Jarrod stanley",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/6/64/Ocean_Waves_on_a_Tropical_Beach.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "notes": null
+  },
+  {
+   "id": "commons/Water_vaporizing_on_hot_stones",
+   "path": "commons/Water_vaporizing_on_hot_stones.ogg",
+   "kinds": [
+    "pressure_hiss"
+   ],
+   "role": "spot",
+   "dur": 16.536,
+   "bytes": 405759,
+   "sha256": "da9bce50b42de011ddfb231b7a5daa5094417ebb899a6bc9bf5a3210a98dfc13",
+   "source": "wikimedia-commons",
+   "license": "Public domain (author dedication: PD-pdsounds.org;PD-author|natalie)",
+   "license_url": "https://commons.wikimedia.org/wiki/Template:PD-self",
+   "page": "https://commons.wikimedia.org/wiki/File:Water_vaporizing_on_hot_stones.ogg",
+   "author": "natalie",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Water_vaporizing_on_hot_stones.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "notes": "pdsounds.org public-domain archive"
+  },
+  {
+   "id": "commons/Can_of_compressed_air",
+   "path": "commons/Can_of_compressed_air.ogg",
+   "kinds": [
+    "pressure_hiss"
+   ],
+   "role": "spot",
+   "dur": 8.912,
+   "bytes": 132748,
+   "sha256": "47f28a4a400e57fa5fb1af5fd28e5298445876a6320b0464beffcf3c0968013c",
+   "source": "wikimedia-commons",
+   "license": "Public domain (author dedication: PD-pdsounds.org;PD-author|stilgar)",
+   "license_url": "https://commons.wikimedia.org/wiki/Template:PD-self",
+   "page": "https://commons.wikimedia.org/wiki/File:Can_of_compressed_air.ogg",
+   "author": "stilgar",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/0/02/Can_of_compressed_air.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "notes": "pdsounds.org public-domain archive"
+  },
+  {
+   "id": "commons/Steam_engine",
+   "path": "commons/Steam_engine.ogg",
+   "kinds": [
+    "machinery"
+   ],
+   "role": "bed",
+   "dur": 45.401,
+   "bytes": 900329,
+   "sha256": "9c1b2e0963f6bc208f8455eda48ac265bed8e48491b4f873f38a44432a65afc4",
+   "source": "wikimedia-commons",
+   "license": "Public domain (author dedication: PD-pdsounds.org;PD-author|aradlaw)",
+   "license_url": "https://commons.wikimedia.org/wiki/Template:PD-self",
+   "page": "https://commons.wikimedia.org/wiki/File:Steam_engine.ogg",
+   "author": "aradlaw",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/6/6c/Steam_engine.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "notes": "pdsounds.org public-domain archive"
+  },
+  {
+   "id": "commons/Dishwasher_end_droning_hissing_humming",
+   "path": "commons/Dishwasher_end_droning_hissing_humming.ogg",
+   "kinds": [
+    "hum"
+   ],
+   "role": "bed",
+   "dur": 275.827,
+   "bytes": 6206134,
+   "sha256": "1e84b61bd4c0ab4ea8323b2ca36ba828b2ed1f8cc9635ccbb32d9c675c94f66c",
+   "source": "wikimedia-commons",
+   "license": "Public domain (author dedication: PD-pdsounds.org;PD-author|stephan)",
+   "license_url": "https://commons.wikimedia.org/wiki/Template:PD-self",
+   "page": "https://commons.wikimedia.org/wiki/File:Dishwasher_end_droning_hissing_humming.ogg",
+   "author": "stephan",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/c/c7/Dishwasher_end_droning_hissing_humming.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "notes": "pdsounds.org public-domain archive"
+  },
+  {
+   "id": "commons/Noisy_aquarium",
+   "path": "commons/Noisy_aquarium.ogg",
+   "kinds": [
+    "hum"
+   ],
+   "role": "spot",
+   "dur": 5.198,
+   "bytes": 49402,
+   "sha256": "bb893c95d4d7d687046bfaca0daf60c69abc7d33ad73c3510cadea21731de5cb",
+   "source": "wikimedia-commons",
+   "license": "Public domain (author dedication: PD-pdsounds.org;PD-author|alys)",
+   "license_url": "https://commons.wikimedia.org/wiki/Template:PD-self",
+   "page": "https://commons.wikimedia.org/wiki/File:Noisy_aquarium.ogg",
+   "author": "alys",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/9/94/Noisy_aquarium.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "notes": "pdsounds.org public-domain archive"
+  },
+  {
+   "id": "commons/Sunday_in_the_city_street_noise1",
+   "path": "commons/Sunday_in_the_city_street_noise1.ogg",
+   "kinds": [
+    "traffic"
+   ],
+   "role": "bed",
+   "dur": 267.259,
+   "bytes": 3419087,
+   "sha256": "50e5eb59b296580340898f16e737f826a9fd7fef6fc45b07bb3e0318a9e58495",
+   "source": "wikimedia-commons",
+   "license": "Public domain (author dedication: PD-pdsounds.org;PD-author|cori)",
+   "license_url": "https://commons.wikimedia.org/wiki/Template:PD-self",
+   "page": "https://commons.wikimedia.org/wiki/File:Sunday_in_the_city_street_noise1.ogg",
+   "author": "cori",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/5/5d/Sunday_in_the_city_street_noise1.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "notes": "pdsounds.org public-domain archive"
+  },
+  {
+   "id": "commons/Sunday_in_the_city_street_noise2",
+   "path": "commons/Sunday_in_the_city_street_noise2.ogg",
+   "kinds": [
+    "traffic"
+   ],
+   "role": "bed",
+   "dur": 264.255,
+   "bytes": 3414104,
+   "sha256": "0ddb0be7eb3427f781c8268bcbc74b8ad7e1fbf75b9f6966e65274dbe85f3d9d",
+   "source": "wikimedia-commons",
+   "license": "Public domain (author dedication: PD-pdsounds.org;PD-author|cori)",
+   "license_url": "https://commons.wikimedia.org/wiki/Template:PD-self",
+   "page": "https://commons.wikimedia.org/wiki/File:Sunday_in_the_city_street_noise2.ogg",
+   "author": "cori",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/2/24/Sunday_in_the_city_street_noise2.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "notes": "pdsounds.org public-domain archive"
+  },
+  {
+   "id": "commons/Sunday_in_the_city_street_noise3",
+   "path": "commons/Sunday_in_the_city_street_noise3.ogg",
+   "kinds": [
+    "traffic"
+   ],
+   "role": "bed",
+   "dur": 301.087,
+   "bytes": 3916064,
+   "sha256": "084246f317e997061cc2714d7932173802b21f596ebaf9da8d41d076dee6750f",
+   "source": "wikimedia-commons",
+   "license": "Public domain (author dedication: PD-pdsounds.org;PD-author|cori)",
+   "license_url": "https://commons.wikimedia.org/wiki/Template:PD-self",
+   "page": "https://commons.wikimedia.org/wiki/File:Sunday_in_the_city_street_noise3.ogg",
+   "author": "cori",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/7/7c/Sunday_in_the_city_street_noise3.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "notes": "pdsounds.org public-domain archive"
+  },
+  {
+   "id": "commons/Shopping_mall_less_crowded",
+   "path": "commons/Shopping_mall_less_crowded.ogg",
+   "kinds": [
+    "crowd_murmur"
+   ],
+   "role": "bed",
+   "dur": 30.119,
+   "bytes": 830894,
+   "sha256": "d0e381f5e798e29a1385a5f53b25cc15a016a47ff6a072bac060a53284bd71d4",
+   "source": "wikimedia-commons",
+   "license": "Public domain (author dedication: PD-pdsounds.org;PD-author|natalie)",
+   "license_url": "https://commons.wikimedia.org/wiki/Template:PD-self",
+   "page": "https://commons.wikimedia.org/wiki/File:Shopping_mall_less_crowded.ogg",
+   "author": "natalie",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Shopping_mall_less_crowded.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "notes": "pdsounds.org public-domain archive"
+  },
+  {
+   "id": "commons/High_school_cafeteria",
+   "path": "commons/High_school_cafeteria.ogg",
+   "kinds": [
+    "crowd_murmur"
+   ],
+   "role": "bed",
+   "dur": 79.047,
+   "bytes": 2177147,
+   "sha256": "b40fb3f28ef3b7e04dc0006695f089fc4699571a9cefe87650914f17c7907907",
+   "source": "wikimedia-commons",
+   "license": "Public domain (author dedication: PD-pdsounds.org;PD-author|aradlaw)",
+   "license_url": "https://commons.wikimedia.org/wiki/Template:PD-self",
+   "page": "https://commons.wikimedia.org/wiki/File:High_school_cafeteria.ogg",
+   "author": "aradlaw",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/d/df/High_school_cafeteria.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "notes": "pdsounds.org public-domain archive"
+  },
+  {
+   "id": "commons/Flea_market_in_the_rain",
+   "path": "commons/Flea_market_in_the_rain.ogg",
+   "kinds": [
+    "crowd_murmur"
+   ],
+   "role": "bed",
+   "dur": 199.602,
+   "bytes": 5426901,
+   "sha256": "b8cc2d2e28c41ce7438a624ed7df2239697ac0c6d5804a35410d18e908c9841f",
+   "source": "wikimedia-commons",
+   "license": "Public domain (author dedication: PD-pdsounds.org;PD-author|stephan)",
+   "license_url": "https://commons.wikimedia.org/wiki/Template:PD-self",
+   "page": "https://commons.wikimedia.org/wiki/File:Flea_market_in_the_rain.ogg",
+   "author": "stephan",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/1/10/Flea_market_in_the_rain.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "notes": "pdsounds.org public-domain archive"
+  },
+  {
+   "id": "commons/360703_eguobyte_large-crowd-medium-distance-stereo",
+   "path": "commons/360703_eguobyte_large-crowd-medium-distance-stereo.wav",
+   "kinds": [
+    "crowd_murmur"
+   ],
+   "role": "bed",
+   "dur": 57.184,
+   "bytes": 10987470,
+   "sha256": "9821f013c7a752c809a1805aa9fc7a0ac17fd813b40e7d81ba3c286e2e8fd81f",
+   "source": "wikimedia-commons",
+   "license": "CC0-1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:360703_eguobyte_large-crowd-medium-distance-stereo.wav",
+   "author": "eguobyte",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/a/a9/360703_eguobyte_large-crowd-medium-distance-stereo.wav?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "notes": "originally from Freesound (CC0 there too); strike if Freesound-origin is unwanted"
+  },
+  {
+   "id": "commons/Koulu-ambience1",
+   "path": "commons/Koulu-ambience1.wav",
+   "kinds": [
+    "room"
+   ],
+   "role": "bed",
+   "dur": 15.386,
+   "bytes": 1357100,
+   "sha256": "9828279ae29eee12d7891fc32b6f930409544928f21948e5dccc0f49b7a43903",
+   "source": "wikimedia-commons",
+   "license": "CC0-1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Koulu-ambience1.wav",
+   "author": "Suihkuturbiini8k",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/0/0d/Koulu-ambience1.wav?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "notes": null
+  },
+  {
+   "id": "commons/1997AccordSE_enginestart",
+   "path": "commons/1997AccordSE_enginestart.ogg",
+   "kinds": [
+    "engine"
+   ],
+   "role": "spot",
+   "dur": 8.0,
+   "bytes": 112368,
+   "sha256": "6f669e2aa51f965467f992a157f4e5809282e0b6d93b02a78aa851944fe7253c",
+   "source": "wikimedia-commons",
+   "license": "CC0-1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:1997AccordSE_enginestart.ogg",
+   "author": "X5DragonFire",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/3/3d/1997AccordSE_enginestart.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "notes": null
+  },
+  {
+   "id": "commons/Open_Corsa_E_model_2014_engine_startup_sound",
+   "path": "commons/Open_Corsa_E_model_2014_engine_startup_sound.ogg",
+   "kinds": [
+    "engine"
+   ],
+   "role": "spot",
+   "dur": 3.959,
+   "bytes": 68675,
+   "sha256": "7561830e56c94b2909734ff7b61b8783fa9f72be82e5981795f9c88e8e06b02a",
+   "source": "wikimedia-commons",
+   "license": "Public domain (author dedication: PD-self)",
+   "license_url": "https://commons.wikimedia.org/wiki/Template:PD-self",
+   "page": "https://commons.wikimedia.org/wiki/File:Open_Corsa_E_model_2014_engine_startup_sound.ogg",
+   "author": "MKFI",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/3/38/Open_Corsa_E_model_2014_engine_startup_sound.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "notes": null
+  },
+  {
+   "id": "commons/Motorbike_2",
+   "path": "commons/Motorbike_2.ogg",
+   "kinds": [
+    "engine"
+   ],
+   "role": "spot",
+   "dur": 15.804,
+   "bytes": 203519,
+   "sha256": "4d03d488900e4098ca3c7d0c66653a5819619d8b1ad0f454808310dc60d0029d",
+   "source": "wikimedia-commons",
+   "license": "Public domain (author dedication: PD-pdsounds.org;PD-author|ezwa)",
+   "license_url": "https://commons.wikimedia.org/wiki/Template:PD-self",
+   "page": "https://commons.wikimedia.org/wiki/File:Motorbike_2.ogg",
+   "author": "ezwa",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/0/04/Motorbike_2.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "notes": "pdsounds.org public-domain archive"
+  },
+  {
+   "id": "commons/Jawa350_motorbike_exhaust_sound2",
+   "path": "commons/Jawa350_motorbike_exhaust_sound2.ogg",
+   "kinds": [
+    "engine"
+   ],
+   "role": "spot",
+   "dur": 41.259,
+   "bytes": 455568,
+   "sha256": "4b94f04d0a3a8467ee9aca67e4ab72ea04c61d2a3bca5161d99899a557e1a7c3",
+   "source": "wikimedia-commons",
+   "license": "Public domain (author dedication: PD-self)",
+   "license_url": "https://commons.wikimedia.org/wiki/Template:PD-self",
+   "page": "https://commons.wikimedia.org/wiki/File:Jawa350_motorbike_exhaust_sound2.ogg",
+   "author": "Віктор Ходєєв /Viktor Khodyeyev",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/5/5c/Jawa350_motorbike_exhaust_sound2.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "notes": null
+  },
+  {
+   "id": "commons/Motor_ford_transit",
+   "path": "commons/Motor_ford_transit.ogg",
+   "kinds": [
+    "engine"
+   ],
+   "role": "spot",
+   "dur": 12.365,
+   "bytes": 208429,
+   "sha256": "2ed4de62e3643d29a430e59121341102fcc0e7251bb2793c1f4229abc8a7e0e9",
+   "source": "wikimedia-commons",
+   "license": "Public domain (author dedication: PD-self)",
+   "license_url": "https://commons.wikimedia.org/wiki/Template:PD-self",
+   "page": "https://commons.wikimedia.org/wiki/File:Motor_ford_transit.ogg",
+   "author": "Tiago Costa",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/0/00/Motor_ford_transit.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "notes": null
+  },
+  {
+   "id": "commons/Global_Machinery_Company_MS1015AUL_loaded_noise",
+   "path": "commons/Global_Machinery_Company_MS1015AUL_loaded_noise.wav",
+   "kinds": [
+    "machinery"
+   ],
+   "role": "spot",
+   "dur": 2.0,
+   "bytes": 44144,
+   "sha256": "48fe36ec3a452553c541a6fd918bcc94f86e80a0c68470025a8b010f31e982a7",
+   "source": "wikimedia-commons",
+   "license": "Public domain (US federal government work, PD-USGov-HHS-NIOSH)",
+   "license_url": "https://commons.wikimedia.org/wiki/Template:PD-USGov-HHS-NIOSH",
+   "page": "https://commons.wikimedia.org/wiki/File:Global_Machinery_Company_MS1015AUL_loaded_noise.wav",
+   "author": "National Institute for Occupational Safety and Health",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/d/db/Global_Machinery_Company_MS1015AUL_loaded_noise.wav?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "notes": "US-government public domain; do not imply agency endorsement"
+  },
+  {
+   "id": "commons/Im_Getriebekeller",
+   "path": "commons/Im_Getriebekeller.ogg",
+   "kinds": [
+    "machinery"
+   ],
+   "role": "bed",
+   "dur": 93.766,
+   "bytes": 1654029,
+   "sha256": "8c99d75ae26ca0d0188a969aeb30cf6ba73ffc3500946236f0537f1045c60e18",
+   "source": "wikimedia-commons",
+   "license": "Public domain (author dedication: PD-self)",
+   "license_url": "https://commons.wikimedia.org/wiki/Template:PD-self",
+   "page": "https://commons.wikimedia.org/wiki/File:Im_Getriebekeller.ogg",
+   "author": "Hastdutoene",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/2/22/Im_Getriebekeller.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "notes": null
+  },
+  {
+   "id": "commons/Houtzaag_van_Molen_de_Ster",
+   "path": "commons/Houtzaag_van_Molen_de_Ster.ogg",
+   "kinds": [
+    "machinery"
+   ],
+   "role": "bed",
+   "dur": 10.588,
+   "bytes": 127473,
+   "sha256": "ae5e8cdc2d911ef37943aa5b0cbe398f9b9335576265342199621b9e5884f8e0",
+   "source": "wikimedia-commons",
+   "license": "CC0-1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Houtzaag_van_Molen_de_Ster.ogg",
+   "author": "Mayhooom",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/0/0d/Houtzaag_van_Molen_de_Ster.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "notes": null
+  },
+  {
+   "id": "commons/Electric_roof_window_opening",
+   "path": "commons/Electric_roof_window_opening.ogg",
+   "kinds": [
+    "hydraulic"
+   ],
+   "role": "spot",
+   "dur": 21.133,
+   "bytes": 277512,
+   "sha256": "969d1a31fd01d24aad12f58c4c67f16429c5fe592d3f26b2a8f62ce78fd3a01e",
+   "source": "wikimedia-commons",
+   "license": "Public domain (author dedication: PD-pdsounds.org;PD-author|ezwa)",
+   "license_url": "https://commons.wikimedia.org/wiki/Template:PD-self",
+   "page": "https://commons.wikimedia.org/wiki/File:Electric_roof_window_opening.ogg",
+   "author": "ezwa",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/a/a9/Electric_roof_window_opening.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "notes": "pdsounds.org public-domain archive"
+  },
+  {
+   "id": "commons/Electric_pencil_sharpener",
+   "path": "commons/Electric_pencil_sharpener.ogg",
+   "kinds": [
+    "hydraulic"
+   ],
+   "role": "spot",
+   "dur": 6.949,
+   "bytes": 104446,
+   "sha256": "cd2de0c225bcad1a880edbc6a3d327523dcca3517356483c2675de4683ee073f",
+   "source": "wikimedia-commons",
+   "license": "Public domain (author dedication: PD-pdsounds.org;PD-author|tamanders)",
+   "license_url": "https://commons.wikimedia.org/wiki/Template:PD-self",
+   "page": "https://commons.wikimedia.org/wiki/File:Electric_pencil_sharpener.ogg",
+   "author": "tamanders",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/5/54/Electric_pencil_sharpener.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "notes": "pdsounds.org public-domain archive"
+  },
+  {
+   "id": "commons/Droning_train_motor_on_halt",
+   "path": "commons/Droning_train_motor_on_halt.ogg",
+   "kinds": [
+    "engine"
+   ],
+   "role": "spot",
+   "dur": 4.989,
+   "bytes": 120731,
+   "sha256": "cd847dd53b0e26c307eca21b2e08b34fbdba56a079d6a84145113f9929f4039b",
+   "source": "wikimedia-commons",
+   "license": "Public domain (author dedication: PD-pdsounds.org;PD-author|stephan)",
+   "license_url": "https://commons.wikimedia.org/wiki/Template:PD-self",
+   "page": "https://commons.wikimedia.org/wiki/File:Droning_train_motor_on_halt.ogg",
+   "author": "stephan",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/6/65/Droning_train_motor_on_halt.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "notes": "pdsounds.org public-domain archive"
+  },
+  {
+   "id": "commons/Rusty_metal_door_clasp",
+   "path": "commons/Rusty_metal_door_clasp.ogg",
+   "kinds": [
+    "metal_creak"
+   ],
+   "role": "spot",
+   "dur": 22.309,
+   "bytes": 605949,
+   "sha256": "3b16d41e4b1572f94b192e78d78ca0e6618a4aa0609887e323244657a0e81ea3",
+   "source": "wikimedia-commons",
+   "license": "Public domain (author dedication: PD-pdsounds.org;PD-author|stephan)",
+   "license_url": "https://commons.wikimedia.org/wiki/Template:PD-self",
+   "page": "https://commons.wikimedia.org/wiki/File:Rusty_metal_door_clasp.ogg",
+   "author": "stephan",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/0/04/Rusty_metal_door_clasp.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "notes": "pdsounds.org public-domain archive"
+  },
+  {
+   "id": "commons/Metal_cabinet_door_jarring",
+   "path": "commons/Metal_cabinet_door_jarring.ogg",
+   "kinds": [
+    "metal_creak"
+   ],
+   "role": "spot",
+   "dur": 12.8,
+   "bytes": 334059,
+   "sha256": "e79c915fe6a6d9498a5bcafb454094d9777c30acc514d37846dd64368950d764",
+   "source": "wikimedia-commons",
+   "license": "Public domain (author dedication: PD-pdsounds.org;PD-author|stephan)",
+   "license_url": "https://commons.wikimedia.org/wiki/Template:PD-self",
+   "page": "https://commons.wikimedia.org/wiki/File:Metal_cabinet_door_jarring.ogg",
+   "author": "stephan",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/2/23/Metal_cabinet_door_jarring.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "notes": "pdsounds.org public-domain archive"
+  },
+  {
+   "id": "commons/Door_handle_creaking",
+   "path": "commons/Door_handle_creaking.ogg",
+   "kinds": [
+    "metal_creak"
+   ],
+   "role": "spot",
+   "dur": 5.094,
+   "bytes": 145741,
+   "sha256": "3f60aef66fd4df65e3d8a8859285f42e8a1ddaf80a89b0e4a20964321811b153",
+   "source": "wikimedia-commons",
+   "license": "Public domain (author dedication: PD-pdsounds.org;PD-author|stephan)",
+   "license_url": "https://commons.wikimedia.org/wiki/Template:PD-self",
+   "page": "https://commons.wikimedia.org/wiki/File:Door_handle_creaking.ogg",
+   "author": "stephan",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/7/74/Door_handle_creaking.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "notes": "pdsounds.org public-domain archive"
+  },
+  {
+   "id": "commons/Creaky_wooden_swivel_chair",
+   "path": "commons/Creaky_wooden_swivel_chair.ogg",
+   "kinds": [
+    "metal_creak"
+   ],
+   "role": "spot",
+   "dur": 6.557,
+   "bytes": 90505,
+   "sha256": "4593efa9c75a66a66771a5ea4c8b706940cd43d653923cd342de48755b50d54a",
+   "source": "wikimedia-commons",
+   "license": "Public domain (author dedication: PD-pdsounds.org;PD-author|chocoholic)",
+   "license_url": "https://commons.wikimedia.org/wiki/Template:PD-self",
+   "page": "https://commons.wikimedia.org/wiki/File:Creaky_wooden_swivel_chair.ogg",
+   "author": "chocoholic",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Creaky_wooden_swivel_chair.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "notes": "pdsounds.org public-domain archive"
+  },
+  {
+   "id": "commons/Forest_track_3",
+   "path": "commons/Forest_track_3.ogg",
+   "kinds": [
+    "footsteps"
+   ],
+   "role": "spot",
+   "dur": 5.747,
+   "bytes": 224001,
+   "sha256": "dc006cefc4cfcbd295368226a9fe97852e5ffc578f30f210296bccc73784d99f",
+   "source": "wikimedia-commons",
+   "license": "Public domain (author dedication: PD-pdsounds.org;PD-author|tball74)",
+   "license_url": "https://commons.wikimedia.org/wiki/Template:PD-self",
+   "page": "https://commons.wikimedia.org/wiki/File:Forest_track_3.ogg",
+   "author": "tball74",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/0/00/Forest_track_3.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "notes": "pdsounds.org public-domain archive"
+  },
+  {
+   "id": "commons/Church_people_walking_steps_with_reverb",
+   "path": "commons/Church_people_walking_steps_with_reverb.ogg",
+   "kinds": [
+    "footsteps"
+   ],
+   "role": "spot",
+   "dur": 30.328,
+   "bytes": 858271,
+   "sha256": "a0b2063236d361b6a69e4e83204ea9df94b89d33c50dfc91091cecfd26275034",
+   "source": "wikimedia-commons",
+   "license": "Public domain (author dedication: PD-pdsounds.org;PD-author|stephan)",
+   "license_url": "https://commons.wikimedia.org/wiki/Template:PD-self",
+   "page": "https://commons.wikimedia.org/wiki/File:Church_people_walking_steps_with_reverb.ogg",
+   "author": "stephan",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Church_people_walking_steps_with_reverb.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "notes": "pdsounds.org public-domain archive"
+  },
+  {
+   "id": "commons/Door_open",
+   "path": "commons/Door_open.wav",
+   "kinds": [
+    "door"
+   ],
+   "role": "spot",
+   "dur": 3.259,
+   "bytes": 143826,
+   "sha256": "6b188a4f539c2f5322aee81c14090c3a1db897ab7c9c7c7613574c6aaff6dcea",
+   "source": "wikimedia-commons",
+   "license": "CC0-1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Door_open.wav",
+   "author": "由紀奈",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Door_open.wav?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "notes": null
+  },
+  {
+   "id": "commons/Knock_on_door",
+   "path": "commons/Knock_on_door.wav",
+   "kinds": [
+    "door"
+   ],
+   "role": "spot",
+   "dur": 3.712,
+   "bytes": 356430,
+   "sha256": "c2d18abf40fac664b4e7e09ae811e2c7d9c78c24d44457787e8c33f58e3c1343",
+   "source": "wikimedia-commons",
+   "license": "CC0-1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Knock_on_door.wav",
+   "author": "Asud12",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/2/28/Knock_on_door.wav?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "notes": null
+  },
+  {
+   "id": "commons/Dull_thud",
+   "path": "commons/Dull_thud.ogg",
+   "kinds": [
+    "impact"
+   ],
+   "role": "spot",
+   "dur": 0.392,
+   "bytes": 10454,
+   "sha256": "5b91906d41bd57f1f6551e446d30fbff06ec59a39d22725140293ef4aec6cdb3",
+   "source": "wikimedia-commons",
+   "license": "Public domain (author dedication: PD-pdsounds.org;PD-author|gregoryweir)",
+   "license_url": "https://commons.wikimedia.org/wiki/Template:PD-self",
+   "page": "https://commons.wikimedia.org/wiki/File:Dull_thud.ogg",
+   "author": "gregoryweir",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Dull_thud.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "notes": "pdsounds.org public-domain archive"
+  },
+  {
+   "id": "commons/Knocking_on_wood_or_door",
+   "path": "commons/Knocking_on_wood_or_door.ogg",
+   "kinds": [
+    "door"
+   ],
+   "role": "spot",
+   "dur": 6.243,
+   "bytes": 155680,
+   "sha256": "f65a210f76fd6e76757ac632585b1bbf9ffeaf35b9c3aa1466eb9dd6c7ca9590",
+   "source": "wikimedia-commons",
+   "license": "Public domain (author dedication: PD-pdsounds.org;PD-author|stephan)",
+   "license_url": "https://commons.wikimedia.org/wiki/Template:PD-self",
+   "page": "https://commons.wikimedia.org/wiki/File:Knocking_on_wood_or_door.ogg",
+   "author": "stephan",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/1/1c/Knocking_on_wood_or_door.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "notes": "pdsounds.org public-domain archive"
+  },
+  {
+   "id": "commons/Aggressive_electric_buzzing",
+   "path": "commons/Aggressive_electric_buzzing.ogg",
+   "kinds": [
+    "electrical_buzz"
+   ],
+   "role": "spot",
+   "dur": 6.191,
+   "bytes": 404581,
+   "sha256": "5b6debca8737418009bc5a098ba68de2998e8e971ed0cd3d42c7dca43a2b1819",
+   "source": "wikimedia-commons",
+   "license": "Public domain (author dedication: PD-pdsounds.org;PD-author|stephan)",
+   "license_url": "https://commons.wikimedia.org/wiki/Template:PD-self",
+   "page": "https://commons.wikimedia.org/wiki/File:Aggressive_electric_buzzing.ogg",
+   "author": "stephan",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/2/23/Aggressive_electric_buzzing.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "notes": "pdsounds.org public-domain archive"
+  },
+  {
+   "id": "commons/20200119_083339_chestnut_hd_beeeater",
+   "path": "commons/20200119_083339_chestnut_hd_beeeater.ogg",
+   "kinds": [
+    "birds"
+   ],
+   "role": "bed",
+   "dur": 29.852,
+   "bytes": 432834,
+   "sha256": "9e9231f7877de20df55fdc90f7a6d3438751ccf0ba79de7509995c1e15fdaad4",
+   "source": "wikimedia-commons",
+   "license": "CC0-1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:20200119_083339_chestnut_hd_beeeater.ogg",
+   "author": "Shyamal",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/6/62/20200119_083339_chestnut_hd_beeeater.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "notes": null
+  },
+  {
+   "id": "commons/Howling_wind",
+   "path": "commons/Howling_wind.ogg",
+   "kinds": [
+    "wind"
+   ],
+   "role": "bed",
+   "dur": 128.306,
+   "bytes": 1112243,
+   "sha256": "cc585200603027ca808ab68ab4b381d1a828c55d58f010222f5ff687929d084d",
+   "source": "wikimedia-commons",
+   "license": "CC0-1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Howling_wind.ogg",
+   "author": "Tvabutzku1234",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/2/2d/Howling_wind.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "notes": null
+  },
+  {
+   "id": "commons/Dry_grass_burning_in_open_fireplace",
+   "path": "commons/Dry_grass_burning_in_open_fireplace.ogg",
+   "kinds": [
+    "crackle"
+   ],
+   "role": "spot",
+   "dur": 25.496,
+   "bytes": 511116,
+   "sha256": "0fb9fb4a44fe378ceffb2b80d0cf420e28404e04f5f200b7bc0205eadeebc8d4",
+   "source": "wikimedia-commons",
+   "license": "Public domain (author dedication: PD-pdsounds.org;PD-author|ezwa)",
+   "license_url": "https://commons.wikimedia.org/wiki/Template:PD-self",
+   "page": "https://commons.wikimedia.org/wiki/File:Dry_grass_burning_in_open_fireplace.ogg",
+   "author": "ezwa",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Dry_grass_burning_in_open_fireplace.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "notes": "pdsounds.org public-domain archive"
+  },
+  {
+   "id": "commons/Atlas_V_-_Launch",
+   "path": "commons/Atlas_V_-_Launch.mp3",
+   "kinds": [
+    "rocket_roar"
+   ],
+   "role": "spot",
+   "dur": 20.042,
+   "bytes": 324921,
+   "sha256": "726772ac193b3d1adfe1c638fd4fe3525511ad87b35a8172f42656df458577c3",
+   "source": "wikimedia-commons",
+   "license": "Public domain (US federal government work, PD-USGov-NASA)",
+   "license_url": "https://commons.wikimedia.org/wiki/Template:PD-USGov-NASA",
+   "page": "https://commons.wikimedia.org/wiki/File:Atlas_V_-_Launch.mp3",
+   "author": "NASA",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/a/aa/Atlas_V_-_Launch.mp3?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "notes": "US-government public domain; do not imply agency endorsement"
+  },
+  {
+   "id": "commons/Discovery_STS-131_Sound_of_Launch",
+   "path": "commons/Discovery_STS-131_Sound_of_Launch.mp3",
+   "kinds": [
+    "rocket_roar"
+   ],
+   "role": "spot",
+   "dur": 18.974,
+   "bytes": 307824,
+   "sha256": "a08ebbedfd34d1d97c941831bd461f8790912cd2c33cabdb662a888e914d4ae7",
+   "source": "wikimedia-commons",
+   "license": "Public domain (US federal government work, PD-USGov-NASA)",
+   "license_url": "https://commons.wikimedia.org/wiki/Template:PD-USGov-NASA",
+   "page": "https://commons.wikimedia.org/wiki/File:Discovery_STS-131_%E2%80%94_Sound_of_Launch.mp3",
+   "author": "NASA",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Discovery_STS-131_%E2%80%94_Sound_of_Launch.mp3?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "notes": "US-government public domain; do not imply agency endorsement"
+  },
+  {
+   "id": "commons/Artemis_II_Live_Launch_Coverage_-_Pad_Camera_Site_4_KSC-20260401-AU-LMM01-0001-Artemis_II_Live_Launch_Coverage_Pad_Camera_Site_4_",
+   "path": "commons/Artemis_II_Live_Launch_Coverage_-_Pad_Camera_Site_4_KSC-20260401-AU-LMM01-0001-Artemis_II_Live_Launch_Coverage_Pad_Camera_Site_4_.wav",
+   "kinds": [
+    "rocket_roar"
+   ],
+   "role": "spot",
+   "dur": 32.966,
+   "bytes": 6343708,
+   "sha256": "18b1c6c1dae385f4f9e69b36377d41399ec50c50ce532dfbf1041962e838410d",
+   "source": "wikimedia-commons",
+   "license": "Public domain (US federal government work, PD-USGov-NASA)",
+   "license_url": "https://commons.wikimedia.org/wiki/Template:PD-USGov-NASA",
+   "page": "https://commons.wikimedia.org/wiki/File:Artemis_II_Live_Launch_Coverage_-_Pad_Camera_Site_4_(KSC-20260401-AU-LMM01-0001-Artemis_II_Live_Launch_Coverage_Pad_Camera_Site_4).wav",
+   "author": "[https://www.nasa.gov/kennedy/ NASA Kennedy Space Center]",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Artemis_II_Live_Launch_Coverage_-_Pad_Camera_Site_4_%28KSC-20260401-AU-LMM01-0001-Artemis_II_Live_Launch_Coverage_Pad_Camera_Site_4%29.wav?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "notes": "US-government public domain; do not imply agency endorsement"
+  },
+  {
+   "id": "commons/Short_Beep",
+   "path": "commons/Short_Beep.ogg",
+   "kinds": [
+    "beep"
+   ],
+   "role": "spot",
+   "dur": 0.192,
+   "bytes": 6501,
+   "sha256": "5ff9635260b97e5ef583ac52ba9510a81285008633db95387f05724310bf33df",
+   "source": "wikimedia-commons",
+   "license": "CC0-1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Short_Beep.ogg",
+   "author": "YJJcoolcool",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/8/87/Short_Beep.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "notes": null
+  },
+  {
+   "id": "commons/NEC_PC-9801VX_ITF_beep_sound",
+   "path": "commons/NEC_PC-9801VX_ITF_beep_sound.ogg",
+   "kinds": [
+    "beep"
+   ],
+   "role": "spot",
+   "dur": 0.64,
+   "bytes": 11729,
+   "sha256": "2af9f9127dbe683e7a2e52774a629f951d05272159bbe7173d7bf3e0d8c16679",
+   "source": "wikimedia-commons",
+   "license": "CC0-1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:NEC_PC-9801VX_ITF_beep_sound.ogg",
+   "author": "Darklanlan",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/f/fb/NEC_PC-9801VX_ITF_beep_sound.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "notes": null
+  },
+  {
+   "id": "commons/Computer_mouse_single_click",
+   "path": "commons/Computer_mouse_single_click.ogg",
+   "kinds": [
+    "click"
+   ],
+   "role": "spot",
+   "dur": 0.766,
+   "bytes": 13225,
+   "sha256": "a7922e8fc27b708f5cfb70a31333cb017514528b6a2cb4ee2ca1721606b37943",
+   "source": "wikimedia-commons",
+   "license": "CC0-1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Computer_mouse_single_click.ogg",
+   "author": "Darklanlan",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/2/26/Computer_mouse_single_click.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "notes": null
+  },
+  {
+   "id": "commons/Computer_mouse_double_click",
+   "path": "commons/Computer_mouse_double_click.ogg",
+   "kinds": [
+    "click"
+   ],
+   "role": "spot",
+   "dur": 0.789,
+   "bytes": 14041,
+   "sha256": "4856528f3d6ce412fccbfcbdda106fd3bdb06092648dfb9cef264cd0fe387772",
+   "source": "wikimedia-commons",
+   "license": "CC0-1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Computer_mouse_double_click.ogg",
+   "author": "Darklanlan",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Computer_mouse_double_click.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "notes": null
+  }
+ ]
+}

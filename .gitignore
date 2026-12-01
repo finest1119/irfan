@@ -25,3 +25,11 @@ page3/branding/logo-v2/*.log
 
 # YouTube OAuth credentials and per-channel runtime data
 /secrets/
+
+# Mildly Elsewhere reference footage (third-party, internal benchmark only; never commit)
+research/me-replica/iterations/
+research/me-replica/side_by_side*
+research/me-replica/ref*/
+
+# Real recorded SFX library (CC0 / public domain); re-fetch with pipeline/quality/fetch_sfx.py (list: pipeline/quality/sfx_library.json)
+assets/sfx/

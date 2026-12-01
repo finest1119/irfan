@@ -3,10 +3,13 @@
 Usage: .venv/bin/python pipeline/qc_full.py <episode.json> <final.mp4> [outdir]
 
 Automatic checks (report -> <outdir>/qc_full.json + qc_full.md):
-  - format: 1080x1920, 30 fps, audio present, duration 70-120 s, FB copy < 10 MB if present
+  - format: 1080x1920, 30 fps, audio present, measured video duration and any episode timing range, FB copy < 10 MB if present
   - black / frozen frames (ffmpeg blackdetect, freezedetect)
   - audio: integrated loudness ~ -14 LUFS, true clipping, clicks (sample jumps in near-silence),
     long pauses (> 0.75 s silence inside the narration), leading/trailing silence
+    (measured on the voice-only track when an SFX stem exists, since the bed fills every gap)
+  - scene SFX: sfx_stem.wav present and audible, SFX >= 8 dB under the voice in every speech window
+    (stem from <workdir>/audio/sfx, or env QC_SFX_DIR; REEL_SFX=0 / episode "sfx": false = opted out)
   - spoken words vs script (faster-whisper on the final audio): missing/extra words, word error rate
 Visual review material (a human/agent MUST look at every sheet):
   - <outdir>/full/sheet_XX.jpg: one frame every STEP seconds (default 2 s; Irfan 24 Nov: save tokens) of the WHOLE video, 15 frames per sheet
@@ -23,6 +26,7 @@ import sys
 import numpy as np
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from qc_duration import duration_issue
 import platform_cfg as PC  # cross-platform paths; macOS defaults = the old hard-coded values
 
 
@@ -31,7 +35,7 @@ def sh(cmd):
 
 
 def probe(path):
-    r = sh([PC.ffprobe_exe(), "-v", "error", "-show_entries", "format=duration:stream=codec_type,width,height,r_frame_rate",
+    r = sh([PC.ffprobe_exe(), "-v", "error", "-show_entries", "format=duration:stream=codec_type,width,height,r_frame_rate,duration",
             "-of", "json", path])
     return json.loads(r.stdout)
 
@@ -66,6 +70,65 @@ def wer(ref, hyp):
     return d[-1, -1] / max(1, len(ref))
 
 
+def find_sfx_dir(ep, mp4):
+    """Folder holding sfx_stem.wav from pipeline/quality/sfx.py: env QC_SFX_DIR (e.g. a BM pilot's audio-gemini),
+    else <EPISODE_WORKDIR>/audio/sfx, else <mp4 dir>/<slug>/audio/sfx."""
+    cands = [os.environ.get("QC_SFX_DIR")]
+    if os.environ.get("EPISODE_WORKDIR"):
+        cands.append(os.path.join(os.environ["EPISODE_WORKDIR"], "audio", "sfx"))
+    cands.append(os.path.join(os.path.dirname(os.path.abspath(mp4)), ep.get("slug", ""), "audio", "sfx"))
+    for d in cands:
+        if d and os.path.isfile(os.path.join(d, "sfx_stem.wav")):
+            return d
+    return None
+
+
+def sfx_checks(ep, mp4, info, issues):
+    """Scene SFX (Irfan, 1 Dec 2026: every reel on every Page). Stem present and audible, and the SFX stays
+    >= 8 dB under the voice in every 400 ms speech window. Returns the voice-only WAV (for the pause check) or None."""
+    off = os.environ.get("REEL_SFX", "1").strip().lower() in ("0", "off", "false", "no") or ep.get("sfx") is False \
+        or (isinstance(ep.get("sfx"), dict) and bool(ep["sfx"].get("off")))
+    d = find_sfx_dir(ep, mp4)
+    voice = None
+    if d:
+        wd = os.path.dirname(os.path.dirname(d))
+        voice = next((v for v in (os.path.join(d, "voice.wav"), os.path.join(wd, "audio", "voice_norm.wav"))
+                      if os.path.isfile(v)), None)
+    if not d or not voice:
+        if off:
+            info["sfx"] = "disabled (REEL_SFX=0 or episode sfx off)"
+        else:
+            issues.append("no scene SFX stem found (sfx_stem.wav + voice): every reel needs scene-matched SFX "
+                          "(pipeline/quality/sfx.py); REEL_SFX=0 only for re-assembling already-booked reels")
+        return None
+    qdir = os.path.join(os.path.dirname(os.path.abspath(__file__)), "quality")
+    if qdir not in sys.path:
+        sys.path.insert(0, qdir)
+    import sfx as SFX
+    SFX.FFMPEG = PC.ffmpeg_exe()
+    stats = {}
+    if os.path.isfile(os.path.join(d, "sfx_stats.json")):
+        stats = json.load(open(os.path.join(d, "sfx_stats.json")))
+    vo = SFX.read_audio(voice)
+    stem = SFX.read_audio(os.path.join(d, "sfx_stem.wav")) * 10 ** (-float(stats.get("mix_gain_db", 0)) / 20)
+    n = min(len(vo), len(stem))
+    vo, stem = vo[:n], stem[:n]
+    a_v, a_s = SFX.active_rms(vo), SFX.active_rms(stem)
+    rel = 20 * np.log10(max(a_s, 1e-12) / max(a_v, 1e-12))
+    margins = SFX.speech_margins(vo, stem)
+    mn = float(margins.min()) if len(margins) else None
+    under = int((margins < 8.0 - 0.25).sum()) if len(margins) else 0
+    src = stats.get("sources", {})
+    info["sfx"] = {"dir": d, "stem_vs_voice_db": round(float(rel), 1), "speech_margin_db_min": None if mn is None else round(mn, 1),
+                   "speech_windows_under_8db": under, "real_samples": src.get("library"), "synth": src.get("synth"),
+                   "synth_kinds": src.get("synth_kinds")}
+    if a_s <= 0 or rel < -45:
+        issues.append("SFX stem is silent (%.1f dB vs voice)" % rel)
+    if under:
+        issues.append("SFX within 8 dB of the voice while speaking in %d windows (min margin %.1f dB)" % (under, mn))
+    return voice
+
+
 def main(ep_path, mp4, outdir=None):
     ep = json.load(open(ep_path))
     outdir = outdir or os.path.join(os.path.dirname(mp4), ep.get("slug", os.path.splitext(os.path.basename(mp4))[0].replace(" ", "-")), "qc")
@@ -74,15 +137,15 @@ def main(ep_path, mp4, outdir=None):
 
     # --- format
     p = probe(mp4)
-    dur = float(p["format"]["duration"])
     v = [s for s in p["streams"] if s["codec_type"] == "video"][0]
+    dur = float(v["duration"])
     has_a = any(s["codec_type"] == "audio" for s in p["streams"])
     info.update(duration=round(dur, 2), size=f'{v["width"]}x{v["height"]}', fps=v["r_frame_rate"], audio=has_a)
     if (v["width"], v["height"]) != (1080, 1920): issues.append("resolution is not 1080x1920")
     if v["r_frame_rate"] not in ("30/1",): issues.append("fps is not 30")
     if not has_a: issues.append("no audio stream")
-    lo, hi = (ep.get("qc", {}) or {}).get("duration_s", [70, 120])  # per-episode override, e.g. ED [30, 60]
-    if not lo <= dur <= hi: issues.append("duration %.1f s outside %g-%g s" % (dur, lo, hi))
+    timing_issue = duration_issue(ep, dur)
+    if timing_issue: issues.append(timing_issue)
     fb = mp4[:-4] + " fb.mp4"
     if os.path.exists(fb):
         info["fb_mb"] = round(os.path.getsize(fb) / 1e6, 2)
@@ -106,7 +169,14 @@ def main(ep_path, mp4, outdir=None):
     x, sr = audio_pcm(mp4)
     win = int(sr * 0.01)
     env = np.array([np.abs(x[i:i + win]).max() if i + win <= len(x) else 0 for i in range(0, len(x), win)])
-    quiet = env < 600
+    # a continuous SFX bed fills every gap, so pauses / lead silence are measured on the voice-only track
+    voice_wav = sfx_checks(ep, mp4, info, issues)
+    envp = env
+    if voice_wav:
+        xp = audio_pcm(voice_wav, sr)[0]
+        envp = np.array([np.abs(xp[i:i + win]).max() if i + win <= len(xp) else 0 for i in range(0, len(xp), win)])
+        info["pause_check_on"] = os.path.basename(voice_wav)
+    quiet = envp < 600
     # long pauses inside narration
     speech = np.where(~quiet)[0]
     pauses = []
@@ -116,7 +186,7 @@ def main(ep_path, mp4, outdir=None):
             run = run + 1 if quiet[k] else 0
             if run == 76:
                 pauses.append(round((k - 75) / 100, 2))
-        lead, tail = speech[0] / 100, (len(env) - speech[-1]) / 100
+        lead, tail = speech[0] / 100, (len(envp) - speech[-1]) / 100
         info.update(lead_silence=lead, tail_silence=round(tail, 2))
         if lead > 0.5: issues.append("%.2f s silence before first word" % lead)
     if pauses: issues.append("pauses > 0.75 s at " + ", ".join("%s s" % t for t in pauses))
