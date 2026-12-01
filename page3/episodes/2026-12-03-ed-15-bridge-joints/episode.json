@@ -1,0 +1,73 @@
+{
+  "id": "2026-12-03-ed-15-bridge-joints",
+  "page": "everyday_decoded",
+  "pipeline": "v2",
+  "keyword": "bridge expansion joints",
+  "slug": "bridge-joints",
+  "title": "Why Bridges Have Steel Teeth",
+  "fb_caption": "Decoded: a long steel bridge can be about nine inches longer on a hot summer day than on a freezing winter night.\nSteel stretches a tiny amount for every degree it warms. Across a thousand feet, those tiny amounts add up. So one end of the deck sits on sliding bearings, and the gap is covered by interlocking steel fingers that open in winter and close in summer, while tires roll straight across.\nNext time you feel that clunk on a bridge, you just drove over the gap.",
+  "hashtags": ["#EverydayDecoded", "#HowItWorks", "#Explained", "#Engineering", "#Bridges"],
+  "engagement_comment": "Have you ever noticed the metal teeth on a bridge? Which bridge was it? 👇",
+  "sources": [
+    "Connecticut DOT Bridge Design Manual, Section 10 Deck Joints: coefficient of thermal expansion 6.4x10^-6 per °F for joint movement; movement = coefficient x expansion length x temperature change; design temperature range. https://portal.ct.gov/-/media/DOT/documents/dpublications/bridge/Division-1/Section-10-Deck-Joints.pdf",
+    "Wisconsin DOT Bridge Manual, Chapter 28 Expansion Devices: finger joints for large thermal movements on long spans; modular joints above 4 in of movement; expansion bearings let the superstructure move. https://www.wisconsindot.gov/dtsdManuals/strct/manuals/bridge/ch28.pdf",
+    "New Hampshire DOT, Bridge deck expansion joints guidance: deck joints accommodate thermal movement between the superstructure and abutments; joint opening varies with temperature. https://www.dot.nh.gov/sites/g/files/ehbemt811/files/inline-documents/2014-02-bridge-deck-expansion-joints.pdf"
+  ],
+  "fact_notes": "Fact gate 1 Dec 2026 (3 agency manuals). Steel ~6.5e-6 per °F (AASHTO; CT uses 6.4e-6). Example: 1,000 ft of steel x 120 °F swing (e.g. -10 °F to 110 °F deck temps) = 0.78 ft = 9.4 in, said as 'about nine inches'. Per foot: 6.5e-6 x 12 in x 120 = 0.0094 in = 0.24 mm, about three sheets of paper (0.1 mm). A thousand feet is about three football fields (300 ft each). Expansion-end sliding bearings vs a fixed end; finger joint teeth interlock so tires stay supported. Illustrative bridge, not a named structure.",
+  "style": {
+    "font_set": "montserrat",
+    "highlight_color": "#FFB000",
+    "twist_card": {"bg": "#FFB000", "fg": "#1B1F24"}
+  },
+  "tts": {"model": "gemini-3.8-flash-tts", "fallback_model": "gemini-3.1-flash-tts-preview", "voice": "Sadaltager", "director_notes": "", "pause_between_beats": 0.35},
+  "music": null,
+  "render": {
+    "resolution": [1080, 1920],
+    "fps": 30,
+    "samples": 48,
+    "parallel": 1,
+    "libs": ["ed_bridge"],
+    "lib_dirs": ["page3/quality"]
+  },
+  "beats": [
+    {
+      "id": "hook",
+      "text": "This steel bridge grows about nine inches every summer.",
+      "shot": {"builder": "ed_bridge", "params": {"view": "hook"},
+        "overlays": [{"type": "card", "text": "+9 IN EVERY SUMMER", "at": 0.15}]}
+    },
+    {
+      "id": "setup",
+      "text": "But the ground at each end doesn't stretch at all. If nothing gave way, the deck would push hard against the concrete.",
+      "shot": {"builder": "ed_bridge", "params": {"view": "setup"},
+        "overlays": [{"type": "label", "text": "CONCRETE ABUTMENT", "cue": "ground", "anchor": "abut"}]}
+    },
+    {
+      "id": "joint",
+      "text": "So at one end, the deck stops at a row of steel teeth. In winter they pull apart. In summer they slide back together.",
+      "shot": {"builder": "ed_bridge", "params": {"view": "joint"},
+        "overlays": [{"type": "label", "text": "FINGER JOINT", "cue": "teeth", "anchor": "joint"},
+                     {"type": "chips", "items": ["WINTER: OPEN", "SUMMER: CLOSED"], "cues": ["winter", "summer"]}]}
+    },
+    {
+      "id": "bearing",
+      "text": "But the deck still has to move across its supports. Under that end, it rests on sliding bearings instead of bolts.",
+      "shot": {"builder": "ed_bridge", "params": {"view": "bearing"},
+        "overlays": [{"type": "label", "text": "SLIDING BEARING", "cue": "sliding", "anchor": "bearing"}]}
+    },
+    {
+      "id": "hinge",
+      "text": "You see, heat makes steel stretch. Each foot grows by about three sheets of paper. Across a thousand feet, about three football fields, that adds up to the width of a dinner plate.",
+      "shot": {"builder": "ed_bridge", "params": {"view": "hinge"},
+        "overlays": [{"type": "card", "text": "1 FT: ~3 SHEETS OF PAPER", "style": "twist", "cue": "foot"},
+                     {"type": "chips", "items": ["1,000 FT ≈ 3 FOOTBALL FIELDS", "≈ 9 IN TOTAL"], "cues": ["thousand", "adds"]}]}
+    },
+    {
+      "id": "outro",
+      "text": "That's why bridges have teeth. The gap lets the steel breathe with the seasons.",
+      "shot": {"builder": "ed_bridge", "params": {"view": "outro"},
+        "overlays": [{"type": "card", "text": "ROOM TO GROW", "cue": "breathe"}]}
+    }
+  ],
+  "qc": {"duration_s": [40, 60]}
+}

@@ -1,0 +1,163 @@
+{
+  "id": "2026-12-03-ed-16-jar-lid",
+  "page": "everyday_decoded",
+  "pipeline": "v2",
+  "keyword": "jar lid hot water",
+  "slug": "jar-lid",
+  "title": "Why Hot Water Opens a Stuck Jar Lid",
+  "fb_caption": "Decoded: a lid that won't budge for your hands lets go after half a minute under hot water.\nAlmost everything grows a little when it warms, and steel grows more than glass. The thin metal lid also heats up faster than the thick glass jar. So the steel ring widens slightly more than the glass threads it grips, and the grip lets go.\nThe change is tiny, about half the width of a hair, but it's enough.",
+  "hashtags": [
+    "#EverydayDecoded",
+    "#HowItWorks",
+    "#Explained",
+    "#KitchenScience",
+    "#LifeHacks"
+  ],
+  "engagement_comment": "What's your go-to trick for a stuck jar: hot water, a towel, or a tap with a spoon? 👇",
+  "sources": [
+    "HyperPhysics (Georgia State University), 'Thermal Expansion: How to Loosen a Jar Lid': a steel lid expands more than the glass jar because its coefficient of thermal expansion is larger, so heating loosens it. https://hyperphysics.gsu.edu/hbase/thermo/jarlid.html",
+    "University of Illinois PHYS 101, Lecture 23 (thermal expansion): metal lid coefficient larger than glass; heating the lid increases the lid's diameter more than the jar's. https://timan.cs.illinois.edu/pdfjs_csintro//static/slides/PHYS101/lecture23/PHYS101---lecture23---slide12.pdf"
+  ],
+  "fact_notes": "Fact gate 1 Dec 2026 (2 sources). Steel ~12e-6 per °C vs soda-lime glass ~9e-6 per °C (and the thin lid warms first because metal conducts heat much better than glass). Example: 70 mm lid, +50 °C: 70 mm x 12e-6 x 50 = 0.042 mm, said as 'about half the width of a hair' (hair ~0.07 mm). Thread gap is exaggerated on screen and labelled. Plastic lids are not claimed. No vacuum-seal claim.",
+  "style": {
+    "font_set": "montserrat",
+    "highlight_color": "#FFB000",
+    "twist_card": {
+      "bg": "#FFB000",
+      "fg": "#1B1F24"
+    }
+  },
+  "tts": {
+    "model": "gemini-3.8-flash-tts",
+    "fallback_model": "gemini-3.1-flash-tts-preview",
+    "voice": "Sadaltager",
+    "director_notes": "",
+    "pause_between_beats": 0.35
+  },
+  "music": null,
+  "render": {
+    "resolution": [
+      1080,
+      1920
+    ],
+    "fps": 30,
+    "samples": 64,
+    "engine": "CYCLES",
+    "device": "NVIDIA",
+    "parallel": 1,
+    "libs": [
+      "ed_jar"
+    ],
+    "lib_dirs": [
+      "page3/quality"
+    ]
+  },
+  "beats": [
+    {
+      "id": "hook",
+      "text": "This lid wouldn't budge until it met hot water.",
+      "shot": {
+        "builder": "ed_jar",
+        "params": {
+          "view": "hook"
+        },
+        "overlays": [
+          {
+            "type": "card",
+            "text": "STUCK... THEN NOT",
+            "at": 0.15
+          }
+        ]
+      }
+    },
+    {
+      "id": "grip",
+      "text": "So you grab a towel for more grip. But the lid still sits locked on the glass threads, tight all the way around.",
+      "shot": {
+        "builder": "ed_jar",
+        "params": {
+          "view": "grip"
+        },
+        "overlays": [
+          {
+            "type": "label",
+            "text": "GLASS THREADS",
+            "cue": "threads",
+            "anchor": "threads"
+          }
+        ]
+      }
+    },
+    {
+      "id": "water",
+      "text": "So you run hot water over the lid for half a minute. Now it turns with almost no effort, and the towel isn't needed.",
+      "shot": {
+        "builder": "ed_jar",
+        "params": {
+          "view": "water"
+        },
+        "overlays": [
+          {
+            "type": "chips",
+            "items": [
+              "30 s HOT WATER"
+            ],
+            "cues": [
+              "half"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "hinge",
+      "text": "You see, almost everything grows a little when it warms, and steel grows more than glass. The thin lid also heats faster, because metal carries heat quickly. So the steel ring gets slightly wider than the glass it grips, like a belt loosening one notch.",
+      "shot": {
+        "builder": "ed_jar",
+        "params": {
+          "view": "hinge"
+        },
+        "overlays": [
+          {
+            "type": "card",
+            "text": "STEEL GROWS MORE THAN GLASS",
+            "style": "twist",
+            "cue": "steel"
+          },
+          {
+            "type": "chips",
+            "items": [
+              "GAP EXAGGERATED"
+            ],
+            "cues": [
+              "wider"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "outro",
+      "text": "The ring only widens by about half the width of a hair. That's why hot water works where muscle doesn't.",
+      "shot": {
+        "builder": "ed_jar",
+        "params": {
+          "view": "outro"
+        },
+        "overlays": [
+          {
+            "type": "card",
+            "text": "HEAT THE LID, NOT YOUR GRIP",
+            "cue": "muscle"
+          }
+        ]
+      }
+    }
+  ],
+  "qc": {
+    "duration_s": [
+      40,
+      60
+    ]
+  }
+}
