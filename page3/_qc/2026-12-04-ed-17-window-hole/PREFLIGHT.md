@@ -45,3 +45,6 @@ probe PASS and check_pops PASS on all 7 beats.
 - Fog: 2,600 rough-glass beads (0.6–2.2 mm) + an 82 % frosted haze on the outer pane's inner face, clearing on "out".
 - Contrast: sky background 0.22; warm cove light (70 W, 2,700 K-ish) on the trim; darker trim and inner-pane cut faces; deeper green and blue pane edges.
 - Gates: probe and check_pops PASS. The full render is queued after the jar.
+
+## Engine (hybrid rule, 1 Dec)
+EEVEE (ray tracing + fast GI, AgX, motion blur, 48 spp) for every beat except the hook. The hook beat is Cycles + OIDN (64 spp), about 8 % of frames. A/B: `ab_eevee_cycles.jpg`.

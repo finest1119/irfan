@@ -42,9 +42,7 @@
       1920
     ],
     "fps": 30,
-    "samples": 64,
-    "engine": "CYCLES",
-    "device": "NVIDIA",
+    "samples": 48,
     "parallel": 1,
     "libs": [
       "ed_window"
@@ -60,7 +58,8 @@
       "shot": {
         "builder": "ed_window",
         "params": {
-          "view": "hook"
+          "view": "hook",
+          "cycles": true
         },
         "overlays": [
           {

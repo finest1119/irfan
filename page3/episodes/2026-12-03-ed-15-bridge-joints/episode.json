@@ -58,7 +58,8 @@
       "shot": {
         "builder": "ed_bridge",
         "params": {
-          "view": "hook"
+          "view": "hook",
+          "cycles": true
         },
         "overlays": [
           {

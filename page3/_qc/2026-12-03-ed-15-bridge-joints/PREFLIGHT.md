@@ -43,3 +43,6 @@ probe PASS on all 6 beats (min-dist 0.3 m; bearing 0.2 m; macro paper shot 0.15 
 4. Cars: they never come near the joint (westbound start mid-bridge and drive away; eastbound stay on the west approach). No close-ups.
 5. Weathering: concrete_wall_007 with wear plus vertical water streaks on the abutments, piers and parapets; rust-streaked paint on the girders; grime and rust on the finger plates.
 Gates: probe PASS and check_pops PASS on all 6 beats.
+
+## Engine (hybrid rule, 1 Dec)
+EEVEE (ray tracing + fast GI, AgX, motion blur, 48 spp) for every beat except the hook. The hook beat is Cycles + OIDN (64 spp), about 8 % of frames. A/B: `ab_eevee_cycles.jpg`.
