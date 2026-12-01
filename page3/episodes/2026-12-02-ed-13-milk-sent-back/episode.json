@@ -57,7 +57,7 @@
       "text": "Now look at the other requirement. If the measured temperature falls below the required limit, the flow-diversion system sends product away from the finished side.",
       "shot": {"builder": "ed_milk", "params": {"view": "divert"},
         "overlays": [{"type": "card", "text": "TWIST", "style": "twist", "cue": "other"},
-                     {"type": "label", "text": "FLOW-DIVERSION VALVE", "cue": "flow-diversion", "anchor": "valve"}]}
+                     {"type": "label", "text": "FLOW-DIVERSION VALVE", "cue": "system", "anchor": "valve"}]}
     },
     {
       "id": "outro",
