@@ -51,9 +51,9 @@ def frames(source, first):
             with Image.open(path) as im:
                 yield n, im.convert("RGB").resize(SIZE, Image.Resampling.BOX)
         return
-    # -vsync 0 preserves decoded frame count, including variable-rate sources.
+    # -fps_mode passthrough (was -vsync 0, rejected by newer ffmpeg) preserves decoded frame count, including variable-rate sources.
     cmd = ["ffmpeg", "-nostdin", "-v", "error", "-i", str(source), "-map", "0:v:0",
-           "-vsync", "0", "-vf", "scale=144:256:flags=area", "-f", "rawvideo",
+           "-fps_mode", "passthrough", "-vf", "scale=144:256:flags=area", "-f", "rawvideo",
            "-pix_fmt", "rgb24", "pipe:1"]
     with subprocess.Popen(cmd, stdout=subprocess.PIPE) as proc:
         size = math.prod(SIZE) * 3
