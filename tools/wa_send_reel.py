@@ -3,7 +3,9 @@
 Run on the Mac (the WhatsApp bridge runs there, localhost:8080) right after a reel is
 approved AND scheduled on Facebook. No LLM needed: Codex or the chief runs it.
 
-usage: python3 tools/wa_send_reel.py "<FB copy.mp4>" --page ED --when "2026-12-04 01:00" [--title "Pool Pop"] [--cover "<thumb.jpg>"]
+usage: python3 tools/wa_send_reel.py "<FB copy.mp4>" --page ED --when "2026-12-04 01:00" [--title "Pool Pop"] [--cover "<thumb.jpg>"] [--review]
+
+--review: send a finished video for Irfan's approval before booking (Irfan rule, 3 Dec 2026).
 
 The recipient is the WhatsApp account linked to the bridge (Irfan's own number), read at
 runtime from the bridge store, so no phone number is kept in this public repo.
@@ -46,7 +48,9 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("video")
     ap.add_argument("--page", required=True)
-    ap.add_argument("--when", required=True, help="scheduled time, MYT")
+    ap.add_argument("--when", required=True, help="scheduled or proposed time, MYT")
+    ap.add_argument("--review", action="store_true",
+                    help="final video awaiting Irfan's approval (not booked yet)")
     ap.add_argument("--title", default="")
     ap.add_argument("--cover")
     a = ap.parse_args()
@@ -55,7 +59,11 @@ def main():
             sys.exit(f"file not found: {f}")
     me = own_number()
     title = a.title or os.path.splitext(os.path.basename(a.video))[0]
-    caption = f"{a.page} · {title}\nDijadualkan: {a.when} MYT"
+    if a.review:
+        caption = (f"{a.page} · {title}\nUNTUK KELULUSAN (belum ditempah)\n"
+                   f"Slot dicadang: {a.when} MYT\nBalas OK untuk tempah, atau bagi komen.")
+    else:
+        caption = f"{a.page} · {title}\nDijadualkan: {a.when} MYT"
     send(me, caption, a.video)
     if a.cover:
         send(me, "Cover", a.cover)

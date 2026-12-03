@@ -169,6 +169,7 @@ Copy this common list into **both** reports. Tick each item against a named shee
 - [ ] View every full-video sheet at one frame per two seconds and listen through the entire encoded reel. Check fast transitions, water, thin details, last line, first/last watermark and illustration plates. Fix black, frozen, broken or flickering frames.
 - [ ] Align verbatim captions and contact SFX to the recorded action. Duck continuous ambience under the voice. Check spelling and numbers, aim for 0.3–0.4 s speech joins and fix pauses over 1.2 s. Log minor artifacts, harmless transcription findings and 0.75–1.2 s pauses.
 - [ ] Check the winning cover at phone size, the post text, sources and label setting. Send the final sheet, QC results, master, FB copy and winning cover to the chief. Record the chief's decision and Irfan's pilot sign-off before booking.
+- [ ] **WhatsApp for approval (Irfan, 3 Dec 2026): Codex does this, not the chief.** After the chief passes the final, Codex on the Mac sends the FB copy + winning cover to Irfan's WhatsApp: `python3 tools/wa_send_reel.py "$fb_copy" --page "$page" --title "$title" --when "<proposed slot>" --cover "$cover" --review`. Laptop episodes: the laptop's Codex uploads the FB copy + cover privately (Drive); then the Mac Codex downloads them and sends. Record the send result.
 
 ## Book, confirm, comment and log
 
