@@ -16,6 +16,7 @@ Source: facebook.com/profile.php?id=61595892121610, Reels tab, studied 25 Nov 20
 - **Two tiers:**
   1. A **setup line** of 2–5 words in sentence case, e.g. "The elevator cable", "How does the crane". It is white heavy sans on dark scenes, or black text on a white box when the scene is busy.
   2. A **payoff** of 1–3 words in ALL CAPS, at about 1.5–2× the setup size, e.g. "JUST SNAPPED", "GET DOWN?".
+- **Dramatic payoff (Irfan, 3 Dec 2026, all Pages):** the cover payoff must make people want to tap. Use a strong, emotional consequence word (RUINED, DESTROYED, WRECKED, SNAPPED, EXPLODES, FAILED, TRAPPED, BURNS), not a neutral description. Example: ED Pool Pop used "ONE POOL ROSE" (too weak); better "ONE POOL RUINED" / "ONE POOL DESTROYED". It must stay truthful: the consequence has to be shown or stated in the reel (no fake disaster). Write 3 candidates per reel, pick the strongest that is true, and log the pick.
 - **Total length:** 4–8 words. A third micro-line, about 0.5× size, is used only for context ("inside your washer", "every US cop uses").
 - **Font:** a geometric heavy sans (Montserrat/Poppins ExtraBold–Black style). It is not condensed and has tight leading.
 - **Payoff styling:** the payoff sits in a **solid highlight box**, one box per line, slightly staggered like stickers, with no stroke. Box colours: orange-red #F2542D, cyan/teal #1FB5C9, royal blue #2D6BE4, green #22B14C or yellow #FFD21F. Text is white, or black on yellow/cyan. The other option is coloured text without a box: red #E63030 or yellow #FFC21A on a dark sky.
