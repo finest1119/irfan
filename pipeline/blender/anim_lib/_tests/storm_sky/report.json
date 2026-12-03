@@ -1,0 +1,183 @@
+{
+  "module": "weather.storm_sky",
+  "frames": 75,
+  "fps": 30,
+  "resolution": [
+    270,
+    480
+  ],
+  "engine": "Cycles CPU",
+  "samples": 12,
+  "render_seconds": 51.69,
+  "material_samples": [
+    [
+      1,
+      2.8
+    ],
+    [
+      19,
+      2.33683
+    ],
+    [
+      38,
+      1.624
+    ],
+    [
+      57,
+      0.91117
+    ],
+    [
+      75,
+      0.448
+    ]
+  ],
+  "plan": {
+    "cuts": [],
+    "whips": [],
+    "occluded": [],
+    "process_shots": [
+      [
+        1,
+        75,
+        "weather/storm_sky"
+      ]
+    ],
+    "process_regions": {
+      "weather/storm_sky": [
+        0.06659221649169922,
+        0.23609578609466553,
+        0.9154210090637207,
+        0.7281554341316223
+      ]
+    }
+  },
+  "strip_frames": [
+    1,
+    9,
+    16,
+    23,
+    31,
+    39,
+    46,
+    53,
+    61,
+    69,
+    75
+  ],
+  "gate_exit": {
+    "3a": 0,
+    "3a_core": 0,
+    "3b": 0
+  },
+  "lint": {
+    "status": "PASS",
+    "builder": "/Users/irfan/Documents/Facebook & Youtube Monetisation/irfan/pipeline/blender/anim_lib/weather/storm_sky.py",
+    "blend": null,
+    "tolerance": 2,
+    "plan": {
+      "cuts": [],
+      "whips": [],
+      "occluded": [],
+      "process_shots": [
+        [
+          1,
+          75,
+          "weather/storm_sky"
+        ]
+      ],
+      "process_regions": {
+        "weather/storm_sky": [
+          0.06659221649169922,
+          0.23609578609466553,
+          0.9154210090637207,
+          0.7281554341316223
+        ]
+      }
+    },
+    "findings": [],
+    "definitions": [],
+    "failed": 0,
+    "allowed": 0,
+    "unresolved": 0
+  },
+  "core_lint": {
+    "status": "PASS",
+    "builder": "/Users/irfan/Documents/Facebook & Youtube Monetisation/irfan/pipeline/blender/anim_lib/core.py",
+    "blend": null,
+    "tolerance": 2,
+    "plan": {
+      "cuts": [],
+      "whips": [],
+      "occluded": [],
+      "process_shots": [
+        [
+          1,
+          75,
+          "weather/storm_sky"
+        ]
+      ],
+      "process_regions": {
+        "weather/storm_sky": [
+          0.06659221649169922,
+          0.23609578609466553,
+          0.9154210090637207,
+          0.7281554341316223
+        ]
+      }
+    },
+    "findings": [],
+    "definitions": [],
+    "failed": 0,
+    "allowed": 0,
+    "unresolved": 0
+  },
+  "smoothness": {
+    "status": "PASS",
+    "source": "/Users/irfan/Documents/Facebook & Youtube Monetisation/irfan/pipeline/blender/anim_lib/_tests/storm_sky/proof-ghb4ph5b/frames",
+    "frames": 75,
+    "first": 1,
+    "last": 75,
+    "fps": 30.0,
+    "thresholds": {
+      "factor": 3.5,
+      "floor": 8,
+      "radius": 6,
+      "flank_factor": 1.7,
+      "process_factor": 2.625,
+      "context_radius": 3,
+      "context_factor": 1.4,
+      "context_tile_radius": 2,
+      "process_tile_radius": 1,
+      "step_retention": 0.5,
+      "flash_return": 0.12,
+      "dead_floor": 0.35,
+      "dead_frames": 12
+    },
+    "plan": {
+      "cuts": [],
+      "whips": [],
+      "occluded": [],
+      "process_shots": [
+        [
+          1,
+          75,
+          "weather/storm_sky"
+        ]
+      ],
+      "process_regions": {
+        "weather/storm_sky": [
+          0.06659221649169922,
+          0.23609578609466553,
+          0.9154210090637207,
+          0.7281554341316223
+        ]
+      }
+    },
+    "tolerance": 2,
+    "flags": [],
+    "excluded_frames": 0,
+    "suppressed": [],
+    "strip": "/Users/irfan/Documents/Facebook & Youtube Monetisation/irfan/pipeline/blender/anim_lib/_tests/storm_sky/proof-ghb4ph5b/gate-strip.png",
+    "seconds": 0.42
+  }
+}

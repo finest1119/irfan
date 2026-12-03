@@ -1,0 +1,190 @@
+{
+  "module": "build.shotcrete_coat",
+  "frames": 127,
+  "fps": 30,
+  "resolution": [
+    270,
+    480
+  ],
+  "engine": "Cycles CPU",
+  "samples": 12,
+  "render_seconds": 17.8,
+  "material_samples": [
+    [
+      1,
+      0.88371
+    ],
+    [
+      33,
+      43.54211
+    ],
+    [
+      64,
+      107.37065
+    ],
+    [
+      95,
+      166.35075
+    ],
+    [
+      127,
+      193.53801
+    ]
+  ],
+  "plan": {
+    "cuts": [],
+    "whips": [],
+    "occluded": [],
+    "process_shots": [
+      [
+        1,
+        127,
+        "build/shotcrete_coat"
+      ]
+    ],
+    "process_regions": {
+      "build/shotcrete_coat": [
+        0.34844061732292175,
+        0.3047153949737549,
+        0.9631986618041992,
+        0.6320987641811371
+      ]
+    }
+  },
+  "strip_frames": [
+    1,
+    9,
+    16,
+    23,
+    31,
+    39,
+    46,
+    53,
+    61,
+    69,
+    76,
+    83,
+    91,
+    99,
+    106,
+    113,
+    121,
+    127
+  ],
+  "gate_exit": {
+    "3a": 0,
+    "3a_core": 0,
+    "3b": 0
+  },
+  "lint": {
+    "status": "PASS",
+    "builder": "/Users/irfan/Documents/Facebook & Youtube Monetisation/irfan/pipeline/blender/anim_lib/build/shotcrete_coat.py",
+    "blend": null,
+    "tolerance": 2,
+    "plan": {
+      "cuts": [],
+      "whips": [],
+      "occluded": [],
+      "process_shots": [
+        [
+          1,
+          127,
+          "build/shotcrete_coat"
+        ]
+      ],
+      "process_regions": {
+        "build/shotcrete_coat": [
+          0.34844061732292175,
+          0.3047153949737549,
+          0.9631986618041992,
+          0.6320987641811371
+        ]
+      }
+    },
+    "findings": [],
+    "definitions": [],
+    "failed": 0,
+    "allowed": 0,
+    "unresolved": 0
+  },
+  "core_lint": {
+    "status": "PASS",
+    "builder": "/Users/irfan/Documents/Facebook & Youtube Monetisation/irfan/pipeline/blender/anim_lib/core.py",
+    "blend": null,
+    "tolerance": 2,
+    "plan": {
+      "cuts": [],
+      "whips": [],
+      "occluded": [],
+      "process_shots": [
+        [
+          1,
+          127,
+          "build/shotcrete_coat"
+        ]
+      ],
+      "process_regions": {
+        "build/shotcrete_coat": [
+          0.34844061732292175,
+          0.3047153949737549,
+          0.9631986618041992,
+          0.6320987641811371
+        ]
+      }
+    },
+    "findings": [],
+    "definitions": [],
+    "failed": 0,
+    "allowed": 0,
+    "unresolved": 0
+  },
+  "smoothness": {
+    "status": "PASS",
+    "source": "/Users/irfan/Documents/Facebook & Youtube Monetisation/irfan/pipeline/blender/anim_lib/_tests/shotcrete_coat/proof-0ysqf9s8/frames",
+    "frames": 127,
+    "first": 1,
+    "last": 127,
+    "fps": 30.0,
+    "thresholds": {
+      "factor": 3.5,
+      "floor": 8,
+      "radius": 6,
+      "flank_factor": 1.7,
+      "process_factor": 2.625,
+      "context_radius": 3,
+      "context_factor": 1.4,
+      "context_tile_radius": 2,
+      "process_tile_radius": 1,
+      "step_retention": 0.5,
+      "flash_return": 0.12,
+      "dead_floor": 0.35,
+      "dead_frames": 12
+    },
+    "plan": {
+      "cuts": [],
+      "whips": [],
+      "occluded": [],
+      "process_shots": [
+        [
+          1,
+          127,
+          "build/shotcrete_coat"
+        ]
+      ],
+      "process_regions": {
+        "build/shotcrete_coat": [
+          0.34844061732292175,
+          0.3047153949737549,
+          0.9631986618041992,
+          0.6320987641811371
+        ]
+      }
+    },
+    "tolerance": 2,
+    "flags": [],
+    "excluded_frames": 0,
+    "suppressed": [],
+    "strip": "/Users/irfan/Documents/Facebook & Youtube Monetisation/irfan/pipeline/blender/anim_lib/_tests/shotcrete_coat/proof-0ysqf9s8/gate-strip.png",
+    "seconds": 0.53
+  }
+}

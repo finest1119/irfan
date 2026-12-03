@@ -1,0 +1,182 @@
+{
+  "module": "flow.groundwater_seep",
+  "frames": 69,
+  "fps": 30,
+  "resolution": [
+    270,
+    480
+  ],
+  "engine": "Cycles CPU",
+  "samples": 12,
+  "render_seconds": 17.72,
+  "material_samples": [
+    [
+      1,
+      0.0
+    ],
+    [
+      18,
+      0.10582
+    ],
+    [
+      35,
+      0.35801
+    ],
+    [
+      52,
+      0.6102
+    ],
+    [
+      69,
+      0.7841
+    ]
+  ],
+  "plan": {
+    "cuts": [],
+    "whips": [],
+    "occluded": [],
+    "process_shots": [
+      [
+        1,
+        69,
+        "flow/groundwater_seep"
+      ]
+    ],
+    "process_regions": {
+      "flow/groundwater_seep": [
+        0.03861919045448303,
+        0.3601260185241699,
+        0.9613805413246155,
+        0.6310317814350128
+      ]
+    }
+  },
+  "strip_frames": [
+    1,
+    9,
+    16,
+    23,
+    31,
+    39,
+    46,
+    53,
+    61,
+    69
+  ],
+  "gate_exit": {
+    "3a": 0,
+    "3a_core": 0,
+    "3b": 0
+  },
+  "lint": {
+    "status": "PASS",
+    "builder": "/Users/irfan/Documents/Facebook & Youtube Monetisation/irfan/pipeline/blender/anim_lib/flow/groundwater_seep.py",
+    "blend": null,
+    "tolerance": 2,
+    "plan": {
+      "cuts": [],
+      "whips": [],
+      "occluded": [],
+      "process_shots": [
+        [
+          1,
+          69,
+          "flow/groundwater_seep"
+        ]
+      ],
+      "process_regions": {
+        "flow/groundwater_seep": [
+          0.03861919045448303,
+          0.3601260185241699,
+          0.9613805413246155,
+          0.6310317814350128
+        ]
+      }
+    },
+    "findings": [],
+    "definitions": [],
+    "failed": 0,
+    "allowed": 0,
+    "unresolved": 0
+  },
+  "core_lint": {
+    "status": "PASS",
+    "builder": "/Users/irfan/Documents/Facebook & Youtube Monetisation/irfan/pipeline/blender/anim_lib/core.py",
+    "blend": null,
+    "tolerance": 2,
+    "plan": {
+      "cuts": [],
+      "whips": [],
+      "occluded": [],
+      "process_shots": [
+        [
+          1,
+          69,
+          "flow/groundwater_seep"
+        ]
+      ],
+      "process_regions": {
+        "flow/groundwater_seep": [
+          0.03861919045448303,
+          0.3601260185241699,
+          0.9613805413246155,
+          0.6310317814350128
+        ]
+      }
+    },
+    "findings": [],
+    "definitions": [],
+    "failed": 0,
+    "allowed": 0,
+    "unresolved": 0
+  },
+  "smoothness": {
+    "status": "PASS",
+    "source": "/Users/irfan/Documents/Facebook & Youtube Monetisation/irfan/pipeline/blender/anim_lib/_tests/groundwater_seep/proof-t9ir0k_u/frames",
+    "frames": 69,
+    "first": 1,
+    "last": 69,
+    "fps": 30.0,
+    "thresholds": {
+      "factor": 3.5,
+      "floor": 8,
+      "radius": 6,
+      "flank_factor": 1.7,
+      "process_factor": 2.625,
+      "context_radius": 3,
+      "context_factor": 1.4,
+      "context_tile_radius": 2,
+      "process_tile_radius": 1,
+      "step_retention": 0.5,
+      "flash_return": 0.12,
+      "dead_floor": 0.35,
+      "dead_frames": 12
+    },
+    "plan": {
+      "cuts": [],
+      "whips": [],
+      "occluded": [],
+      "process_shots": [
+        [
+          1,
+          69,
+          "flow/groundwater_seep"
+        ]
+      ],
+      "process_regions": {
+        "flow/groundwater_seep": [
+          0.03861919045448303,
+          0.3601260185241699,
+          0.9613805413246155,
+          0.6310317814350128
+        ]
+      }
+    },
+    "tolerance": 2,
+    "flags": [],
+    "excluded_frames": 0,
+    "suppressed": [],
+    "strip": "/Users/irfan/Documents/Facebook & Youtube Monetisation/irfan/pipeline/blender/anim_lib/_tests/groundwater_seep/proof-t9ir0k_u/gate-strip.png",
+    "seconds": 0.53
+  }
+}

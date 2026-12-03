@@ -1,0 +1,235 @@
+{
+  "module": "fx.pressure_arrows",
+  "frames": 136,
+  "fps": 30,
+  "resolution": [
+    270,
+    480
+  ],
+  "engine": "Cycles CPU",
+  "samples": 12,
+  "render_seconds": 57.5,
+  "material_samples": [
+    [
+      1,
+      0.0
+    ],
+    [
+      35,
+      0.41474
+    ],
+    [
+      69,
+      0.89172
+    ],
+    [
+      102,
+      1.34536
+    ],
+    [
+      136,
+      1.845
+    ]
+  ],
+  "plan": {
+    "cuts": [],
+    "whips": [],
+    "occluded": [],
+    "process_shots": [
+      [
+        1,
+        71,
+        "fx/pressure_arrows"
+      ],
+      [
+        71,
+        136,
+        "fx/pressure_arrows.2"
+      ]
+    ],
+    "process_regions": {
+      "fx/pressure_arrows": [
+        0.06272155046463013,
+        0.3092194199562073,
+        0.9372784495353699,
+        0.7167299687862396
+      ],
+      "fx/pressure_arrows.2": [
+        0.06272155046463013,
+        0.3092194199562073,
+        0.9372784495353699,
+        0.7167299687862396
+      ]
+    }
+  },
+  "strip_frames": [
+    1,
+    9,
+    16,
+    23,
+    31,
+    39,
+    46,
+    53,
+    61,
+    69,
+    76,
+    83,
+    91,
+    99,
+    106,
+    113,
+    121,
+    129,
+    136
+  ],
+  "gate_exit": {
+    "3a": 0,
+    "3a_core": 0,
+    "3b": 0
+  },
+  "lint": {
+    "status": "PASS",
+    "builder": "/Users/irfan/Documents/Facebook & Youtube Monetisation/irfan/pipeline/blender/anim_lib/fx/pressure_arrows.py",
+    "blend": null,
+    "tolerance": 2,
+    "plan": {
+      "cuts": [],
+      "whips": [],
+      "occluded": [],
+      "process_shots": [
+        [
+          1,
+          71,
+          "fx/pressure_arrows"
+        ],
+        [
+          71,
+          136,
+          "fx/pressure_arrows.2"
+        ]
+      ],
+      "process_regions": {
+        "fx/pressure_arrows": [
+          0.06272155046463013,
+          0.3092194199562073,
+          0.9372784495353699,
+          0.7167299687862396
+        ],
+        "fx/pressure_arrows.2": [
+          0.06272155046463013,
+          0.3092194199562073,
+          0.9372784495353699,
+          0.7167299687862396
+        ]
+      }
+    },
+    "findings": [],
+    "definitions": [],
+    "failed": 0,
+    "allowed": 0,
+    "unresolved": 0
+  },
+  "core_lint": {
+    "status": "PASS",
+    "builder": "/Users/irfan/Documents/Facebook & Youtube Monetisation/irfan/pipeline/blender/anim_lib/core.py",
+    "blend": null,
+    "tolerance": 2,
+    "plan": {
+      "cuts": [],
+      "whips": [],
+      "occluded": [],
+      "process_shots": [
+        [
+          1,
+          71,
+          "fx/pressure_arrows"
+        ],
+        [
+          71,
+          136,
+          "fx/pressure_arrows.2"
+        ]
+      ],
+      "process_regions": {
+        "fx/pressure_arrows": [
+          0.06272155046463013,
+          0.3092194199562073,
+          0.9372784495353699,
+          0.7167299687862396
+        ],
+        "fx/pressure_arrows.2": [
+          0.06272155046463013,
+          0.3092194199562073,
+          0.9372784495353699,
+          0.7167299687862396
+        ]
+      }
+    },
+    "findings": [],
+    "definitions": [],
+    "failed": 0,
+    "allowed": 0,
+    "unresolved": 0
+  },
+  "smoothness": {
+    "status": "PASS",
+    "source": "/Users/irfan/Documents/Facebook & Youtube Monetisation/irfan/pipeline/blender/anim_lib/_tests/pressure_arrows/proof-hsf_4o3l/frames",
+    "frames": 136,
+    "first": 1,
+    "last": 136,
+    "fps": 30.0,
+    "thresholds": {
+      "factor": 3.5,
+      "floor": 8,
+      "radius": 6,
+      "flank_factor": 1.7,
+      "process_factor": 2.625,
+      "context_radius": 3,
+      "context_factor": 1.4,
+      "context_tile_radius": 2,
+      "process_tile_radius": 1,
+      "step_retention": 0.5,
+      "flash_return": 0.12,
+      "dead_floor": 0.35,
+      "dead_frames": 12
+    },
+    "plan": {
+      "cuts": [],
+      "whips": [],
+      "occluded": [],
+      "process_shots": [
+        [
+          1,
+          71,
+          "fx/pressure_arrows"
+        ],
+        [
+          71,
+          136,
+          "fx/pressure_arrows.2"
+        ]
+      ],
+      "process_regions": {
+        "fx/pressure_arrows": [
+          0.06272155046463013,
+          0.3092194199562073,
+          0.9372784495353699,
+          0.7167299687862396
+        ],
+        "fx/pressure_arrows.2": [
+          0.06272155046463013,
+          0.3092194199562073,
+          0.9372784495353699,
+          0.7167299687862396
+        ]
+      }
+    },
+    "tolerance": 2,
+    "flags": [],
+    "excluded_frames": 0,
+    "suppressed": [],
+    "strip": "/Users/irfan/Documents/Facebook & Youtube Monetisation/irfan/pipeline/blender/anim_lib/_tests/pressure_arrows/proof-hsf_4o3l/gate-strip.png",
+    "seconds": 0.6
+  }
+}

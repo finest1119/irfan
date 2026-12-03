@@ -1,0 +1,232 @@
+{
+  "module": "rigid.balance_beam",
+  "frames": 109,
+  "fps": 30,
+  "resolution": [
+    270,
+    480
+  ],
+  "engine": "Cycles CPU",
+  "samples": 12,
+  "render_seconds": 8.58,
+  "material_samples": [
+    [
+      1,
+      15.0
+    ],
+    [
+      28,
+      5.85471
+    ],
+    [
+      55,
+      -0.81221
+    ],
+    [
+      82,
+      -11.3204
+    ],
+    [
+      109,
+      -19.0
+    ]
+  ],
+  "plan": {
+    "cuts": [],
+    "whips": [],
+    "occluded": [],
+    "process_shots": [
+      [
+        1,
+        51,
+        "rigid/balance_beam"
+      ],
+      [
+        51,
+        109,
+        "rigid/balance_beam.2"
+      ]
+    ],
+    "process_regions": {
+      "rigid/balance_beam": [
+        0.06564326584339142,
+        0.3756442666053772,
+        0.9343567490577698,
+        0.613181859254837
+      ],
+      "rigid/balance_beam.2": [
+        0.06564326584339142,
+        0.3756442666053772,
+        0.9343567490577698,
+        0.613181859254837
+      ]
+    }
+  },
+  "strip_frames": [
+    1,
+    9,
+    16,
+    23,
+    31,
+    39,
+    46,
+    53,
+    61,
+    69,
+    76,
+    83,
+    91,
+    99,
+    106,
+    109
+  ],
+  "gate_exit": {
+    "3a": 0,
+    "3a_core": 0,
+    "3b": 0
+  },
+  "lint": {
+    "status": "PASS",
+    "builder": "/Users/irfan/Documents/Facebook & Youtube Monetisation/irfan/pipeline/blender/anim_lib/rigid/balance_beam.py",
+    "blend": null,
+    "tolerance": 2,
+    "plan": {
+      "cuts": [],
+      "whips": [],
+      "occluded": [],
+      "process_shots": [
+        [
+          1,
+          51,
+          "rigid/balance_beam"
+        ],
+        [
+          51,
+          109,
+          "rigid/balance_beam.2"
+        ]
+      ],
+      "process_regions": {
+        "rigid/balance_beam": [
+          0.06564326584339142,
+          0.3756442666053772,
+          0.9343567490577698,
+          0.613181859254837
+        ],
+        "rigid/balance_beam.2": [
+          0.06564326584339142,
+          0.3756442666053772,
+          0.9343567490577698,
+          0.613181859254837
+        ]
+      }
+    },
+    "findings": [],
+    "definitions": [],
+    "failed": 0,
+    "allowed": 0,
+    "unresolved": 0
+  },
+  "core_lint": {
+    "status": "PASS",
+    "builder": "/Users/irfan/Documents/Facebook & Youtube Monetisation/irfan/pipeline/blender/anim_lib/core.py",
+    "blend": null,
+    "tolerance": 2,
+    "plan": {
+      "cuts": [],
+      "whips": [],
+      "occluded": [],
+      "process_shots": [
+        [
+          1,
+          51,
+          "rigid/balance_beam"
+        ],
+        [
+          51,
+          109,
+          "rigid/balance_beam.2"
+        ]
+      ],
+      "process_regions": {
+        "rigid/balance_beam": [
+          0.06564326584339142,
+          0.3756442666053772,
+          0.9343567490577698,
+          0.613181859254837
+        ],
+        "rigid/balance_beam.2": [
+          0.06564326584339142,
+          0.3756442666053772,
+          0.9343567490577698,
+          0.613181859254837
+        ]
+      }
+    },
+    "findings": [],
+    "definitions": [],
+    "failed": 0,
+    "allowed": 0,
+    "unresolved": 0
+  },
+  "smoothness": {
+    "status": "PASS",
+    "source": "/Users/irfan/Documents/Facebook & Youtube Monetisation/irfan/pipeline/blender/anim_lib/_tests/balance_beam/proof-4muxjwh_/frames",
+    "frames": 109,
+    "first": 1,
+    "last": 109,
+    "fps": 30.0,
+    "thresholds": {
+      "factor": 3.5,
+      "floor": 8,
+      "radius": 6,
+      "flank_factor": 1.7,
+      "process_factor": 2.625,
+      "context_radius": 3,
+      "context_factor": 1.4,
+      "context_tile_radius": 2,
+      "process_tile_radius": 1,
+      "step_retention": 0.5,
+      "flash_return": 0.12,
+      "dead_floor": 0.35,
+      "dead_frames": 12
+    },
+    "plan": {
+      "cuts": [],
+      "whips": [],
+      "occluded": [],
+      "process_shots": [
+        [
+          1,
+          51,
+          "rigid/balance_beam"
+        ],
+        [
+          51,
+          109,
+          "rigid/balance_beam.2"
+        ]
+      ],
+      "process_regions": {
+        "rigid/balance_beam": [
+          0.06564326584339142,
+          0.3756442666053772,
+          0.9343567490577698,
+          0.613181859254837
+        ],
+        "rigid/balance_beam.2": [
+          0.06564326584339142,
+          0.3756442666053772,
+          0.9343567490577698,
+          0.613181859254837
+        ]
+      }
+    },
+    "tolerance": 2,
+    "flags": [],
+    "excluded_frames": 0,
+    "suppressed": [],
+    "strip": "/Users/irfan/Documents/Facebook & Youtube Monetisation/irfan/pipeline/blender/anim_lib/_tests/balance_beam/proof-4muxjwh_/gate-strip.png",
+    "seconds": 0.42
+  }
+}
