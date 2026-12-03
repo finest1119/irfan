@@ -173,6 +173,8 @@ Copy this common list into **both** reports. Tick each item against a named shee
 
 ## Book, confirm, comment and log
 
+Pick the time with the **posting windows** in AGENTS.md (Release section): the earliest time ≥ now + 15 min inside an open window for that Page, one reel per window, ≥2.5 h apart.
+
 1. Prepare `<keyword>.post.md` with `## Facebook caption`, hashtags, `## Engagement comment` and sources. Use eight WJH hashtags. For BM use the Page hashtag plus one or two topic tags. Keep the engagement question in the Page comment.
 2. Before each booking or retry, use the publishing machine's Page-scoped client. Check `tools.fb_schedule_reel.call("GET", "me", fields="id,name")` and configured `PAGE`. Match the identity to AGENTS.md. Paginate both `/<page-id>/scheduled_posts` and `/<page-id>/video_reels`. Reconcile caption, slot and IDs with the posting/build logs, CODEX-LOG and local receipts. Hold an occupied or uncertain slot. Retain the original ID for an existing match.
 3. Book the clear slot as Public with the winning cover. Run `python3 tools/fb_schedule_reel.py "$fb_copy" "$post" "$when" --thumb "$cover"` on the proper Page identity. Use the dedicated BM client on Dell. Use the illustration label in the picture. Opt in to the platform AI flag only for photorealistic real people or real-event footage.
