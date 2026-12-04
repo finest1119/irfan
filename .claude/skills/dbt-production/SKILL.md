@@ -78,10 +78,10 @@ Worked shape (Kabel Jambatan Pulau Pinang, published 3 Dec):
 
 ## 6. Storyboard and scene plan
 
-Complete script, settings and full storyboard before audio or production render; record version, reviewer and QC verdict for muted hook, cause-effect and close.
+**Production order (Irfan, 4 Dec 2026):** Confirm the written script, settings and written storyboard first. Do **not** render stills yet. Record the production voiceover from that confirmed script. Then make the G2 stills timed to the locked VO. Then animate G3 from those stills and that VO, then G4. If the script changes after the VO exists, re-record the VO before new stills or animation. Written panels are not stills. Written script, settings and written storyboard still have to be confirmed before that audio. Record version, reviewer and QC verdict for muted hook, cause-effect and close.
 - Per line: VO, location, start subject, camera path, destination, new evidence, transition. Keep one location landmark while the camera enters a hidden mechanism.
 - **Cutaway decision per beat** (`pipeline/cutaway/cutlib.py`), or why the exterior explains it. Cut faces slightly oblique so side openings read.
-- Process shots: stages 0/25/50/75/100 %, contact, debris, frames.
+- Process shots: stages 0/25/50/75/100 %, contact, debris, frames. Treat frame counts as estimates until the VO is locked, then retime them to that take.
 - Show date, state and "Ilustrasi 3D" at the opening. Phone-size muted review; hook or mechanism change reopens review.
 
 ## 7. 3D look
@@ -111,6 +111,8 @@ ME render/animation quality, Malaysian settings. Build from `pipeline/quality/me
 
 **Fast motion (4 Dec 2026):** a mechanical cycle (gantry advance, cable tensioning, cable-car haul, jack stroke) takes 0.5–1.5 s on screen; speed real machines 2–4×; stages ≤1.5 s; **no slow push-ins or drifts** (this replaces STYLE.md's "gerak masuk perlahan"); eased, no pops; readable at 4 fps.
 
+**Self-assembly builds (Irfan, 4 Dec 2026):** anything built or any process running assembles itself, Agro Buff style: parts fly or slide in, get fastened, the result works; each part lands in 0.5–1.5 s, eased, no pops. No human model does the building; a human may stand idle or react to one side, or be left out. No hand/IK contact rigs for build steps.
+
 1. Module from `pipeline/blender/anim_lib/REGISTRY.md`; stages, frames, contact, debris; `build(scene, target, first, last, registry=timeline, ...)`, one `CutRegistry`.
 2. Continuous eased 0→1 progress every frame; no stepped states.
 3. Visibility/CONSTANT keys only on declared cuts/whips/occlusions in `gate-plan.json`.
@@ -138,7 +140,7 @@ ffmpeg -v error -ss "$shot_start" -t "$shot_seconds" -i "$episode/animatic.mp4" 
 
 ## 11. Voice and TTS
 
-- Approved BM v2 pilot voice via Dell REST TTS; generate only after storyboard pass.
+- Approved BM v2 pilot voice via Dell REST TTS. Generate after the written script and written storyboard are confirmed, and **before** any G2 stills. Time the stills and the animatic to the recorded take. If the script changes after this VO, re-record it.
 - Speech joins 0.3–0.4 s; fix pauses >1.2 s. Let the last drip, meter tick or click answer before music.
 - Ambience + SFX via `pipeline/quality/sfx.py`, ducked under the voice.
 
@@ -151,7 +153,7 @@ ffmpeg -v error -ss "$shot_start" -t "$shot_seconds" -i "$episode/animatic.mp4" 
 
 - EEVEE default (overrides STYLE.md's Cycles look): RT + fast GI, AgX, motion blur, 48 spp (32–64), 30 fps, 1080×1920; animatic ~16 spp.
 - Cycles only on hero close-ups, ≤10 % of frames, cut-to-cut ranges in the preflight, A/B first.
-- Dell: OptiX then CUDA. Several jobs allowed (4 Dec 2026) but **combined VRAM ≤3.6 GB of 4 GB** — check `nvidia-smi`; else CPU or queue. Full Access granted by Irfan locally.
+- Dell: OptiX then CUDA. Several jobs allowed (4 Dec 2026) but **combined VRAM ≤3.7 GB (fill to it, ~0.3 GB headroom; extra jobs run on CPU in parallel) of 4 GB** — check `nvidia-smi`; else CPU or queue. Full Access granted by Irfan locally.
 - RunPod only if the chief assigns it (`pipeline/quality/REMOTE-RENDER.md`, `--max-usd` always).
 
 ## 14. ME-Gate G0–G4 + QC
@@ -159,9 +161,9 @@ ffmpeg -v error -ss "$shot_start" -t "$shot_seconds" -i "$episode/animatic.mp4" 
 | Gate | Builder does | Chief checks |
 |---|---|---|
 | G0 | CSV row; ME quality refs per beat in `REF-PACK.md`; mechanism source; opening/closing evidence. | — |
-| G1 | BM script ≥8/10, chain map, panels, shot list, assets, engine ranges. | Facts, chain, hook |
-| **G2 STOP** | 540×960 EEVEE stills per beat beside ME refs + 4 fps proofs. | Look, landmark, hook |
-| G3 | Voiced animatic; 3a/3b/3c. | Motion, timing |
+| G1 | BM script ≥8/10, chain map, written panels, shot list, assets, engine ranges. No stills. Mark frame timings as estimates until the VO is locked. | Facts, chain, hook |
+| **G2 STOP** | Only after the production VO is locked. 540×960 EEVEE stills per beat, timed to that VO, beside ME refs + 4 fps proofs. | Look, landmark, hook, stills match the VO |
+| G3 | From the locked stills and VO: voiced animatic; 3a/3b/3c. | Motion, timing, picture matches VO |
 | G4 | 1080×1920 render. | Counts, device |
 | **QC STOP** | Assembly; master + FB copy. | Final verdict |
 
@@ -230,6 +232,6 @@ Book Public with the winning cover through the DBT client (same arguments as `to
 
 - No topics outside DBT.csv; no trend scouting; no non-chain structure.
 - No Bar; no "kau/korang"; no narrator questions, tengok/nampak, CTA.
-- No slow push-ins or drifts; no pops; no Cycles >10 %; no VRAM >3.6 GB combined.
+- No slow push-ins or drifts; no pops; no Cycles >10 %; no VRAM >3.7 GB combined.
 - No booking through the SME identity; no booking without `me` = DBT; no AI label by default.
 - No WhatsApp; never open, print or commit `.env*` files.

@@ -81,11 +81,11 @@ Mandatory (`research/SCRIPT-RULES.md`, 1 Dec 2026):
 
 ## 6. Storyboard and scene plan
 
-Finish script, settings, scene plan and storyboard **before** production voice or renders.
+**Production order (Irfan, 4 Dec 2026):** Confirm the written script, settings and written storyboard first. Do **not** render stills yet. Record the production voiceover from that confirmed script. Then make the G2 stills timed to the locked VO. Then animate G3 from those stills and that VO, then G4. If the script changes after the VO exists, re-record the VO before new stills or animation. Written panels are not stills. Written script, settings, scene plan and written storyboard still have to be confirmed before that VO.
 - Write each voice line beside its visible evidence. Per row: VO cue, location, start subject, travel path, destination, new evidence, transition.
 - Opening state, change and consequence are separate panels; the last panel answers the first.
 - **Cutaway decision per beat:** hidden mechanism → CUTAWAY (section, x-ray/glass, peel-away via `pipeline/cutaway/cutlib.py`), otherwise write why the exterior explains it.
-- Each process shot: stages 0/25/50/75/100 %, contact point, debris, duration in frames.
+- Each process shot: stages 0/25/50/75/100 %, contact point, debris, duration in frames. Treat frame counts as estimates until the VO is locked, then retime them to that take.
 - Watch 0–3 s muted at phone size: record the hook timestamp, what is visible and the question it creates. Record version, reviewer, verdict, fixes. A change to hook or mechanism reopens the review.
 - Deep reference: `research/mildly-elsewhere-13/PANDUAN-PRODUKSI.md`, `KAJIAN.md`, `bukti-kamera.jpg`.
 
@@ -120,6 +120,8 @@ Build from `pipeline/quality/me_kit.py` in Blender 5.3 (`Library()`, `set_format
 
 **Fast motion (4 Dec 2026):** one mechanical cycle 0.5–1.5 s on screen; speed real machines 2–4× if needed; each stage ≤1.5 s; no slow drifts or long holds unless the VO makes that point; eased, no pops; readable in a 4 fps strip.
 
+**Self-assembly builds (Irfan, 4 Dec 2026):** anything built or any process running assembles itself, Agro Buff style: parts fly or slide in, get fastened, the result works; each part lands in 0.5–1.5 s, eased, no pops. No human model does the building; a human may stand idle or react to one side, or be left out. No hand/IK contact rigs for build steps.
+
 1. Module from `pipeline/blender/anim_lib/REGISTRY.md` (`flow/liquid_level`, `flow/groundwater_seep`, `machine/pump`, `rigid/uplift`, `break/crack`, `fx/xray_fade`, `remove/dig`, `fill/gravel_pour`, `weather/rain`…).
 2. Stages 0/25/50/75/100 %, frames (visible s × 30, round up; Pool Pop's 1.8 s rise = 54 intervals), contact, debris. `build(scene, target, first, last, registry=timeline, ...)`, one `CutRegistry` per reel.
 3. Continuous 0→1 eased progress changing every frame; no stepped states.
@@ -149,7 +151,7 @@ ffmpeg -v error -ss "$shot_start" -t "$shot_seconds" -i "$episode/animatic.mp4" 
 
 ## 11. Voice and TTS
 
-- Sadaltager, US English. Generate only after the storyboard passes; time narration, sound and edit to the action.
+- Sadaltager, US English. Generate after the written script and written storyboard are confirmed, and **before** any G2 stills. Time stills, narration, sound and edit to the recorded take. If the script changes after this VO, re-record it.
 - Speech joins 0.3–0.4 s; fix pauses >1.2 s. Carry a causal phrase across a move; time the next phrase to the first evidence on arrival.
 - Ambience bed + scene SFX via `pipeline/quality/sfx.py`, ducked under the voice; contact SFX on the contact frame.
 
@@ -163,7 +165,7 @@ ffmpeg -v error -ss "$shot_start" -t "$shot_seconds" -i "$episode/animatic.mp4" 
 
 - **EEVEE default:** ray tracing + fast GI, AgX, motion blur (shutter 0.35), 48 spp (32–64), 30 fps, 1080×1920; animatic ~16 spp at 540×960.
 - **Cycles** (adaptive, OIDN; ~64 spp animation, 128–256 hero stills) only on hero water/glass/material close-ups, **≤10 % of frames**; ranges start-inclusive/stop-exclusive, each starting and ending on a cut or whip, listed in the preflight; A/B one still first. Pool Pop: [1716, 1754) + [1930, 2043) = 6.75 %.
-- **Asus:** OptiX then CUDA. Laptops may run several jobs at once (4 Dec 2026) but keep **combined VRAM ≤3.6 GB of 4 GB** (≤3 GB per job): check `nvidia-smi` before starting another; if it won't fit, run it on CPU or queue it. Irfan grants Full Access in the local session.
+- **Asus:** OptiX then CUDA. Laptops may run several jobs at once (4 Dec 2026) but keep **combined VRAM ≤3.7 GB (fill to it, ~0.3 GB headroom; extra jobs run on CPU in parallel) of 4 GB** (≤3 GB per job): check `nvidia-smi` before starting another; if it won't fit, run it on CPU or queue it. Irfan grants Full Access in the local session.
 - **RunPod allowed for ED** (`tools/runpod_render.py`, `pipeline/quality/REMOTE-RENDER.md`):
   - Pack the blend (`bpy.ops.file.pack_all()`), upload via Drive (`--blend-url`) where possible; heavy outputs to `~/Renders`.
   - Hybrid: `--engine eevee --cycles-ranges <json>`; dry-run first with `--dry-run --est-*`.
@@ -176,9 +178,9 @@ ffmpeg -v error -ss "$shot_start" -t "$shot_seconds" -i "$episode/animatic.mp4" 
 | Gate | Builder does | Chief checks |
 |---|---|---|
 | G0 | Reference row + our changed story; `REF-PACK.md` row per beat (ME reel + timestamp, quality to match, our action, phone-size test); verify mechanism. | — |
-| G1 | Script ≥8/10, settings, panels, shot list, clocks, marks, stages, assets, engine ranges. | Facts, hook, payoff |
-| **G2 STOP** | 540×960 EEVEE stills from the episode scene, ≥1 per beat, beside ME refs at equal size + 4 fps proofs. | Look, contact, hook muted |
-| G3 | Voiced 540×960 animatic ~16 spp; 3a/3b; 3c strips. | Motion, timing |
+| G1 | Script ≥8/10, settings, written panels, shot list, marks, stages, assets, engine ranges. No stills. Mark clocks as estimates until the VO is locked. | Facts, hook, payoff |
+| **G2 STOP** | Only after the production VO is locked. 540×960 EEVEE stills from the episode scene, ≥1 per beat, timed to that VO, beside ME refs at equal size + 4 fps proofs. | Look, contact, hook muted, stills match the VO |
+| G3 | From the locked stills and VO: voiced 540×960 animatic ~16 spp; 3a/3b; 3c strips. | Motion, timing, picture matches VO |
 | G4 | 1080×1920 render; bake, pack, resume valid frames. | Counts, device, ranges |
 | **QC STOP** | Full assembly; master + FB copy. | Final sheets, cover, verdict |
 
@@ -256,6 +258,6 @@ ED books via Graph, Public, **no AI label** (`--ai-label` only for photoreal rea
 - No current-issue topics; no topics outside ED-REFS-500K/ED.csv; never reuse reference footage, frames or narration.
 - No Malaysian references; no WhatsApp; no Bar.
 - No narrator questions, labels, "watch/look", ending CTA; no grey groundwater.
-- No pops, stepped states or slow drifts; no Cycles >10 %; no VRAM over 3.6 GB combined.
+- No pops, stepped states or slow drifts; no Cycles >10 %; no VRAM over 3.7 GB (fill to it, ~0.3 GB headroom; extra jobs run on CPU in parallel) combined.
 - No RunPod without `--max-usd`; no A100/H100-class GPUs; never upload `.env*` files.
 - No booking unreconciled slots; no AI label by default; never open or print `.env*`.

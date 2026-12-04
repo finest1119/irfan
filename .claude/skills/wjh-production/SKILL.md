@@ -79,11 +79,11 @@ Mandatory (`research/SCRIPT-RULES.md`, approved 1 Dec 2026):
 
 ## 6. Storyboard and scene plan
 
-Finish script, settings, scene plan and full storyboard **before** production voice or any render.
+**Production order (Irfan, 4 Dec 2026):** Confirm the written script, settings and written storyboard first. Do **not** render stills yet. Record the production voiceover from that confirmed script. Then make the G2 stills timed to the locked VO. Then animate G3 from those stills and that VO, then G4. If the script changes after the VO exists, re-record the VO before new stills or animation. Written panels are not stills. Written script, settings, scene plan and written storyboard still have to be confirmed before that VO.
 - One row per line: VO cue, location, starting subject, travel path, destination, new evidence visible on arrival, transition. Carry the causal phrase across the move and land on its stressed word.
 - Show opening state, change and consequence as separate panels; show how the last scene answers the first.
 - **Cutaway decision on every beat:** a hidden mechanism (inside a machine, pipe, wall, ground, device) is marked CUTAWAY — section cut, x-ray/glass or peel-away with `pipeline/cutaway/cutlib.py`. Otherwise write why the exterior already explains it. A hidden beat with neither fails review.
-- Each process shot lists stages at 0/25/50/75/100 %, contact point, debris type and duration in frames.
+- Each process shot lists stages at 0/25/50/75/100 %, contact point, debris type and duration in frames. Treat frame counts as estimates until the VO is locked, then retime them to that take.
 - Test the panels at phone size, muted, captions off: a reviewer must say what happened, why a US/UK viewer cares and what question remains.
 - Record version, reviewer, verdict and fixes in the brief. A material change to hook or mechanism reopens the storyboard review.
 
@@ -119,6 +119,8 @@ Build from `pipeline/quality/me_kit.py` in Blender 5.3 (`kit.Library()`, `set_fo
 
 **Fast motion (Irfan, 4 Dec 2026):** one mechanical cycle (pump stroke, rotation, valve, lift) takes about 0.5–1.5 s on screen; speed real machines up 2–4× if needed; each process stage lasts ≤1.5 s; no slow drifts or long holds unless the VO is making that point; eased, no pops; every stage readable in a 4 fps strip.
 
+**Self-assembly builds (Irfan, 4 Dec 2026):** anything built or any process running assembles itself, Agro Buff style: parts fly or slide in, get fastened, the result works; each part lands in 0.5–1.5 s, eased, no pops. No human model does the building; a human may stand idle or react to one side, or be left out. No hand/IK contact rigs for build steps.
+
 1. Pick the module in `pipeline/blender/anim_lib/REGISTRY.md` (`flow/liquid_level`, `flow/groundwater_seep`, `machine/pump`, `rigid/uplift`, `break/crack`, `fx/xray_fade`, `weather/storm_sky`, `weather/rain`, `remove/dig`, `fill/gravel_pour`…).
 2. Write stages at 0/25/50/75/100 %, reference duration in frames (visible seconds × 30, round up), contact point, debris. Call `build(scene, target, first, last, registry=timeline, ...)` in target-local coords, +Z up, with ONE `CutRegistry` per reel.
 3. Drive every process 0→1 on eased Bézier curves that change every frame. No stepped states.
@@ -152,7 +154,7 @@ ffmpeg -v error -ss "$shot_start" -t "$shot_seconds" -i "$episode/animatic.mp4" 
 ## 11. Voice and TTS
 
 - Voice from section 1 rotation; log the voice and check the previous WJH reel's voice.
-- Generate production audio only after the storyboard passes. Time the animatic to the recorded take.
+- Generate production audio after the written script and written storyboard are confirmed, and **before** any G2 stills. Time the stills and the animatic to the recorded take. If the script changes after this VO, re-record it.
 - Speech joins ~0.3–0.4 s; fix pauses >1.2 s; log 0.75–1.2 s.
 - Continuous ambience bed + scene-matched SFX (wind, water, machinery, impacts, whooshes on whips) mixed with `pipeline/quality/sfx.py`, ducked under the voice (`pipeline/quality/SFX-PLAN.md`). Real library sounds first. Contact SFX on the contact frame.
 
@@ -178,9 +180,9 @@ Read `codex/ME-GATE.md` once; the gates are:
 | Gate | Builder does | Chief checks |
 |---|---|---|
 | G0 references | Story + 3 hooks; one `REF-PACK.md` row per beat: ME reel + timestamp, quality to match, our visible action, phone-size pass test. Verify core claim. | — |
-| G1 plan | Script ≥8/10, settings, all panels, shot list, beat clocks, camera marks, stages, asset IDs, engine ranges. | Facts, hook, payoff |
-| **G2 STOP** | Real 540×960 EEVEE stills from the episode scene, ≥1 per beat, beside its ME reference at equal phone size + 4 fps process proofs. | Look, scale, contact, hook muted. Verdict before G3. |
-| G3 motion | Voice-conformed 540×960 EEVEE animatic ~16 spp; gates 3a/3b; 3c strips. | Motion, timing, 3c strips. Verdict before G4. |
+| G1 plan | Script ≥8/10, settings, written panels, shot list, camera marks, stages, asset IDs, engine ranges. No stills. Mark beat clocks as estimates until the VO is locked. | Facts, hook, payoff |
+| **G2 STOP** | Only after the production VO is locked. Real 540×960 EEVEE stills from the episode scene, ≥1 per beat, timed to that VO, beside its ME reference at equal phone size + 4 fps process proofs. | Look, scale, contact, hook muted, stills match the VO. Verdict before G3. |
+| G3 motion | From the locked stills and VO: voice-conformed 540×960 EEVEE animatic ~16 spp; gates 3a/3b; 3c strips. | Motion, timing, picture matches VO, 3c strips. Verdict before G4. |
 | G4 render | 1080×1920 approved world and timing. | Frame counts, device, ranges |
 | **QC final STOP** | Voice, ambience, SFX, captions, plates, cover; master + FB copy. | Final sheets, cover, verdict |
 

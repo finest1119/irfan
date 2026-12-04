@@ -2,6 +2,12 @@
 
 > **Irfan, 4 Dec 2026: Bar is retired on every Page.** Wherever this file says "Bar", use a stock human presenter from the Mixamo/CC0 library (Malaysian look and dress). Keep the toon recipe, voice and story rules.
 
+> **Irfan, 4 Dec 2026: self-assembly builds.** Wherever this file says Bar/the presenter builds, hammers, fixes or fits something, the project assembles itself, Agro Buff style: parts fly or slide into place, get fastened, and the result works (each part ≈0.5–1.5 s, eased, no pops). The presenter is optional and only stands idle or reacts to one side. No hand/IK contact rigs for build steps.
+
+> **Irfan, 4 Dec 2026 20:29–20:34: cerita mesti develop dan related dari satu scene ke scene seterusnya.** Tiru cara Agro Buff. Jumpa masalah, bagitau solution, kemudian NAMAKAN solution tu. Setiap masalah keluar dari langkah sebelum, atau dari masa yang lalu, pada benda yang sama. Jangan masukkan benda yang tak related. Binaan mesti realistik: solution yang disebut kena nampak siap betul. Contoh fail, reban ayam v2: jaring dawai dikepit pada satu panel depan-kiri sahaja, sisi lain masih tiang kosong, ayam masih boleh keluar, kemudian cerita terus ke hujan. Jaring reban kena mengelilingi seluruh reban, bukan sekerat. “Jaring keliling tempat ayam mengais” ialah pagar laman, bukan dinding reban.
+
+> **Irfan, 4 Dec 2026 20:32: suara.** Guna Gemini 3.8 Flash TTS (`gemini-3.8-flash-tts`), bahasa ms-MY. Jangan guna Flash-Lite. Pilih suara yang lebih sesuai cakap Melayu. Jangan kunci nama suara sebelum dengar sampel pendek. Jika rate limit harian, teruskan dalam Gemini project baharu; jangan tunggu, jangan beli, jangan paparkan project ID atau key.
+
 # Anak Jati Kedah · buku produksi
 
 Bar the Builder bekerja di laman rumah Kedah. Satu episod ikut satu benda yang keluarga guna, dari tapak kosong hingga keluarga boleh guna hasilnya. Agro Buff ialah rujukan gaya persendirian. Semua projek, ayat, watak sampingan, model, gambar dan bunyi dibina untuk AJK. [Kajian dua reel](../research/agro-buff/KAJIAN.md)
@@ -19,15 +25,24 @@ Bar the Builder bekerja di laman rumah Kedah. Satu episod ikut satu benda yang k
 
 ## Bentuk cerita dan papan cerita
 
-**Acuan rumah untuk semua 20 binaan.** Pada frame pertama, tunjuk Bar, tapak asal, bahan yang belum dipasang dan haiwan atau tanaman yang menjadi subjek episod. Bar menyapa “Kalau korang…” dan menyebut hasil yang dijanjikan. Simpan pandangan binaan siap dan hasilnya untuk ucapan “Tahniah” di hujung. Dari janji itu, teruskan ke kerja pertama pada tapak yang sama.
+**Acuan rumah untuk semua 20 binaan, ikut cara Agro Buff.** Satu benda sahaja yang dibina dan ditambah sepanjang video. Tiada benda baru muncul tanpa sebab.
 
-Subjek hidup mesti hadir sejak mula dan mencetuskan masalah sepanjang binaan. Susun 7–9 pautan mengikut turutan kerja. Setiap “Tapi…” mesti boleh dilukis sebagai kejadian yang sudah berlaku pada haiwan atau tanaman, misalnya ayam menyelit di celah tiang atau sulur timun jatuh ke laluan. Selepas setiap “Jadi…”, tunjuk pembaikan Bar dan perubahan pada subjek yang sama. Kekalkan komponen yang sudah dipasang. Sebut nama barang apabila fungsinya kelihatan. Selit satu “Rupanya…” pada 40–80% cerita untuk menerangkan pilihan Bar. Akhiri ketika hasil sampai ke tangan dengan “Tahniah, korang dah berjaya siapkan [nama binaan].”
+1. **Hook, lebih kurang 5–8 s.** Setup murah atau mudah, nampak berjaya cepat. “Kalau korang… Hah, korang dah ada [hasil].” Subjek hidup, jika ada, hadir dari frame 1.
+2. **Gagal awal.** “Tapi…” dengan tanda masa (“esok pagi”, “tengah hari”, “satu malam”, “seminggu lepas tu”) dan sebab yang nampak. Jangan buang 13 saat setup sebelum masalah pertama.
+3. **Setiap beat lebih kurang 10–14 s, dan mesti related.** Masalah keluar dari solution atau dari masa yang lalu pada benda yang sama. Contoh Agro Buff: span basah terlucut dalam paip, baru net pot. Makan berlebih jadi ammonia, baru tukar air, air buangan jadi baja percuma. Setiap “Tapi…” ialah kejadian yang sudah berlaku, boleh dilukis. “Sebab…” jika perlu, tunjuk punca. “Jadi…” solution dibina atas benda yang sama, dan gambar mesti tunjuk solution tu siap secara realistik, menutup masalah tu. Jangan terus ke masalah seterusnya kalau solution belum selesai.
+4. **Namakan solution.** Lepas solution berfungsi, suara cakap “Itulah [nama 2–3 patah]” dan kad tajuk kuning besar muncul, lebih kurang 1.5 s, pada pandangan luas binaan dengan bahagian baru tu terpasang. Setiap solution dalam episod ada nama. Caption Facebook senarai nama yang sama, ikut turutan.
+5. **Satu keraguan penonton, sekali sahaja di tengah** (“Eh, tapi bukan ke…?”), dijawab, kemudian sambung ke masalah seterusnya. Ini pilihan, bukan wajib setiap episod. “Rupanya…” masih boleh dipakai jika ia menerangkan punca, bukan sebagai beat yang tak related.
+6. **Hujung.** Tunjuk hasil. Recap apa yang tak perlu. Label apa benda tu sudah jadi (“Tu [A], tu [B], tu [C] korang”). Jangan tutup dengan “Tahniah, korang dah berjaya…” semata-mata. Kekalkan komponen yang sudah dipasang sampai akhir.
 
-**Papan cerita.** Sediakan 12–16 panel. Catat saat, VO, gerak kamera, titik sentuh, perubahan yang kelihatan dan bunyi. Kekalkan satu tanda arah pada setiap pertukaran sudut. Bezakan hari binaan dengan hari tuaian atau kutipan. BM Malaysia santai, sekitar 2.4 perkataan/s, sasaran 100–140 s dalam had akhir 40–150 s. Simpan soalan interaksi di komen Page.
+**Semak related.** Untuk setiap panel, tulis dalam satu ayat: masalah ni datang dari mana, dan solution ni tutup masalah mana. Jika tak boleh jawab, panel tu buang atau tulis semula. Jangan masuk bayang, atap, bekas, pagar atau selak yang tiada sebab dari langkah sebelum.
+
+**Binaan realistik.** Apa yang VO sebut, gambar mesti tunjuk lengkap. Jaring, pagar, dinding, atap atau lantai yang sepatutnya keliling atau tutup satu ruang mesti mengelilingi atau menutup ruang tu, bukan sekerat panel. Close-up boleh tunjuk cara pasang, kemudian wide mesti tunjuk bahagian tu siap di semua sisi yang kena ditutup. Ayam, ikan atau tanaman tak boleh nampak masih terlepas melalui celah yang solution patut tutup.
+
+**Papan cerita.** Sediakan 12–16 panel. Catat saat, VO, masalah, solution, nama solution, gerak kamera, perubahan yang kelihatan dan bunyi. Kekalkan satu tanda arah pada setiap pertukaran sudut. Bezakan hari binaan dengan hari tuaian atau kutipan. BM Malaysia santai, sekitar 2.4 perkataan/s, sasaran 100–140 s dalam had akhir 40–150 s. Simpan soalan interaksi di komen Page.
 
 ## Pilot 1 · Reban ayam laman rumah
 
-Bar turunkan raga berisi lima ekor ayam penelur di laman kosong. Apabila rangka pertama berdiri, seekor menyelit keluar. Bar pasang jaring. Masalah seterusnya datang daripada tempat ayam berpijak, berteduh, tidur, bersarang, makan dan mengais. Beberapa pagi kemudian, ketika Bar mengucap “Tahniah”, barulah penonton nampak telur pertama dan seluruh reban siap. [Skrip BM, 14 panel dan kapsyen](briefs/2026-12-03-ajk-pilot-reban.md) · [Pelan 30 hari](calendar-30/AJK-KALENDAR.md)
+Bar turunkan raga berisi lima ekor ayam penelur di laman kosong. Apabila rangka pertama berdiri, seekor menyelit keluar. Jaring dawai kimpal dikepit mengelilingi seluruh reban, bukan satu panel, baru masalah tu selesai. Masalah seterusnya datang daripada tempat ayam berpijak, berteduh, tidur, bersarang, makan dan mengais. Beberapa pagi kemudian, tunjuk hasil, recap apa yang tak perlu, dan label apa reban tu sudah jadi. Jangan tutup dengan “Tahniah” semata-mata. [Skrip BM, 14 panel dan kapsyen](briefs/2026-12-03-ajk-pilot-reban.md) · [Pelan 30 hari](calendar-30/AJK-KALENDAR.md)
 
 ## Mini-topik kemudian · Hujan lebat, jerami kering
 
@@ -58,9 +73,9 @@ Komen Page selepas terbit: “Kat reban korang, bahagian mana paling cepat becak
 | Gate | Bukti yang perlu diserah |
 | --- | --- |
 | G0 | Pilih detik Agro Buff mengikut fungsi visual. Contoh rujukan peribadi: tong 0–3 s untuk gerak masuk, 6–8 s untuk cara membingkai gerak subjek; rak 25–34 s untuk nama bahagian. Catat sumber mekanisme, janji pembukaan dan bukti penutup. |
-| G1 | Skrip, settings, panel lengkap, masa anggaran, rujukan aset, kedudukan tangan dan tanda ujian sepadan. Semak subjek hidup pada frame pertama, kejadian yang mencetuskan setiap pembaikan dan kemunculan pertama hasil siap ketika “Tahniah”. |
+| G1 | Skrip, settings, panel lengkap, masa anggaran, rujukan aset dan tanda ujian sepadan. Semak subjek hidup pada frame pertama, hook 5–8 s kemudian gagal awal, setiap masalah related dengan langkah sebelum, setiap solution dinamakan “Itulah [nama]” dengan kad kuning, solution nampak siap secara realistik (bukan sekerat), dan hujung ada recap serta label, bukan “Tahniah” semata-mata. |
 | G2 · chief | Render 540 × 960 bagi setiap beat, pasang bersebelahan penanda aras peribadi pada saiz sama. Proses utama perlu strip 4 fps. Jalankan `tools/vision_qc.py`. Tunggu keputusan chief pada sheet. |
-| G3 | Animatik 540 × 960 dengan VO akhir. Laras gerak kepada suara. Lulus 3a/3b/3c untuk pop, kelancaran dan sentuhan. Pastikan air sampai ke tempat yang disebut. |
+| G3 | Animatik 540 × 960 dengan VO akhir. Laras gerak kepada suara. Lulus 3a/3b/3c untuk pop, kelancaran dan sentuhan. Pastikan air sampai ke tempat yang disebut. Fail jika gambar tak ikut VO, atau jika solution yang sepatutnya keliling atau tutup satu ruang nampak sekerat sahaja. Fail jika satu scene tak related dengan scene sebelum. |
 | G4 | Render scene diluluskan pada 1080 × 1920 / 30 fps dengan satu queue. Sambung frame sah; pastikan watermark, arah paip dan aliran kekal. |
 | QC · chief | Tonton sheet setiap 2 s dan dengar kedua-dua eksport. Ukur stream gambar, kapsyen, gap, cover telefon dan FB HEVC <10 MB. Jalankan QC penuh + vision. Hantar sheet akhir kepada chief. Mac hantar preview + cover dengan `tools/wa_send_reel.py --review` untuk kelulusan Irfan sebelum Dell menempah. [Aliran gate](ME-GATE.md) |
 
@@ -78,14 +93,14 @@ Sarang yang terlindung, beralas kering dan berbibir menyediakan tempat bertelur 
 
 Lima ekor ayam menunggu dalam raga ketika Bar mengukur tapak dan memasang rangka berpengaku.
 
-1. Seekor menyelit keluar dari rangka → kepit jaring dawai kimpal hingga ke bawah.
+1. Seekor menyelit keluar dari rangka → kepit jaring dawai kimpal mengelilingi seluruh reban, hingga ke bawah, bukan sekerat panel. Lepas wide tunjuk jaring sudah keliling, namakan solution tu.
 2. Lima ekor berhimpit di papan kering atas tanah becak → naikkan lantai dan pasang ramp berbilah.
 3. Ayam mengibas bulu terkena tempias → panjangkan cucur di atas jaring.
 4. Seekor tersisih semasa berebut tempat tidur → pasang tenggek yang muat kelima-limanya.
 5. Ayam tinggalkan lekuk terang apabila bayang melintas → pasang kotak sarang beralas di sudut redup pilihannya.
 6. Ayam menolak jerami ke belakang kotak. Bar merangkak untuk mencapai alas selepas ayam keluar → pasang pintu kutip dari lorong.
 7. Dedak terpelanting apabila ayam mengais → gantung penyuap setinggi dada ayam dan naikkan peminum.
-8. Ayam masuk mematuk sawi → pasang pagar laman berselak. Beberapa pagi kemudian, dedahkan telur dan reban siap semasa ucapan Tahniah.
+8. Ayam masuk mematuk sawi → pasang pagar laman berselak, dengan sebab dari langkah sebelum. Hujung: hasil, recap apa yang tak perlu, label apa reban tu sudah jadi. Setiap fix sepanjang senarai ni mesti dinamakan.
 
 ### 02 · Cili fertigasi empat polibeg
 
