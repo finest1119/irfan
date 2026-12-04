@@ -123,14 +123,15 @@ class TestValidation(Base):
     def test_microwave_mesh_is_w3(self):
         self.assertEqual(M.STOP_WORLD["macro_microwave_mesh"], "W3")
 
-    def test_word_count(self):
+    def test_flexible_word_count(self):
         s = sample()
         s["beats"][2]["text"] += " extra" * 60
-        self.assertFails(s, "word count")
-        s = sample()
-        for b in s["beats"]:
-            b["text"] = " ".join(b["text"].split()[:20])
-        self.assertFails(s, "word count")
+        self.assertEqual(self.problems(s), [])
+
+        short = sample()
+        short["beats"] = [short["beats"][0], next(b for b in short["beats"] if b["id"] == "twist"), short["beats"][-1]]
+        self.assertLess(sum(M.count_words(b["text"]) for b in short["beats"]), 200)
+        self.assertEqual(self.problems(short), [])
 
     def test_twist(self):
         s = sample()

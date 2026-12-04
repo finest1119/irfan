@@ -68,7 +68,6 @@ SPARK = ("teal", "amber", "ice", "off")
 
 OVERLAY_TYPES = ("card", "chips", "label", "big", "twist")
 MAX_OVERLAY_CHARS = 40
-WORD_RANGE = (200, 300)
 PASSTHROUGH_KEYS = ("sub", "sub_cue", "until", "at", "dx", "dy", "color", "y", "delay")
 
 BRANDS = ("Visa", "Mastercard", "American Express", "Amex", "Discover Card", "Apple", "iPhone", "Samsung",
@@ -240,8 +239,6 @@ def validate(script: dict, page: dict):
         if n_twist > 1:
             P.append("%s: more than one TWIST card" % tag)
 
-    if not (WORD_RANGE[0] <= total_words <= WORD_RANGE[1]):
-        P.append("word count %d outside %d-%d" % (total_words, WORD_RANGE[0], WORD_RANGE[1]))
     declared = script.get("word_count")
     if isinstance(declared, int) and abs(declared - total_words) > 3:
         W.append("declared word_count %d, counted %d (counted value is used)" % (declared, total_words))

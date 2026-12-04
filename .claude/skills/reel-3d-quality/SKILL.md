@@ -34,11 +34,12 @@ For Everyday Decoded from Water Tower onward, also apply the [ED production skil
 
 ## Animation SOP (Irfan approved 2 Dec 2026, all Pages)
 Why: Hill Fridge v2 animation popped (stepped states, no tool contact). Plan and status: [HANDOFF-ANIMATION-SOP.md](../../../HANDOFF-ANIMATION-SOP.md).
+- **Fast motion (Irfan, 4 Dec 2026, all Pages):** machines and processes move FAST like Mildly Elsewhere, never slow. One mechanical cycle (a pump stroke, a rotation, a valve open/close, a lift) completes in about 0.5–1.5 s on screen; speed real machines up 2–4× when needed (it's an illustration). Each process stage lasts ≤1.5 s, with no slow drifts or long holds unless the VO is making that point. Keep it eased and smooth (no pops), and keep every stage readable in a 4 fps strip. Fast motion saves screen time and holds attention, matching our fast camera moves.
 - **Continuous progress:** every on-screen process is driven by a 0→1 progress value with eased F-curves and changes every frame. No stepped states.
 - **No pops:** hide/show, visibility toggles or CONSTANT keys only on a declared cut, whip or behind an occluder.
 - **Contact:** when a tool touches material, the material changes at the contact point on the same frame.
 - **Debris and secondary motion:** debris/particles with gravity; machine sway, recoil, overshoot/settle, follow-through, staggered timing.
-- **Readable progress:** ≥3 progress stages readable in a 4 fps strip; process duration ≥ the ME equivalent (`pipeline/blender/anim_lib/TIMING.md` once written). Rough, irregular surfaces so progress shows.
+- **Readable progress:** ≥3 progress stages readable in a 4 fps strip; process duration ≈ the ME equivalent (fast, never slower) (`pipeline/blender/anim_lib/TIMING.md` once written). Rough, irregular surfaces so progress shows.
 - **Library first:** use `pipeline/blender/anim_lib/` modules (see its `REGISTRY.md`). A process with no module → build the module first, test it alone (low-res clip + 4 fps strip vs ME), pass the gates, register it. No custom pops in episode builders. Prefer physics sims (rigid body, cloth, fluid, Geometry Nodes simulation zones), baked before render.
 - **Shot list:** each process shot states stages (0/25/50/75/100 %), contact point, debris type and duration in frames.
 - **Gates before the final render (token-free Python):** (a) lint fails on hide/CONSTANT keys outside declared cut/whip frames; (b) animatic smoothness QC flags single-frame pops and dead zones; (c) chief signs off a 4 fps strip vs ME per process shot.

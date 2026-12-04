@@ -33,3 +33,10 @@ research/me-replica/ref*/
 
 # Real recorded SFX library (CC0 / public domain); re-fetch with pipeline/quality/fetch_sfx.py (list: pipeline/quality/sfx_library.json)
 assets/sfx/
+
+# Mixamo (Adobe) downloads: licence allows use in videos but not redistribution of raw files
+assets/mixamo/
+
+# render benchmark outputs (Phase 0)
+/bench/out/
+/bench/*.blend

@@ -1063,6 +1063,9 @@ def build_items(bc):
     return items, blur
 
 
+from page_watermark import episode_name, stamp
+
+
 def compose_frame(base, bc, items, caps, f, blur):
     """base: PIL RGB frame (any size) -> RGB 1080x1920 with overlays."""
     if base.size != (W, H):
@@ -1080,6 +1083,7 @@ def compose_frame(base, bc, items, caps, f, blur):
     cs = caps.at(bc.start + t)
     if cs is not None:
         paste(img, cs)
+    stamp(img, episode_name(bc.ep))
     return img.convert("RGB")
 
 

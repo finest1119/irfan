@@ -38,3 +38,12 @@ Source list: [page4/kita-buat-dia/TOPICS-20.md](../page4/kita-buat-dia/TOPICS-20
 
 ## SME (Dell)
 Paused until Irfan restarts it.
+
+### WJH backlog additions (research 1 Dec 2026, Sat 5 Dec set)
+- Wales warm-air rain, 1–2 Dec 2026 (amber warning, hills and rain-shadow mechanism). Picked for Sat slot 1, forecast-only. See research/2026-12-03-sat-set.md.
+- NASA Swift reentry over Sumatra, 4 Nov 2026, after the LINK rescue robot spun. Picked for Sat slot 2.
+- Route 15 mine sinkhole, Jefferson Township NJ, 20 Nov 2026. Picked for Sat slot 3. Recheck the reopening.
+- Voyager 1 one light-day from Earth, 18 Nov 2026. Picked for Sat slot 4. Future peg: one light-day from the **Sun** on 4 Feb 2027 (EarthSky).
+- Cape Cod Bay meteorite fall tracked by weather radar (fireball 30 May 2026; study item dated 9 Nov 2026, still under review). Watch for publication.
+- Iceberg A23a grounded again near South Georgia (Watchers listing, 5 Nov 2026, unverified). Watch for break-up news.
+- UK snow risk around 11 Dec 2026 (model-based forecast). Watch for a named storm from the 2026/27 list (Chloe, Finn, ...).

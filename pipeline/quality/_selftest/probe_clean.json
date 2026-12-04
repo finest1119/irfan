@@ -1,0 +1,27 @@
+{
+  "scene": "Scene",
+  "frames_sampled": [
+    1,
+    7,
+    13,
+    19,
+    24
+  ],
+  "settings": {
+    "every": 6,
+    "min_dist": 0.3,
+    "rays": 77,
+    "float_tol": 0.02,
+    "pen_tol": 0.01
+  },
+  "pass": true,
+  "summary": {
+    "camera_issue_frames": [],
+    "floating_objects": [],
+    "interpenetrating_pairs": []
+  },
+  "camera_clearance": [],
+  "floating": [],
+  "interpenetration": [],
+  "per_frame": {}
+}

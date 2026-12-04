@@ -1,0 +1,456 @@
+{
+  "status": "FAIL",
+  "source": "output/ed-hill-fridge/v2/frames",
+  "frames": 2317,
+  "first": 1,
+  "last": 2317,
+  "fps": 30.0,
+  "thresholds": {
+    "factor": 3.5,
+    "floor": 8,
+    "radius": 6,
+    "flank_factor": 1.7,
+    "process_factor": 2.625,
+    "context_radius": 3,
+    "context_factor": 1.4,
+    "context_tile_radius": 2,
+    "process_tile_radius": 1,
+    "step_retention": 0.5,
+    "flash_return": 0.12,
+    "dead_floor": 0.35,
+    "dead_frames": 12
+  },
+  "plan": {
+    "cuts": [],
+    "whips": [
+      [
+        1,
+        9
+      ],
+      [
+        63,
+        71
+      ],
+      [
+        126,
+        134
+      ],
+      [
+        735,
+        737
+      ],
+      [
+        894,
+        908
+      ],
+      [
+        1482,
+        1505
+      ],
+      [
+        1551,
+        1568
+      ],
+      [
+        1608,
+        1626
+      ],
+      [
+        1779,
+        1794
+      ],
+      [
+        1822,
+        1842
+      ],
+      [
+        2052,
+        2058
+      ]
+    ],
+    "occluded": [
+      [
+        281,
+        298
+      ],
+      [
+        441,
+        441
+      ],
+      [
+        597,
+        609
+      ],
+      [
+        1963,
+        1988
+      ],
+      [
+        2171,
+        2190
+      ]
+    ],
+    "process_regions": {
+      "S01 dig": [
+        0.38,
+        0.27,
+        1,
+        0.66
+      ],
+      "S09 membrane": [
+        0.02,
+        0.45,
+        0.98,
+        0.65
+      ],
+      "S10 backfill": [
+        0.13,
+        0.31,
+        0.83,
+        0.7
+      ]
+    },
+    "process_shots": [
+      [
+        1,
+        38,
+        "S01 dig"
+      ],
+      [
+        609,
+        674,
+        "S09 membrane"
+      ],
+      [
+        674,
+        737,
+        "S10 backfill"
+      ]
+    ]
+  },
+  "tolerance": 2,
+  "flags": [
+    {
+      "kind": "POP",
+      "pattern": "step",
+      "start": 12,
+      "end": 12,
+      "tile": [
+        6,
+        7
+      ],
+      "delta": 87.969,
+      "median": 1.053,
+      "global_mad": 10.663,
+      "grid_max": 87.969,
+      "shot": "S01 dig"
+    },
+    {
+      "kind": "POP",
+      "pattern": "step",
+      "start": 19,
+      "end": 19,
+      "tile": [
+        6,
+        8
+      ],
+      "delta": 97.832,
+      "median": 0.898,
+      "global_mad": 7.347,
+      "grid_max": 97.832,
+      "shot": "S01 dig"
+    },
+    {
+      "kind": "POP",
+      "pattern": "step",
+      "start": 26,
+      "end": 26,
+      "tile": [
+        8,
+        8
+      ],
+      "delta": 49.555,
+      "median": 1.137,
+      "global_mad": 3.043,
+      "grid_max": 49.555,
+      "shot": "S01 dig"
+    },
+    {
+      "kind": "POP",
+      "pattern": "step",
+      "start": 33,
+      "end": 33,
+      "tile": [
+        8,
+        8
+      ],
+      "delta": 20.734,
+      "median": 0.109,
+      "global_mad": 5.37,
+      "grid_max": 75.711,
+      "shot": "S01 dig"
+    },
+    {
+      "kind": "POP",
+      "pattern": "step",
+      "start": 308,
+      "end": 308,
+      "tile": [
+        8,
+        1
+      ],
+      "delta": 15.156,
+      "median": 0.791,
+      "global_mad": 1.15,
+      "grid_max": 15.684,
+      "shot": null
+    },
+    {
+      "kind": "POP",
+      "pattern": "step",
+      "start": 320,
+      "end": 320,
+      "tile": [
+        7,
+        2
+      ],
+      "delta": 15.328,
+      "median": 0.568,
+      "global_mad": 1.761,
+      "grid_max": 33.891,
+      "shot": null
+    },
+    {
+      "kind": "POP",
+      "pattern": "step",
+      "start": 326,
+      "end": 326,
+      "tile": [
+        7,
+        2
+      ],
+      "delta": 27.176,
+      "median": 0.615,
+      "global_mad": 1.749,
+      "grid_max": 28.711,
+      "shot": null
+    },
+    {
+      "kind": "POP",
+      "pattern": "step",
+      "start": 332,
+      "end": 332,
+      "tile": [
+        7,
+        3
+      ],
+      "delta": 26.832,
+      "median": 0.962,
+      "global_mad": 2.395,
+      "grid_max": 29.07,
+      "shot": null
+    },
+    {
+      "kind": "POP",
+      "pattern": "step",
+      "start": 646,
+      "end": 646,
+      "tile": [
+        7,
+        1
+      ],
+      "delta": 43.324,
+      "median": 8.291,
+      "global_mad": 0.929,
+      "grid_max": 43.324,
+      "shot": "S09 membrane"
+    },
+    {
+      "kind": "POP",
+      "pattern": "step",
+      "start": 664,
+      "end": 664,
+      "tile": [
+        9,
+        0
+      ],
+      "delta": 10.512,
+      "median": 0.969,
+      "global_mad": 0.438,
+      "grid_max": 10.512,
+      "shot": "S09 membrane"
+    },
+    {
+      "kind": "POP",
+      "pattern": "step",
+      "start": 690,
+      "end": 690,
+      "tile": [
+        7,
+        7
+      ],
+      "delta": 17.34,
+      "median": 5.138,
+      "global_mad": 5.398,
+      "grid_max": 31.375,
+      "shot": "S10 backfill"
+    },
+    {
+      "kind": "POP",
+      "pattern": "step",
+      "start": 705,
+      "end": 705,
+      "tile": [
+        7,
+        1
+      ],
+      "delta": 20.168,
+      "median": 2.877,
+      "global_mad": 5.595,
+      "grid_max": 25.789,
+      "shot": "S10 backfill"
+    },
+    {
+      "kind": "POP",
+      "pattern": "step",
+      "start": 720,
+      "end": 720,
+      "tile": [
+        7,
+        5
+      ],
+      "delta": 20.465,
+      "median": 3.996,
+      "global_mad": 3.843,
+      "grid_max": 31.125,
+      "shot": "S10 backfill"
+    },
+    {
+      "kind": "POP",
+      "pattern": "step",
+      "start": 962,
+      "end": 962,
+      "tile": [
+        9,
+        8
+      ],
+      "delta": 75.402,
+      "median": 0.992,
+      "global_mad": 2.273,
+      "grid_max": 75.402,
+      "shot": null
+    },
+    {
+      "kind": "POP",
+      "pattern": "step",
+      "start": 1231,
+      "end": 1231,
+      "tile": [
+        6,
+        4
+      ],
+      "delta": 70.223,
+      "median": 4.263,
+      "global_mad": 3.599,
+      "grid_max": 70.223,
+      "shot": null
+    },
+    {
+      "kind": "POP",
+      "pattern": "step",
+      "start": 1655,
+      "end": 1655,
+      "tile": null,
+      "delta": 19.633,
+      "median": 0.584,
+      "global_mad": 19.633,
+      "grid_max": 101.023,
+      "shot": null
+    },
+    {
+      "kind": "POP",
+      "pattern": "step",
+      "start": 1667,
+      "end": 1667,
+      "tile": [
+        3,
+        8
+      ],
+      "delta": 98.945,
+      "median": 1.488,
+      "global_mad": 9.76,
+      "grid_max": 98.945,
+      "shot": null
+    },
+    {
+      "kind": "POP",
+      "pattern": "step",
+      "start": 2075,
+      "end": 2075,
+      "tile": [
+        7,
+        2
+      ],
+      "delta": 63.77,
+      "median": 1.775,
+      "global_mad": 8.577,
+      "grid_max": 106.816,
+      "shot": null
+    },
+    {
+      "kind": "POP",
+      "pattern": "step",
+      "start": 2107,
+      "end": 2107,
+      "tile": null,
+      "delta": 47.361,
+      "median": 0.119,
+      "global_mad": 47.361,
+      "grid_max": 108.484,
+      "shot": null
+    }
+  ],
+  "excluded_frames": 290,
+  "suppressed": [
+    {
+      "kind": "POP",
+      "pattern": "step",
+      "start": 1482,
+      "end": 1482,
+      "tile": [
+        7,
+        0
+      ],
+      "delta": 31.855,
+      "median": 3.4,
+      "global_mad": 6.335,
+      "grid_max": 32.488,
+      "allowed": [
+        "whips",
+        1482,
+        1505
+      ]
+    },
+    {
+      "kind": "POP",
+      "pattern": "step",
+      "start": 1569,
+      "end": 1569,
+      "tile": [
+        1,
+        4
+      ],
+      "delta": 10.734,
+      "median": 0.441,
+      "global_mad": 4.983,
+      "grid_max": 14.113,
+      "allowed": [
+        "whips",
+        1551,
+        1568
+      ]
+    }
+  ],
+  "strip": "pipeline/quality/_selftest/hill_fridge_v2_strip.png",
+  "seconds": 78.4
+}

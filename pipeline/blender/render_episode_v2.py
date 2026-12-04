@@ -87,12 +87,29 @@ def hero_camera(scene, zoom=1.0, dolly=0.0, shift="0,0"):
     print("[render_v2] hero cam: lens %.1f -> %.1f, dolly %.1f m, shift %s" % (src.data.lens, cd.lens, dolly, shift))
 
 
+def _use_cycles(scene, shot):
+    """Cycles + OpenImageDenoise on Metal GPU (CPU fallback), samples from the shot's cycles_samples (48)."""
+    scene.render.engine = "CYCLES"
+    scene.cycles.samples = int(shot.get("cycles_samples", 48))
+    scene.cycles.use_denoising = True
+    try:
+        prefs = bpy.context.preferences.addons["cycles"].preferences
+        prefs.compute_device_type = "METAL"; prefs.get_devices()
+        for d in prefs.devices: d.use = True
+        scene.cycles.device = "GPU"
+    except Exception:
+        pass
+
+
 def main():
     argv = sys.argv[sys.argv.index("--") + 1:]
     ep_path, workdir, idx = argv[0], argv[1], int(argv[2])
 
     def opt(name, default=None):
-        return argv[argv.index(name) + 1] if name in argv else default
+        if name not in argv:
+            return default
+        i = argv.index(name) + 1
+        return argv[i] if i < len(argv) and not argv[i].startswith("--") else True  # bare flags (e.g. --v5check)
 
     ep = json.load(open(ep_path))
     timings = json.load(open(os.path.join(workdir, "audio", "timings.json")))["beats"]
@@ -121,13 +138,53 @@ def main():
     ctx.anchors = {}
     ctx.params = params
     builders = load_builders(ep)
+    q5 = rcfg.get("quality_v5")
+    if q5:  # Quality v5 (30 Nov 2026): moving-camera holds + per-episode grade knobs
+        import wjh_oneshot as _W
+        _W.V5["on"] = True
+        if isinstance(q5, dict):
+            _W.V5.update({k: v for k, v in q5.items() if k in _W.V5})
     if shot["builder"] not in builders:
         raise SystemExit("unknown v2 builder %r (v2 builders: %s)" % (shot["builder"], ", ".join(sorted(builders))))
     t0 = time.time()
     builders[shot["builder"]](ctx, params)
+    if q5:
+        vs = scene.view_settings
+        g = q5 if isinstance(q5, dict) else {}
+        vs.view_transform = "AgX"
+        try:
+            vs.look = g.get("look", "AgX - Medium High Contrast")
+        except Exception:
+            pass
+        if "exposure" in g:
+            vs.exposure = float(g["exposure"])
+        eng = (shot.get("engine") or "").upper()
+        if eng == "CYCLES" and os.environ.get("WJH_ENGINE", "").lower() != "eevee_all":
+            _use_cycles(scene, shot)
+    # Optional per-shot "cycles_frames": [[a, b], ...] (1-based, inclusive): Cycles only inside those ranges (place
+    # their edges on a camera cut or mid-whip; make_episode splits chunks there). Absent key = unchanged behaviour.
+    cyc_ranges = [] if os.environ.get("WJH_ENGINE", "").lower() == "eevee_all" else \
+        [(int(r[0]), int(r[1])) for r in shot.get("cycles_frames", [])]
     print("[render_v2] built %s (%s) in %.1fs, %d frames, %d objects" % (
         name, shot["builder"], time.time() - t0, frames, len(bpy.data.objects)))
 
+    if opt("--v5check"):  # Quality v5: check_pops + probe on this beat, no render (writes WORKDIR/v5check/)
+        qdir = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "quality")
+        if qdir not in sys.path:
+            sys.path.insert(0, qdir)
+        import arrive as _AR
+        import probe as _PR
+        cdir = os.path.join(workdir, "v5check")
+        os.makedirs(cdir, exist_ok=True)
+        wl = [o.name for o in bpy.data.objects if o.get("q_fx") or o.get("q_pop_ok")]
+        pops = _AR.check_pops(scene, 1, frames, whitelist_objects=wl,
+                              report_path=os.path.join(cdir, name + "_pops.json"), verbose=False)
+        every = int(opt("--probe-every", 15))
+        pr = _PR.run_all(scene, every=every, report_path=os.path.join(cdir, name + "_probe.json"), verbose=False)
+        print("[v5check] %s check_pops %s flagged=%s | probe %s" % (
+            name, "PASS" if pops["pass"] else "FAIL", sorted(pops["flagged"])[:12],
+            "PASS" if pr.get("pass") else "FAIL"))
+        return
     still = opt("--still")
     if still:
         sdir = os.path.join(workdir, "stills_v2")
@@ -137,6 +194,11 @@ def main():
         for fr in [int(x) for x in still.split(",")]:
             scene.camera = cam0
             scene.frame_set(min(fr, frames))
+            if q5 and cyc_ranges:
+                if any(r[0] <= fr <= r[1] for r in cyc_ranges):
+                    _use_cycles(scene, shot)
+                else:
+                    scene.render.engine = "BLENDER_EEVEE"
             if opt("--cam-zoom") or opt("--cam-dolly") or opt("--cam-shift"):
                 hero_camera(scene, float(opt("--cam-zoom", 1)), float(opt("--cam-dolly", 0)),
                             opt("--cam-shift", "0,0"))
@@ -152,6 +214,13 @@ def main():
     if opt("--range"):
         a, b = [int(x) for x in opt("--range").split("-")]
         b = min(b, frames)
+    if q5 and cyc_ranges:   # hybrid (1 Dec 2026): Cycles only when this whole chunk lies inside a cycles_frames range
+        hit = [r for r in cyc_ranges if r[0] <= b and a <= r[1]]
+        if hit and not any(r[0] <= a and b <= r[1] for r in hit):
+            raise SystemExit("chunk %d-%d straddles cycles_frames %s: split it at the range edges" % (a, b, hit))
+        if hit:
+            _use_cycles(scene, shot)
+        print("[render_v2] chunk %d-%d engine %s" % (a, b, scene.render.engine))
     if ctx.anchors:
         tdir = os.path.join(workdir, "tracks_v2")
         os.makedirs(tdir, exist_ok=True)

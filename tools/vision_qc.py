@@ -28,10 +28,11 @@ from PIL import Image
 
 REPO = Path(__file__).resolve().parent.parent
 
-PRICE_IN_PER_MTOK = 4.0    # claude-opus-5-5 input
-PRICE_OUT_PER_MTOK = 20.0  # claude-opus-5-5 output
-PRICE_CACHE_READ_MULT = 0.1
-PRICE_CACHE_WRITE_MULT = 1.25
+if __package__:
+    from . import api_ledger
+else:
+    import api_ledger
+
 MAX_TOKENS = 16000
 EST_OUTPUT_TOKENS = 4000   # budget assumption for the pre-flight estimate
 MAX_SIDE = 2000
@@ -47,6 +48,9 @@ PAGES = {
            "English, US units. Captions with amber current-word highlighting."),
     "dbt": ("Di Belakang Tabir",
             "Bahasa Malaysia. Captions: white, lower-middle. An 'Ilustrasi 3D' tag must be visible on screen."),
+    "ajk": ("Anak Jati Kedah",
+            "Casual Malaysian BM to korang. White lower-middle captions with yellow emphasis. "
+            "Illustration tag: Ilustrasi 3D. Bar and the live subject establish the site at the opening. The closing image delivers the household payoff."),
     "kbd": ("Kita Buat Dia",
             "Bahasa Malaysia, second person ('kau'). Captions: white, lower-middle. Build chain in one location."),
 }
@@ -148,17 +152,9 @@ def estimate_tokens(sizes: list[tuple[int, int]], text: str) -> int:
     return img + txt
 
 
-def estimate_usd(input_tokens: int, output_tokens: int = EST_OUTPUT_TOKENS) -> float:
-    return input_tokens * PRICE_IN_PER_MTOK / 1e6 + output_tokens * PRICE_OUT_PER_MTOK / 1e6
-
-
-def actual_usd(usage) -> float:
-    inp = getattr(usage, "input_tokens", 0) or 0
-    out = getattr(usage, "output_tokens", 0) or 0
-    cr = getattr(usage, "cache_read_input_tokens", 0) or 0
-    cw = getattr(usage, "cache_creation_input_tokens", 0) or 0
-    return (inp * PRICE_IN_PER_MTOK + cr * PRICE_IN_PER_MTOK * PRICE_CACHE_READ_MULT
-            + cw * PRICE_IN_PER_MTOK * PRICE_CACHE_WRITE_MULT + out * PRICE_OUT_PER_MTOK) / 1e6
+def estimate_usd(input_tokens: int, output_tokens: int = EST_OUTPUT_TOKENS,
+                 model: str = "claude-opus-5-5") -> float:
+    return api_ledger.cost(model, input_tokens, output_tokens)
 
 
 def build_user_text(page: str, script_name: str, script_text: str, n_sheets: int) -> str:
@@ -182,8 +178,6 @@ def build_request(model: str, effort: str, images: list[str], user_text: str) ->
     return dict(
         model=model,
         max_tokens=MAX_TOKENS,
-        betas=["server-side-fallback-2026-07-01"],
-        fallbacks="default",
         system=[{"type": "text", "text": SYSTEM_RUBRIC, "cache_control": {"type": "ephemeral"}}],
         output_config={"effort": effort,
                        "format": {"type": "json_schema", "schema": SCHEMA}},
@@ -200,7 +194,7 @@ def parse_response(response) -> dict:
     stop = getattr(response, "stop_reason", None)
     if stop == "refusal":
         cat = getattr(getattr(response, "stop_details", None), "category", None)
-        raise QCError(f"Model refused the request (category: {cat or 'unknown'}), fallback chain included.")
+        raise QCError(f"Model refused the request (category: {cat or 'unknown'}).")
     if stop == "max_tokens":
         raise QCError("Response hit max_tokens before the JSON finished; rerun with fewer sheets.")
     text = next((b.text for b in response.content if getattr(b, "type", None) == "text"), None)
@@ -254,37 +248,12 @@ def make_client():
     return anthropic.Anthropic()
 
 
-def call_api(client, request: dict):
-    """Call the API, mapping SDK errors to short QCError messages."""
-    import anthropic
-    try:
-        return client.beta.messages.create(**request)
-    except anthropic.AuthenticationError:
-        raise QCError(NO_CREDS_MSG) from None
-    except anthropic.PermissionDeniedError:
-        raise QCError("Credentials lack permission for this model/feature.") from None
-    except anthropic.NotFoundError:
-        raise QCError(f"Model or endpoint not found: {request.get('model')}") from None
-    except anthropic.RateLimitError:
-        raise QCError("Rate limited by the Claude API; retry later.") from None
-    except anthropic.BadRequestError as e:
-        raise QCError(f"Bad request: {e.message}") from None
-    except anthropic.APIStatusError as e:
-        raise QCError(f"Claude API error (HTTP {e.status_code}).") from None
-    except anthropic.APIConnectionError:
-        raise QCError("Network error reaching the Claude API.") from None
-    except TypeError as e:
-        if "authentication method" in str(e):
-            raise QCError(NO_CREDS_MSG) from None
-        raise
-
-
 def main(argv=None, client_factory=make_client) -> int:
     ap = argparse.ArgumentParser(description="Claude vision pre-screen QC of reel contact sheets.")
     ap.add_argument("--sheet", action="append", required=True, help="contact sheet JPG (repeatable, in order)")
     ap.add_argument("--script", required=True, help="script or <keyword>.post.md")
     ap.add_argument("--page", required=True, choices=sorted(PAGES))
-    ap.add_argument("--model", default="claude-opus-5-5")
+    ap.add_argument("--model", default="claude-opus-5-5", choices=list(api_ledger.PRICES)[:3])
     ap.add_argument("--effort", default="medium", choices=["low", "medium", "high", "xhigh", "max"])
     ap.add_argument("--out-dir", default=None)
     ap.add_argument("--dry-run", action="store_true")
@@ -305,13 +274,14 @@ def main(argv=None, client_factory=make_client) -> int:
         sizes.append((w, h))
     user_text = build_user_text(args.page, Path(args.script).name, script_text, len(sheets))
     est_in = estimate_tokens(sizes, user_text)
-    est_usd = estimate_usd(est_in)
+    est_usd = estimate_usd(est_in, model=args.model)
 
     for s, (w, h) in zip(sheets, sizes):
         print(f"sheet {s.name}: {w}x{h} -> ~{int(w * h / 750)} tokens")
     print(f"estimated input tokens: ~{est_in}; est. output {EST_OUTPUT_TOKENS}")
-    print(f"estimated cost: ${est_usd:.4f} (at ${PRICE_IN_PER_MTOK:g}/${PRICE_OUT_PER_MTOK:g} per MTok, "
-          f"max output {MAX_TOKENS} -> worst case ${estimate_usd(est_in, MAX_TOKENS):.4f})")
+    request = build_request(args.model, args.effort, images, user_text)
+    upper = api_ledger.bound(request)
+    print(f"estimated cost: ${est_usd:.4f}; budget reservation ${upper:.4f}")
     if args.dry_run:
         print("dry run: no API call made")
         return 0
@@ -321,17 +291,15 @@ def main(argv=None, client_factory=make_client) -> int:
         return 3
 
     load_env()
-    request = build_request(args.model, args.effort, images, user_text)
     try:
         client = client_factory()
-        response = call_api(client, request)
+        response, usd = api_ledger.send(client, "vision_qc", request, args.max_usd)
         data = parse_response(response)
-    except QCError as e:
+    except (QCError, ValueError, RuntimeError) as e:
         print(f"ERROR: {e}", file=sys.stderr)
         return 1
 
     usage = response.usage
-    usd = actual_usd(usage)
     out_dir = Path(args.out_dir) if args.out_dir else sheets[0].resolve().parent
     out_dir.mkdir(parents=True, exist_ok=True)
     stem = Path(args.script).name

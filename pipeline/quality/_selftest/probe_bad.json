@@ -1,0 +1,117 @@
+{
+  "scene": "Scene",
+  "frames_sampled": [
+    1,
+    7,
+    13,
+    19,
+    24
+  ],
+  "settings": {
+    "every": 6,
+    "min_dist": 0.3,
+    "rays": 77,
+    "float_tol": 0.02,
+    "pen_tol": 0.01
+  },
+  "pass": false,
+  "summary": {
+    "camera_issue_frames": [
+      13
+    ],
+    "floating_objects": [
+      "floater"
+    ],
+    "interpenetrating_pairs": [
+      "boxA<->boxB"
+    ]
+  },
+  "camera_clearance": [
+    {
+      "frame": 13,
+      "camera": "cam",
+      "kind": "inside_mesh",
+      "nearest_m": 0.2503,
+      "nearest_obj": "wall",
+      "inside_obj": "wall",
+      "backface_frac": 0.961
+    }
+  ],
+  "floating": [
+    {
+      "frame": 1,
+      "object": "floater",
+      "gap_m": 1.25,
+      "support": "ground"
+    },
+    {
+      "frame": 7,
+      "object": "floater",
+      "gap_m": 1.25,
+      "support": "ground"
+    },
+    {
+      "frame": 19,
+      "object": "floater",
+      "gap_m": 1.25,
+      "support": "ground"
+    },
+    {
+      "frame": 24,
+      "object": "floater",
+      "gap_m": 1.25,
+      "support": "ground"
+    }
+  ],
+  "interpenetration": [
+    {
+      "frame": 1,
+      "a": "boxA",
+      "b": "boxB",
+      "depth_m": 0.3,
+      "tri_pairs": 20
+    },
+    {
+      "frame": 7,
+      "a": "boxA",
+      "b": "boxB",
+      "depth_m": 0.3,
+      "tri_pairs": 20
+    },
+    {
+      "frame": 19,
+      "a": "boxA",
+      "b": "boxB",
+      "depth_m": 0.3,
+      "tri_pairs": 20
+    },
+    {
+      "frame": 24,
+      "a": "boxA",
+      "b": "boxB",
+      "depth_m": 0.3,
+      "tri_pairs": 20
+    }
+  ],
+  "per_frame": {
+    "1": [
+      "floating floater gap 1.25",
+      "interpenetration boxA<->boxB 0.3 m"
+    ],
+    "7": [
+      "floating floater gap 1.25",
+      "interpenetration boxA<->boxB 0.3 m"
+    ],
+    "13": [
+      "camera inside_mesh (wall 0.2503 m)"
+    ],
+    "19": [
+      "floating floater gap 1.25",
+      "interpenetration boxA<->boxB 0.3 m"
+    ],
+    "24": [
+      "floating floater gap 1.25",
+      "interpenetration boxA<->boxB 0.3 m"
+    ]
+  }
+}

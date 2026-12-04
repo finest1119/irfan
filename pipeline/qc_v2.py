@@ -2,7 +2,7 @@
 
   .venv/bin/python pipeline/qc_v2.py episodes/<id>/episode.json output/<keyword>.mp4
 
-1. ffprobe: duration (70-120 s), 1080x1920, 30 fps, an audio stream.
+1. ffprobe: measured video duration and any applicable episode timing range, 1080x1920, 30 fps, an audio stream.
 2. Flicker (pipeline/qc_flicker.py) per band: card (y 180-400), caption (400-620), mid (labels / bars / graphs,
    620-1240), low (chips, 1240-1540); expected animation frames from WORKDIR/overlay_events_v2.json + beat cuts.
    Requirement: the overlay-only stream has 0 unexpected spikes and 0 A-B-A reversals. Also listed: final-only A-B-A
@@ -21,6 +21,7 @@ import sys
 from PIL import Image, ImageDraw, ImageFont
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from qc_duration import duration_issue
 import platform_cfg as PC  # cross-platform paths; macOS defaults = the old hard-coded values
 
 ROOT = os.path.normpath(os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
@@ -29,12 +30,12 @@ BANDS = {"card": (180, 400), "caption": (400, 620), "mid": (620, 1240), "low": (
 
 def probe(path):
     r = subprocess.run([PC.ffprobe_exe(), "-v", "error", "-show_entries",
-                        "format=duration:stream=codec_type,codec_name,width,height,r_frame_rate",
+                        "format=duration:stream=codec_type,codec_name,width,height,r_frame_rate,duration",
                         "-of", "json", path], capture_output=True, text=True, check=True)
     d = json.loads(r.stdout)
     v = next(s for s in d["streams"] if s["codec_type"] == "video")
     a = [s for s in d["streams"] if s["codec_type"] == "audio"]
-    return {"duration": float(d["format"]["duration"]), "width": v["width"], "height": v["height"],
+    return {"duration": float(v["duration"]), "width": v["width"], "height": v["height"],
             "fps": v["r_frame_rate"], "vcodec": v["codec_name"], "audio": a[0]["codec_name"] if a else None}
 
 
@@ -47,8 +48,7 @@ def main():
     fps = ep.get("render", {}).get("fps", 30)
     res = {"probe": probe(final)}
     p = res["probe"]
-    lo, hi = (ep.get("qc", {}) or {}).get("duration_s", [70, 120])  # per-episode override, e.g. ED [30, 60]
-    ok = lo <= p["duration"] <= hi and (p["width"], p["height"]) == (1080, 1920) and p["audio"] is not None
+    ok = duration_issue(ep, p["duration"]) is None and (p["width"], p["height"]) == (1080, 1920) and p["audio"] is not None
     res["probe_ok"] = ok
     # flicker. Region A-B-A on the final mp4 is dominated by real 3D camera motion (moving texture keeps the region
     # mean while pixels change), so the check is split:

@@ -16,7 +16,11 @@ Kedua-dua Page dicipta pada 28 November 2026 (MYT). Pautan username dibuka semul
 
 Facebook menerima bio asal sepenuhnya. Pada paparan desktop profil sebenar, tajuk, ilustrasi kereta dan label pada cover kelihatan.
 
-## Kita Buat Dia
+## Anak Jati Kedah (AJK) · penjenamaan semula, 3 Disember 2026
+
+Dell menerbitkan melalui `.env.page5` untuk Page ID 1501607803030816. Watermark baharu ialah **Anak Jati Kedah**. Semakan Graph selepas percubaan menunjukkan nama awam **Kita Buat Dia**, username **@kitabuatdiamy**, bio asal dan cover ID 122093435895574590. Facebook menerima dua foto sebagai muat naik belum diterbitkan. Penetapan pada profil serta perubahan nama, username dan bio masih perlu dibuat oleh pentadbir Page. [Laporan dan langkah dalam Chrome](../codex/briefs/2026-12-03-ajk-rebrand.REPORT.md) · [Rekod sebelum perubahan](../page5/STATE-BEFORE-AJK.md)
+
+### Rekod penciptaan Kita Buat Dia · 28 November 2026
 
 | Butiran | Nilai disahkan |
 | --- | --- |

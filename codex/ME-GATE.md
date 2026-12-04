@@ -1,15 +1,26 @@
 # Build a reel to the Mildly Elsewhere standard
 
-Follow **G0 → G1 → G2 → G3 → G4 → QC** on every Page. Codex builds the reel and fixes its findings. Stop for the chief at G2 and after final QC. Get Irfan's sign-off on a finished pilot before booking it.
+Follow **G0 → G1 → G2 → G3 → G4 → QC** on every Page. Codex builds the reel and fixes its findings. The chief decides at G2, G3 and final QC. Get Irfan's sign-off on a finished pilot before booking it.
 
 | Gate | Do the work | Keep the evidence |
 |---|---|---|
 | G0 · Choose references | Pick an original story and match each beat to a Mildly Elsewhere (ME) frame and motion window. Verify the core claim. | Reference pack with timestamps, source notes and the evidence the opening and closing pictures must show. |
 | G1 · Plan the shots | Finish the script, settings, whole-story panels and shot list. Check the facts, physical direction, hook and payoff before production voice or renders. Time the list to the recorded words. Mark any estimates until the take is ready. | Script score, beat clocks, camera marks, process stages, asset IDs and engine ranges. |
-| **G2 · STOP** | Render real 540 × 960 EEVEE stills from the episode scene, at least one per beat. Pair each with its G0 reference at equal phone size. Include 4 fps process proofs so the chief can judge contact and timing. | Run `tools/vision_qc.py` on the sheet. Send the chief the pairs sheet, findings and ticked checklist. Wait for the verdict. Carry any named fixes into the next build. |
-| G3 · Test motion | Conform every shot to the recorded voice. Make a full, voiced 540 × 960 EEVEE animatic at about 16 samples. Run gates 3a and 3b. Compare each 4 fps process strip with its chief-reviewed proof for 3c. | Saved scene, voice timings, gate plan, gate results and strips. Clear motion faults before G4. |
+| **G2 · STOP** | Render real 540 × 960 EEVEE stills from the episode scene, at least one per beat. Pair each with its G0 reference at equal phone size. Include 4 fps process proofs so the chief can judge contact and timing. | Run `tools/vision_qc.py` on the sheet. Save the findings and ticked checklist with the sheet. Use the Mac review sequence below. Wait for the verdict. Carry any named fixes into the next build. |
+| G3 · Test motion | Conform every shot to the recorded voice. Make a full, voiced 540 × 960 EEVEE animatic at about 16 samples. Run gates 3a and 3b. Compare each 4 fps process strip with its chief-reviewed proof for 3c. | Saved scene, voice timings, gate plan, gate results and strips. Clear motion faults and obtain the Mac review and chief decision before G4. |
 | G4 · Render | Render the approved world and timing at 1080 × 1920. Bake simulations, pack assets, use one queue per machine and resume from valid frames. | Frame counts, device, settings, EEVEE/Cycles ranges and any approved fixes. |
-| **QC · Final STOP** | Assemble voice, ambience, SFX, captions, plates and covers. Inspect the encoded master and Facebook copy. | Run vision QC on the final sheet. Send the chief the sheet, exports, winning cover, measurements and ticked checklist. Record the verdict and pilot approval. |
+| **QC · Final STOP** | Assemble voice, ambience, SFX, captions, plates and covers. Inspect the encoded master and Facebook copy. | Run vision QC on the final sheet. Save exports, winning cover, measurements and ticked checklist locally. Use the Mac review sequence below. Record the verdict and pilot approval. |
+
+## Mac review at G2, G3 and final
+
+Laptop owners transfer their sheets and matching brief privately to the Mac. Mac Codex runs these commands in order with the repo virtual environment. Set `vision_report` to the Markdown report written by the first command. Repeat `--sheet` for additional sheets. Use a gate-specific brief path to retain each draft.
+
+```sh
+.venv/bin/python tools/vision_qc.py --sheet "$sheet" --script "$brief" --page "$page"
+.venv/bin/python tools/chief_review.py --gate "$gate" --sheet "$sheet" --brief "$brief" --page "$page" --vision-report "$vision_report"
+```
+
+Resolve vision blockers and rerun the affected checks before handoff. Send the chief only the CHIEF-DRAFT verdict line and sheet path. The chief reads the adjacent brief's CHIEF-DRAFT, opens the sheet for a pilot or a CONDITIONAL/REVISE verdict, and records the decision. Keep motion, audio and export measurements in the gate evidence. If either API check fails, log the block and preserve the gate for chief review.
 
 ## G0 · Pick a quality benchmark for each beat
 
@@ -101,6 +112,8 @@ barrier_parts = stock.model("concrete_road_barrier")  # glTF hierarchy and mater
 
 ## Animate a process and run the gates
 
+**Fast motion (Irfan, 4 Dec 2026, all Pages):** machines and processes move FAST like Mildly Elsewhere, never slow. One mechanical cycle (a pump stroke, a rotation, a valve open/close, a lift) completes in about 0.5–1.5 s on screen; speed real machines up 2–4× when needed (it's an illustration). Each process stage lasts ≤1.5 s, with no slow drifts or long holds unless the VO is making that point. Keep it eased and smooth (no pops), and keep every stage readable in a 4 fps strip. Fast motion saves screen time and holds attention, matching our fast camera moves.
+
 1. Pick the module in `pipeline/blender/anim_lib/REGISTRY.md`. Examples include `remove/dig`, `fill/gravel_pour`, `flow/liquid_level`, `flow/groundwater_seep`, `machine/pump`, `rigid/uplift`, `break/crack`, `fx/xray_fade`, `weather/storm_sky` and `weather/rain`.
 2. Write what changes at 0/25/50/75/100%, its reference duration in frames, its contact point and debris type. Call the module's `build(scene, target, first, last, registry=timeline, ...)` in target-local coordinates, +Z up. Use one `CutRegistry` for the reel. Register the working material's normalized screen region for the motion check.
 3. Drive the process from zero to one on eased Bézier curves. Change the material where the tool touches it on that frame. Stagger secondary motion, let debris fall and settle, and show recoil or follow-through. Show at least three readable stages at 4 fps. Bake physics before rendering.
@@ -130,7 +143,7 @@ Use MYT for the slots below. Count US posts by Eastern date and confirm the sche
 | WJH · What Just Happened | English for US/UK. Rotate Orus for politics, Fenrir for disasters and Sadaltager for science/weather/economy. Avoid consecutive voice repeats. | 2–4 words, top-centre at 22–31%, current word red | Mac | Phase A pilot cadence 21:00 and 08:00 next day. Use the dated pilot brief. |
 | ED · Everyday Decoded | US English and units. Use Sadaltager, the Spark and full technical names on first use. | Short phrases top-centre (~25%, as Pool Pop), current word amber | Asus ROG | Next free assigned slot ≥2.5 h apart. Standing slots 01:00, 06:00, 09:00. Ramp slots 20:30 and 11:30 when assigned. |
 | DBT · Di Belakang Tabir | Natural Malaysian BM. Use the approved BM v2 pilot narration, Dell REST TTS. Begin with an everyday object and reveal the surprise late. | Verbatim white, lower-middle | Dell | 09:00–13:00 and 18:30–21:00. One per window after approval. Use the next window if outside both. |
-| KBD · Kita Buat Dia | BM, second-person “kau”. Use the approved BM pilot voice and Bar the Builder v3. | Verbatim white, lower-middle | Dell | Paused. Standing windows 09:00–13:00 and 18:30–21:00. |
+| KBD · Kita Buat Dia | BM, second-person “kau”. Use the approved BM pilot voice and a stock human presenter (no Bar, Irfan 4 Dec 2026). | Verbatim white, lower-middle | Dell | Paused. Standing windows 09:00–13:00 and 18:30–21:00. |
 | SME · Self-Made Engineer | US English and units, second-person “you”. Use Fenrir, Bolts and Torque. | Verbatim white, lower-middle | Dell G15 | Paused. Standing ramp slots 20:30, 01:00 and 08:00. |
 
 Take the exact BM voice ID from the Page's approved pilot recording settings. For a resumed SME/KBD build, keep one site, five problems, six attempts, one visible failed fix and the same-load retest in 80–85 s. For DBT's rain comparison, show both outcomes under the same rain. Keep the pilot's approved flow.
@@ -168,8 +181,10 @@ Copy this common list into **both** reports. Tick each item against a named shee
 - [ ] Use ffprobe on each **video stream**. Record resolution, fps, frame count, duration and FB byte size. Confirm portrait 1080 × 1920, 40–150 s, complete hook and payoff, and an HEVC Facebook copy under 10 MB.
 - [ ] View every full-video sheet at one frame per two seconds and listen through the entire encoded reel. Check fast transitions, water, thin details, last line, first/last watermark and illustration plates. Fix black, frozen, broken or flickering frames.
 - [ ] Align verbatim captions and contact SFX to the recorded action. Duck continuous ambience under the voice. Check spelling and numbers, aim for 0.3–0.4 s speech joins and fix pauses over 1.2 s. Log minor artifacts, harmless transcription findings and 0.75–1.2 s pauses.
-- [ ] Check the winning cover at phone size, the post text, sources and label setting. Send the final sheet, QC results, master, FB copy and winning cover to the chief. Record the chief's decision and Irfan's pilot sign-off before booking.
-- [ ] **WhatsApp for approval (Irfan, 3 Dec 2026): Codex does this, not the chief.** After the chief passes the final, Codex on the Mac sends the FB copy + winning cover to Irfan's WhatsApp: `python3 tools/wa_send_reel.py "$fb_copy" --page "$page" --title "$title" --when "<proposed slot>" --cover "$cover" --review`. Laptop episodes: the laptop's Codex uploads the FB copy + cover privately (Drive); then the Mac Codex downloads them and sends. Record the send result.
+- [ ] Check the winning cover at phone size, the post text, sources and label setting. Keep the final sheet, QC results, master, FB copy and winning cover with the episode. Record the chief's decision and Irfan's pilot sign-off before booking.
+- [ ] **No WhatsApp (Irfan, 4 Dec 2026, all Pages):** send nothing to WhatsApp — no review copies, no booked copies, no messages. `tools/wa_send_reel.py` is retired. The chief asks Irfan for approval in the Claude chat (cover + key frames); after approval, book and record IDs in the logs. Laptops still send the FB copy + cover + receipt privately (Drive) to the Mac for chief review.
+
+Log each gate timestamp (MYT) to codex/PRODUCTION-TIME.md as it happens; laptops include them in their G-reports and the Mac copies them in.
 
 ## Book, confirm, comment and log
 
@@ -179,6 +194,6 @@ Pick the time with the **posting windows** in AGENTS.md (Release section): the e
 2. Before each booking or retry, use the publishing machine's Page-scoped client. Check `tools.fb_schedule_reel.call("GET", "me", fields="id,name")` and configured `PAGE`. Match the identity to AGENTS.md. Paginate both `/<page-id>/scheduled_posts` and `/<page-id>/video_reels`. Reconcile caption, slot and IDs with the posting/build logs, CODEX-LOG and local receipts. Hold an occupied or uncertain slot. Retain the original ID for an existing match.
 3. Book the clear slot as Public with the winning cover. Run `python3 tools/fb_schedule_reel.py "$fb_copy" "$post" "$when" --thumb "$cover"` on the proper Page identity. Use the dedicated BM client on Dell. Use the illustration label in the picture. Opt in to the platform AI flag only for photorealistic real people or real-event footage.
 4. Read back the scheduled time and zone, cover, Page identity and video/post IDs from Facebook. Repair a cover warning on the same ID with `tools/fb_set_thumbnail.py`. Verify the Public permalink after release. Log booking and publication separately.
-5. After approval **and** verified booking, send the FB copy and winning cover to Irfan's own WhatsApp from the Mac. For a laptop episode, transfer both files and the receipt privately to the Mac. Run `python3 tools/wa_send_reel.py "$fb_copy" --page "$page" --title "$title" --when "$when" --cover "$cover"`. Record the send result.
+5. After approval **and** verified booking, record the IDs, time and cover in CODEX-LOG and the Page log. No WhatsApp (Irfan, 4 Dec 2026).
 6. On Mac, run `tools/auto_comment.py` at 21:30, 02:30 and 09:30 MYT for eligible WJH/SME/ED reels aged 10–240 min. Check for the existing Page comment first. For an approved live BM pilot, post the prepared BM question once as its Page. Verify and log the comment ID.
 7. Record owner, machine, Page, episode, dated slot, verdicts, IDs, sends, skips and blocks in `CODEX-LOG.md` in MYT and the relevant Page log. Update accessible dashboard rows in English from the verified status.

@@ -259,10 +259,17 @@ def step_render_v2(ep_path, workdir, parallel, only=None, chunk=150):
         if only is not None and i not in only:
             continue
         n = int(round(t["duration"] * fps))
-        k = max(1, -(-n // chunk))
-        step = -(-n // k)
-        for a in range(1, n + 1, step):
-            jobs.append((i, "%02d_%s" % (i, b["id"]), a, min(n, a + step - 1)))
+        # hybrid (1 Dec 2026): optional shot "cycles_frames" [[a, b], ...]; chunks never straddle a range edge.
+        # Without the key there is one segment (1, n) and the chunking is exactly as before.
+        cuts = sorted({c for r in b["shot"].get("cycles_frames", []) for c in (int(r[0]), int(r[1]) + 1)
+                       if 1 < c <= n})
+        edges = [1] + cuts + [n + 1]
+        for s0, s1 in zip(edges, edges[1:]):
+            m = s1 - s0
+            k = max(1, -(-m // chunk))
+            step = -(-m // k)
+            for a in range(s0, s1, step):
+                jobs.append((i, "%02d_%s" % (i, b["id"]), a, min(s1 - 1, a + step - 1)))
     jobs.sort(key=lambda j: -(j[3] - j[2]))
     t0 = time.time()
     with ThreadPoolExecutor(max_workers=parallel) as ex:

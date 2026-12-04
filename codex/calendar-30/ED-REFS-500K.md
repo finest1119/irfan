@@ -1,0 +1,74 @@
+# ED topic references: Mildly Elsewhere + World Decoded reels with 500K+ views
+
+Checked **4 Dec 2026 (MYT)**. Topic references only: ED makes its own original 3D reels in US English, with no Malaysian references.
+
+## Method
+
+- **Listing.** Each Page's Facebook Reels tab was read in Claude in Chrome (read-only, scrolled until no new reels loaded). The tab shows a rounded view count on each tile.
+- **Metadata.** `yt-dlp --skip-download --dump-json` (repo `.venv`) on each candidate reel gave `view_count`, duration and title. For both Pages, `view_count` is about 0.4 to 0.7 times the tile or title number (for example, Hill House shows 20M on the tile and 12.59M in `view_count`). Both are recorded. The **larger number (tile/title) is used for the 500K filter and the sort**.
+- **Pages.**
+  - Mildly Elsewhere: `facebook.com/profile.php?id=61595419255561`. The Reels tab loaded 70 reels.
+  - World Decoded: Facebook Page search returned about 20 "World Decoded" Pages. The match is **"The World Decoded"**, `facebook.com/profile.php?id=61595892121610` (Science, technology and engineering, 217K followers). Its reels are long-form "how it works" explainers with "send this to a friend" captions. The Reels tab loaded 30 reels.
+- **Gaps.**
+  - The Mildly Elsewhere tab stopped at 70 reels. A known 13-reference reel (Laser weeder, `4091073981200076`, 1.3M by title) was missing from the loaded tab, so older reels may be missing.
+  - World Decoded's 3D look was inferred from captions, durations and the Page category. No frames were viewed.
+  - YouTube Shorts were not checked.
+- **Not included (under 500K).** ME 60-foot backyard pool (424K), ME Alaska whale freezer (483K), WD mining-truck tire change (465K).
+- **Structure key.** chain = problem chain (But/So). rewind = incident, rewind, replay. compare = comparison. puzzle = perspective puzzle. scale = scale reveal. process = hidden process / step-by-step build.
+
+**Totals: 47 reels (Mildly Elsewhere 38, World Decoded 9).**
+
+## Reels with 500K+ views, sorted by views
+
+| # | Page | URL | Views: tile/title · `view_count` (4 Dec) | Length (s) | Topic | Mechanism | Structure | Our twist (US, original) | ED status |
+|---:|---|---|---|---:|---|---|---|---|---|
+| 1 | ME | https://www.facebook.com/reel/1118089130858252/ | 20M · 12,591,272 | 69.8 | Hole in a hill becomes a house (earth-sheltered home) | Soil mass gives thermal inertia and steady ground temperature; retaining structure and waterproofing hold the earth load | process | Retired couple in Ohio digs an earth-berm house that stays 55°F through a heat dome | |
+| 2 | WD | https://www.facebook.com/reel/1804823024188100/ | 16M · 5,726,217 | 70.0 | Why a private jet fell over Palm Beach | Icing, turbulence and the climb phase stacking up into a stall/upset chain | rewind | Not ED (news crash). For ED: why airliners de-ice wings at the gate in winter | |
+| 3 | ME | https://www.facebook.com/reel/1553756473233351/ | 7.5M · 2,532,421 | 63.2 | What force-feeding does to a duck's liver | Liver fat storage (steatosis) from forced overfeeding | process | Skip (animal-welfare topic). Alternative: how geese fatten naturally before migration | |
+| 4 | WD | https://www.facebook.com/reel/1907772757248650/ | 7M · 4,438,302 | 179.8 | Why a car engine doesn't melt | Four-stroke combustion; coolant loop, oil film and radiator carry heat away | process | A pickup towing a camper up a mountain grade with the temp needle climbing | |
+| 5 | ME | https://www.facebook.com/reel/2709683119448806/ | 5.3M · 2,543,127 | 71.0 | He flooded his own basement before the river could | Equalizing hydrostatic pressure so the foundation walls and floor aren't pushed in or lifted | chain | Gulf Coast homeowner fills his pool to the brim before a hurricane so groundwater can't pop it | |
+| 6 | ME | https://www.facebook.com/reel/974061992060811/ | 4.8M · 2,374,919 | 61.1 | A hole 2.5 mi deep becomes a gold mine | Deep shafts, rock heat, ice-slurry cooling, ore hoisting | scale | Nevada open-pit gold: one wedding ring needs a dump-truck load of rock | |
+| 7 | ME | https://www.facebook.com/reel/1707304834158425/ | 4.7M · 2,295,848 | 67.0 | Hole in a field becomes a grain silo | Underground grain storage: cool, dry, low oxygen so grain keeps | process | — | **done (Grain bin)** |
+| 8 | ME | https://www.facebook.com/reel/1122255800421374/ | 3.5M · 2,089,854 | 69.8 | Hole in the desert becomes a missile silo | Hardened silo, blast door, shock isolation | process | Kansas family buys a decommissioned Atlas silo and turns it into a condo | |
+| 9 | ME | https://www.facebook.com/reel/1648177693447591/ | 3.4M · 1,998,344 | 73.1 | Hole in a mountain becomes a nuclear bunker | Rock overburden, blast doors, building on springs | process | Seed-vault-style cold-storage tunnel under a Colorado mesa | |
+| 10 | ME | https://www.facebook.com/reel/1775675530649954/ | 3.2M · 1,418,496 | 72.0 | Cows that stare down lions | Eye patterns painted on cattle rumps deter ambush predators | puzzle | Montana rancher paints eyes on calves to stop wolf attacks | |
+| 11 | ME | https://www.facebook.com/reel/1076048348780084/ | 3.2M · 1,907,539 | 70.1 | Hole by the sea becomes a dry dock | Gates close, pumps drain the dock, the ship settles onto keel blocks | process | Navy carrier entering a dry dock at Norfolk; the whole drain shown in one shot | |
+| 12 | ME | https://www.facebook.com/reel/2325043191617799/ | 3.1M · 1,914,566 | 74.5 | Four holes in the yard become a chicken coop | Post footings, predator-proof apron, ventilation | chain | Suburban coop that keeps out raccoons: each fix exposes the next gap | |
+| 13 | ME | https://www.facebook.com/reel/1862930834886485/ | 2.7M · 1,359,068 | 32.3 | Truck moves a wall across the Golden Gate Bridge | Movable median barrier ("zipper truck") shifting lanes | process | Zipper truck on a Boston/Chicago express lane at rush hour | |
+| 14 | ME | https://www.facebook.com/reel/997146649461802/ | 2.6M · 1,634,075 | 70.0 | Hole in the desert becomes a house (pit house) | Earth insulation and thermal lag in hot desert climates | compare | Arizona pit house vs. a stick-frame house in the same 115°F afternoon | |
+| 15 | ME | https://www.facebook.com/reel/1473610564902638/ | 2.3M · 1,313,122 | 65.6 | He filled his own boat with a hose before a hurricane | Adding ballast so wind can't flip or lift a stored boat | chain | Florida man fills his trailer-stored boat; the neighbor's empty boat goes airborne | |
+| 16 | ME | https://www.facebook.com/reel/1411433118725535/ | 2.3M · 1,403,937 | 74.6 | Hole in Texas becomes an oil well | Drilling, casing, cement, pumpjack lift | process | — | **done (Pumpjack)** |
+| 17 | ME | https://www.facebook.com/reel/2341717813034596/ | 2.2M · 1,341,014 | 61.9 | Hole under your house becomes a basement | Excavation, footings, waterproofing, sump pump | process | Midwest basement build that ends with the sump pump saving it in a storm | |
+| 18 | ME | https://www.facebook.com/reel/1666956431741685/ | 1.9M · 1,263,972 | 73.6 | Hole in a lake becomes a farm (chinampas) | Lake-mud raised beds with wicking water | process | Louisiana bayou floating gardens on reclaimed marsh | |
+| 19 | ME | https://www.facebook.com/reel/1165158299398619/ | 1.9M · 1,125,947 | 70.8 | Pantyhose off the roof before the thaw (ice dam) | Ice melt in pantyhose cuts a drain channel through the ice dam | chain | — | **done (Ice dam)** |
+| 20 | ME | https://www.facebook.com/reel/1718374936367415/ | 1.7M · 1,157,300 | 67.0 | Island digs tunnels just for crabs | Wildlife underpasses and barrier fences channel migration | process | Wildlife tunnel under a California highway for salamanders | |
+| 21 | ME | https://www.facebook.com/reel/879640441872712/ | 1.6M · 836,481 | 29.3 | School that got up and walked away | Building relocation on hydraulic "walking" jacks | scale | A 1,000-ton Victorian house in San Francisco rolled down a hill on dollies | |
+| 22 | WD | https://www.facebook.com/reel/1011853261343552/ | 1.6M · 971,567 | 121.4 | Why an elevator doesn't fall when the cable snaps | Multiple cables, a governor and safety brakes clamping the rails | chain | Skyscraper elevator; each "But what if…" fails safe | |
+| 23 | WD | https://www.facebook.com/reel/2118457698799399/ | 1.5M · 827,574 | 173.6 | Solar panels but the house goes dark in a blackout | Grid-tied inverters disconnect (anti-islanding) to protect line workers | puzzle | Texas winter storm: two neighbors with solar, only the one with a battery keeps the lights on | |
+| 24 | ME | https://www.facebook.com/reel/981451701345647/ | 1.4M · 800,601 | 31.0 | Tow truck lifts a semi off the road | Rotator crane, counterweight, outriggers | process | Rotator wrecker uprights a jackknifed tanker on I-80 in snow | |
+| 25 | ME | https://www.facebook.com/reel/2427842741352665/ | 1.4M · 661,874 | 28.0 | Why race car wheels don't fly into the crowd | Wheel tethers (high-strength fiber) | rewind | IndyCar crash replay with the tether shown under tension | |
+| 26 | WD | https://www.facebook.com/reel/3086136025070912/ | 1.3M · 785,791 | 142.6 | How 200,000 tons of steel floats | Buoyancy: displaced water weight | compare | A coin vs. a soda-can boat in the sink, scaled up to a cruise ship | |
+| 27 | ME | https://www.facebook.com/reel/1184909867819017/ | 1.3M · 815,910 | 64.8 | Truck shoots fish into a lake | Aerial fish stocking: fingerlings survive the drop | puzzle | Utah plane drops trout into a mountain lake; the fish's-eye view | |
+| 28 | ME | https://www.facebook.com/reel/1123589083645437/ | 1.3M · 787,056 | 31.7 | Plane lands on a moving truck | Matching speed gives near-zero relative velocity | puzzle | Car-top landing stunt: the pilot's view vs. the ground view | |
+| 29 | ME | https://www.facebook.com/reel/4091073981200076/ | 1.3M (title) · 747,306 | 25.1 | Machine kills weeds with a laser | Computer vision finds the weed, a CO2 laser heats its growing point | process | Idaho onion field robot vs. a hand-hoeing crew, side by side | |
+| 30 | ME | https://www.facebook.com/reel/1866806291032748/ | 1.2M · 746,156 | 63.3 | What's really at the bottom of a pirate's hole | Oak Island money pit: flood tunnels refill the shaft | rewind | Treasure hunt in a Florida sinkhole; why it keeps refilling | |
+| 31 | ME | https://www.facebook.com/reel/29059452333721220/ | 1.2M · 689,586 | 27.5 | Machine flips train cars upside down | Rotary car dumper rotates around the couplers | process | Coal train at a Virginia port dumping 100 cars without stopping | |
+| 32 | ME | https://www.facebook.com/reel/1470075505046209/ | 1.2M · 649,419 | 27.8 | Why jumbo jets drop their engines on purpose | Fuse pins let the engine break away cleanly in a crash | puzzle | Crash-landing replay showing the fuse pins shearing | |
+| 33 | ME | https://www.facebook.com/reel/4490283277891921/ | 1.2M · 613,314 | 27.2 | Truck pulls 113 trailers | Road-train traction, gearing and load distribution | scale | Road train vs. a freight train: tons per driver | |
+| 34 | ME | https://www.facebook.com/reel/2218525502354114/ | 1.1M · 655,063 | 71.0 | Neighbor laughed when he flooded his basement | Hydrostatic pressure equalization (sequel to the 5.3M flooded-basement reel) | compare | Two houses side by side in the same flood: dry basement vs. flooded basement | |
+| 35 | ME | https://www.facebook.com/reel/1453811639665176/ | 1.1M · 707,634 | 68.8 | In this town everyone has a NeeDoh | Toy-factory process (gel-filled stress ball) | process | How a stress ball is filled and sealed in an Ohio toy plant | |
+| 36 | ME | https://www.facebook.com/reel/1712556623613146/ | 1.1M · 681,631 | 55.6 | Upside-down pyramid well (stepwell) | Steps reach a water table that moves with the seasons; cool, shaded storage | scale | Not US (India). Alternative: a Texas cattle tank through drought, scaled by the steps | |
+| 37 | WD | https://www.facebook.com/reel/1472765354986794/ | 1.1M · 691,606 | 54.1 | Did the Palm Beach jet break apart in the air? | Debris-field spread shows whether the jet broke up in the air | puzzle | Not ED (news crash) | |
+| 38 | ME | https://www.facebook.com/reel/1908759650471176/ | 1M · 766,980 | 70.3 | Town dug a giant hole under a mountain (LA debris basins) | Debris basins catch mudflows after wildfires | rewind | Burn-scar canyon above a Colorado town; the basin fills in one storm | |
+| 39 | ME | https://www.facebook.com/reel/1707158294353685/ | 1M · 749,126 | 65.0 | Hole in the street becomes a manhole | Sewer access, round covers that can't fall in | puzzle | Why round, plus the 300-lb lid over a NYC steam pipe | |
+| 40 | ME | https://www.facebook.com/reel/2066386394067955/ | 1M · 732,865 | 73.2 | Hole in a mountain becomes a ship tunnel (Norway) | Ship tunnel avoids a dangerous open-sea cape | scale | Great Lakes freighter through the Soo Locks | |
+| 41 | ME | https://www.facebook.com/reel/1717941643032940/ | 1M · 646,819 | 72.5 | What's really under a cemetery lawn | Burial vaults stop graves sinking under mowers | puzzle | Why cemetery lawns stay flat in a rainy Seattle winter | |
+| 42 | ME | https://www.facebook.com/reel/1129620943172509/ | 981K · 681,068 | 72.1 | Backyard hole to the deepest hole on Earth (Kola) | Heat and rock plasticity stop deep drilling | scale | Scale it with stacked Empire State Buildings | |
+| 43 | WD | https://www.facebook.com/reel/1144115481869709/ | 695K (title) · 377,424 | 123.3 | Dishwasher uses about 3 gallons, and pre-rinsing backfires | Spray-arm recirculation; enzyme detergent needs food soil | compare | Thanksgiving dishes: hand-wash vs. dishwasher water race | |
+| 44 | ME | https://www.facebook.com/reel/1664168568419335/ | 686K · 440,758 | 60.3 | Hole in a mountain becomes a coal mine | Room-and-pillar mining, roof bolts, ventilation | process | West Virginia coal seam: one shift's tons, scaled to household power | |
+| 45 | ME | https://www.facebook.com/reel/1799085904681436/ | 678K · 492,524 | 73.6 | Hole for snacks becomes a root cellar | Earth-cooled, humid, ventilated storage | process | — | **likely done (Hill fridge)** |
+| 46 | WD | https://www.facebook.com/reel/1096115326832204/ | 604K · 338,785 | 125.6 | The fastest sperm doesn't win | Egg chemoattraction and capacitation timing | puzzle | Not ED-safe (sensitive for the Page). Skip | |
+| 47 | WD | https://www.facebook.com/reel/1681643750368366/ | 544K · 297,467 | 132.2 | How a nuclear reactor makes electricity | Fission heat, steam turbine, cooling-tower vapor (not smoke) | process | Kids think the cooling tower is smoking; follow one water drop through the plant | |
+
+
+ED's own list: Water Tower, Pool Pop, Side Mirror, Ice maker and Apple browning have no matching reel above. Grain bin (grain silo), Pumpjack (Texas oil well) and Ice dam (pantyhose) are direct matches. Hill fridge is probably the root cellar reel.

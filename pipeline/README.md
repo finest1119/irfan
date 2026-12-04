@@ -52,6 +52,7 @@ Steps (`--steps`, default `tts,captions,textures,render,assemble,fb,post,qc`):
      (clipping, cut-off words, stray voice/noise); pauses > ~1.2 s or dead air; text unreadable or overlapping the
      captions; policy risk (graphic content, investment advice, defamation); caption/hashtag/AI-label problems.
    - **Stills preflight gate (30 Nov 2026, before ANY full render):** one still per beat + each whip midpoint via `tools/render_hero_frame.py`; reject bare planes, voids, blown sky, toy/washed-out look; fix and re-run before rendering.
+   - **WJH render default (30 Nov 2026, chief-approved):** EEVEE at `"samples": 32` with `WJH_ENGINE=eevee` (~2.5 s/frame on the M2 Pro vs ~8.2 s at 64 spp and ~31 s in Cycles). Keep it only while still-by-still QC shows no noise or flicker; otherwise raise samples for that episode.
    - **Thumbnail (Irfan, 25 Nov 2026, all Pages):** every reel ships a custom cover `<name> thumb.jpg` (1080×1920,
      key content inside the centre 1080×1350) made with `tools/make_thumbnail.py` from a dramatic hero frame of the
      episode's own scene + a two-tier hook (setup line + 1–3 word ALL-CAPS payoff box, ≤8 words, TRUE to the script; see `branding/THUMBNAIL-STYLE.md`),

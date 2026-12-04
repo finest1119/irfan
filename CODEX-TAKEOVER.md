@@ -2,6 +2,8 @@
 
 **Codex jaga lima Page hingga Ahad, 29 Nov 2026, 22:00 MYT.** Kuota mingguan Claude pada masa serahan ialah 97%. Mac jadi chief. Semua waktu di sini waktu Malaysia.
 
+Semasa giliran ini, Codex Chief menyelaras kelima-lima Page dan semua ejen. Irfan meminta komunikasi dengan Claude melalui computer use dihentikan untuk menjaga baki kuota 1%. Guna rekod tempatan, semakan Facebook, ejen Codex dan resit laptop. Claude mengambil alih pada 29 Nov 2026 pukul 22:00 MYT selepas kuota mingguan diperbaharui.
+
 ## Yang Irfan perlu buat
 
 1. Jika sesi belum bermula, buka projek tempatan di Codex dan tampal satu baris untuk mesin itu. [Baris mula](codex/START-HERE.md)
@@ -29,7 +31,7 @@ Chief sendiri jalankan render penuh pada host Mac melalui akses yang diluluskan.
 |---|---|
 | Mac · WJH | Set **Sun 29** sedang dirender mengikut laporan serahan. Slot ialah **28 Nov 21:00** turbulence, **29 Nov 01:30** black ice dan **29 Nov 08:00** world news this week. Semak bingkai, fail akhir dan queue Facebook sebelum sambung. [Penyelidikan set](research/2026-11-28.md) |
 | Dell · SME | **Build #2 micro-hydro** dilaporkan sedang dirender. Semak bingkai terakhir, kemudian QC dan muka depan B. Build #1 ada tempahan **28 Nov 08:30** serta tugas komen Dell **08:45**. Semak komen sedia ada. |
-| Asus · ED | Panjangkan **tiga reel Codex** dan siapkan **moka pot** pada 75–90 s. Kenal pasti tiga reel dalam rekod Asus. Audit menemui 17 eksport lama yang pendek. Kekalkan tempahan sedia ada. Had tiga reel sehari mengikut tarikh ET sehingga serahan balik. |
+| Asus · ED | Brief 28 Nov meminta versi panjang bagi tiga reel Codex dan moka pot selepas audit 17 eksport pendek. Dasar semasa 29 Nov membenarkan tempoh fleksibel untuk ED. Sambung kerja dan semak resit sedia ada. Had tiga reel sehari mengikut tarikh ET sehingga serahan balik. |
 | Mac · DBT dan KBD | Dua Page sudah wujud. **Reel v2 sedang dibina dalam `page4/`** daripada skrip diluluskan. DBT menerangkan kolam takungan, KBD menunjukkan pengisar kayuh Bar. Preview 78/84 s ialah versi terdahulu. Render penuh BM hanya selepas set WJH selesai **dan** selepas 29 Nov 08:00. Sahkan akses Page dan kelulusan pilot akhir sebelum siaran. [Status produksi](page4/PRODUCTION-STATUS.md) |
 
 ## Automasi Mac
@@ -61,3 +63,11 @@ Ejen Dell dan Asus sendiri pindahkan baris log baharu, `<keyword>.post.md` dan r
 1. Pada **29 Nov 22:00 MYT**, ketiga-tiga ejen hentikan kerja baharu. Chief jeda semua pencetus Codex pakej ini termasuk entri komen berasingan. Sahkan statusnya dan semak run 21:30 serta retry. Rekod mesin, episod, bingkai terakhir dan pemilik seterusnya bagi render yang masih hidup.
 2. Chief gabungkan baris log baharu Dell dan Asus. Padankan setiap tempahan dengan queue Facebook atau permalink live. Catat ID reel/post/komen, tempoh video, QC, fail, baki kerja, isu akses dan slot kosong seterusnya.
 3. Chief sendiri serahkan `AGENTS.md`, runbook dan checkpoint `CODEX-LOG.md` kepada sesi Claude chief melalui laluan yang dibenarkan. Selepas pemilik Codex dilepaskan, pulihkan dua jadual Claude yang dijeda untuk serahan ini dan sahkan waktu seterusnya. Pada **30 Nov**, urutannya komen **02:30**, WJH **07:00**, komen **09:30**. Claude sambung Dell/Asus, naikkan ED ke lima sehari mengikut kapasiti dan ambil giliran BM yang masih terbuka.
+
+Pada serahan ED, buka [checkpoint Chief](CHIEF-HANDOFF.md) dan [skill produksi ED](.claude/skills/everyday-decoded-production/SKILL.md). Untuk setiap reel ED, semak hook visual yang kuat dalam tiga saat pertama. Pilih format dan tempoh ikut cerita. Reel di bawah satu minit dibenarkan. Ujian jag berpadanan ialah pilihan khusus Water Tower. Padankan status Asus dengan artifak sebenar. Catat penerimaan Chief baharu, episod yang dipegang Asus dan langkah seterusnya dalam CODEX-LOG.md.
+
+### Dashboard semasa serahan 29 Nov 22:00 MYT
+
+Audit 28 Nov 22:21 MYT merekodkan satu komen Page bagi setiap 30 Reel terbit. Semak baki 18 label dashboard (10 WJH, 8 ED) terhadap ID baris dan pautan komen di bawah “Manual dashboard reconciliation, all 30 published rows” dalam CODEX-LOG.md. Apabila editor tersedia, tandakan baris yang masih tertunggak sebagai `commented` dan baca balik perubahan. Ejen komen mengurus kebenaran untuk pembetulan lebih awal.
+
+Larian komen 29 Nov 02:30 MYT mengesahkan satu komen Page pada setiap Reel berikut. Semasa serahan, semak label `commented` untuk WJH Black Ice (979436181580449), SME Build #2 Creek Pelton Wheel (1839683420508102) dan ED Cabin Lights (2549875455508769). Untuk Build #2, semak juga status `posted` bagi slot 29 Nov 01:00 MYT. ID serta pautan komen ada dalam CODEX-LOG.md untuk larian ini.

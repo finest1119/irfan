@@ -145,7 +145,7 @@ def run_page(key, lo, hi, dry):
     acted = 0
     for rec in recs:
         vid = str(rec.get("video_id") or "")
-        if not vid or state.get(vid, {}).get("status") in FINAL:
+        if not vid or rec.get("superseded_by") or state.get(vid, {}).get("status") in FINAL:
             continue
         kw = keyword(rec) or vid
         t = planned_time(rec)

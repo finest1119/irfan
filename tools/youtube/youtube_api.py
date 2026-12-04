@@ -1,5 +1,6 @@
 """Channel-bound OAuth and crash-safe resumable uploads. All session material stays local."""
 import argparse
+import csv
 from datetime import datetime, timedelta, timezone
 from http.server import BaseHTTPRequestHandler, HTTPServer
 import os
@@ -11,9 +12,9 @@ from zoneinfo import ZoneInfo
 import requests
 from google_auth_oauthlib.flow import InstalledAppFlow
 
-from yt_upload import PRIVATE, lock, read, save, timestamp
+from yt_upload import READY, PRIVATE, lock, read, save, timestamp
 
-NAMES = {"wjh": "What Just Happened", "sme": "Self-Made Engineer", "ed": "Everyday Decoded"}
+NAMES = {"wjh": "What Just Happened Explained", "sme": "Self-Made Engineer", "ed": "Everyday Decoded"}
 SCOPES = ["https://www.googleapis.com/auth/youtube.upload", "https://www.googleapis.com/auth/youtube.readonly"]
 API = "https://www.googleapis.com/youtube/v3/"
 INSERT = "https://www.googleapis.com/upload/youtube/v3/videos"
@@ -87,7 +88,19 @@ def bind(page, channel):
 class Uploader:
     def __init__(self, page, category):
         self.category = category
+        plan = READY / "two-day-proposed.csv"
+        self.schedule = {}
+        if plan.is_file():
+            with plan.open(newline="", encoding="utf-8") as stream:
+                for row in csv.DictReader(stream):
+                    if row["Page"] == page and row["Release type"] == "Backfill":
+                        vid = row["Facebook reel ID"]
+                        when = timestamp(row["Eastern"])
+                        if vid in self.schedule or when != timestamp(row["Malaysia"]):
+                            raise ValueError("Inconsistent backfill schedule")
+                        self.schedule[vid] = when
         self.state_path = PRIVATE / (page + ".state.json")
+        self.channel_quota = PRIVATE / (page + ".quota.json")
         self.state = read(self.state_path, {})
         client = read(PRIVATE / "desktop.json", {}).get("installed", {})
         bound = read(PRIVATE / (page + ".oauth.json"), {})
@@ -107,7 +120,8 @@ class Uploader:
             reasons = {r.get("reason") for r in response.json().get("error", {}).get("errors", [])}
             if reasons & {"quotaExceeded", "dailyLimitExceeded", "uploadLimitExceeded"}:
                 tomorrow = datetime.now(PACIFIC).date() + timedelta(days=1)
-                save(PRIVATE / "quota.json", {"until": str(tomorrow)})
+                quota_path = self.channel_quota if "uploadLimitExceeded" in reasons else PRIVATE / "quota.json"
+                save(quota_path, {"until": str(tomorrow)})
                 raise RuntimeError("Daily limit reached. Retry after midnight Pacific.")
 
     def upload(self, meta, video):
@@ -117,12 +131,13 @@ class Uploader:
             raise RuntimeError("State belongs to a different channel")
         if entry.get("youtube_id"):
             return "already uploaded " + entry["youtube_id"]
-        if read(PRIVATE / "quota.json", {}).get("until", "") > str(datetime.now(PACIFIC).date()):
+        today = str(datetime.now(PACIFIC).date())
+        if any(read(path, {}).get("until", "") > today for path in (self.channel_quota, PRIVATE / "quota.json")):
             raise RuntimeError("Daily quota resets at midnight Pacific")
-        publish = timestamp(meta["facebook_time"])
-        future = not meta["facebook_published"]
+        publish = self.schedule.get(vid) or timestamp(meta["facebook_time"])
+        future = vid in self.schedule or not meta["facebook_published"]
         if future and publish <= datetime.now(timezone.utc):
-            return "waiting for Facebook publication"
+            return "backfill slot elapsed; reschedule" if vid in self.schedule else "waiting for Facebook publication"
         session = entry.get("session")
         size = video.stat().st_size
         offset = 0

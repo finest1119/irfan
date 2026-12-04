@@ -23,6 +23,15 @@ What it measures (each input is normalised first: fixed analysis size and fixed 
           span and over the full length, hook words (first sentence), hook end time, words said in the first
           3 s, gaps >1.2 s between words. Silent gaps >1.2 s in the audio via ffmpeg silencedetect.
 
+  flow    (needs numpy; skipped with a note if it is missing, or with --no-flow) Camera v6 motion gates from the
+          optical-flow method of research/CAMERA-GAP-STARSHIP.md: 24 fps, phase correlation on a 3x6 tile grid and a
+          similarity fit -> on-screen edge speed in % frame width per second. A 1-frame pass at 180x320 gives
+          p90_1f and marks (fast moves peaking >40 %W/s, bounded at 15, plus cuts); a 0.25 s pass at 360x640
+          gives still runs (<5 %W/s). Gates (ME medians in brackets): marks_per_10s >= 2.5 (3.0),
+          longest_still_s <= 1.5 (1.4), p90_1f >= 50 (68), mean_hold_s <= 1.2 (0.89, from the motion block).
+          compare prints them after the band table and writes them under "gates"; they WARN by default and
+          FAIL only with --motion-fail (then exit code 1 on a miss).
+
 compare: PASS within 1.5 std of the reference mean. Look metrics: WARN at 1.5-2 std, FAIL beyond 2 std.
 Motion and pacing metrics never FAIL (WARN beyond 1.5 std): the motion proxy and the transcript are estimates.
 Exit code 1 only on a look FAIL.
@@ -70,6 +79,10 @@ METRICS = {
     "duration_s": ("info", 5.0),
 }
 PASS_Z, FAIL_Z = 1.5, 2.0
+# Camera v6 motion gates (1 Dec 2026): key -> (op, target). Values from measure()["flow"] or the motion block.
+MOTION_GATES = {"marks_per_10s": (">=", 2.5), "longest_still_s": ("<=", 1.5), "p90_1f": (">=", 50.0),
+                "mean_hold_s": ("<=", 1.2)}
+FLOW_FPS = 24
 
 
 # ---------------------------------------------------------------------------------------------- ffmpeg
@@ -293,6 +306,151 @@ def measure_motion(path):
             "cut_times_s": [round(c * dt, 2) for c in cuts], "motion_per_s": per_s}
 
 
+# ------------------------------------------------------------------------------------------------ flow
+
+def _flow_pass(np, path, w, h, base):
+    """Per-frame similarity motion against the frame `base` frames earlier (streamed; numpy)."""
+    t = 48 if w == 180 else 96
+    win = np.outer(np.hanning(t), np.hanning(t)).astype(np.float32)
+    centers = [(y, x) for y in [t * 5 // 6 + i * t for i in range(6)] for x in [t * 3 // 8 + i * t for i in range(3)]
+               if y + t <= h and x + t <= w]
+
+    def pc(a, b):
+        A = np.fft.fft2((a - a.mean()) * win)
+        B = np.fft.fft2((b - b.mean()) * win)
+        R = A * np.conj(B)
+        R /= np.abs(R) + 1e-6
+        r = np.fft.ifft2(R).real
+        i = np.unravel_index(np.argmax(r), r.shape)
+        y0, x0 = i
+        dy, dx = [(v if v < t // 2 else v - t) for v in i]
+
+        def sp(c, m, p):
+            d = m - 2 * c + p
+            return 0 if abs(d) < 1e-9 else 0.5 * (m - p) / d
+        dy += sp(r[y0, x0], r[(y0 - 1) % t, x0], r[(y0 + 1) % t, x0])
+        dx += sp(r[y0, x0], r[y0, (x0 - 1) % t], r[y0, (x0 + 1) % t])
+        return dx, dy, r[y0, x0]
+
+    ring, out = [], []
+    for buf in frames(path, FLOW_FPS, w, h, "gray"):
+        b = np.frombuffer(buf, np.uint8).reshape(h, w).astype(np.float32)
+        ring.append(b)
+        if len(ring) > base + 1:
+            ring.pop(0)
+        if len(ring) == 1:
+            continue
+        a = ring[0] if len(ring) == base + 1 else ring[0]
+        P, D = [], []
+        for (y, x) in centers:
+            ta = a[y:y + t, x:x + t]
+            if ta.std() < 4:
+                continue
+            dx, dy, pk = pc(b[y:y + t, x:x + t], ta)
+            if pk < 0.08:
+                continue
+            P.append((x + t / 2 - w / 2, y + t / 2 - h / 2))
+            D.append((dx, dy))
+        mad = float(np.abs(ring[-2] - b).mean())
+        if len(P) < 4:
+            out.append((np.nan, np.nan, mad))
+            continue
+        P, D = np.array(P), np.array(D)
+        for _ in range(2):
+            A = np.zeros((2 * len(P), 4))
+            A[0::2] = np.c_[np.ones(len(P)), np.zeros(len(P)), P[:, 0], -P[:, 1]]
+            A[1::2] = np.c_[np.zeros(len(P)), np.ones(len(P)), P[:, 1], P[:, 0]]
+            rhs = np.zeros(2 * len(P))
+            rhs[0::2], rhs[1::2] = D[:, 0], D[:, 1]
+            sol = np.linalg.lstsq(A, rhs, rcond=None)[0]
+            e = np.abs(A @ sol - rhs).reshape(-1, 2).sum(1)
+            keep = e < max(1.0, np.median(e) * 2.5)
+            if keep.all() or keep.sum() < 4:
+                break
+            P, D = P[keep], D[keep]
+        tx, ty, s, _r = sol
+        edge = (math.hypot(tx, ty) + abs(s) * w / 2) / base * FLOW_FPS / w * 100
+        out.append((edge, s, mad))
+    return out
+
+
+def measure_flow(path):
+    """Camera v6 gate numbers (CAMERA-GAP-STARSHIP rev 2 appendix method). None if numpy is missing."""
+    try:
+        import numpy as np
+    except ImportError:
+        return None
+    f1 = _flow_pass(np, path, 180, 320, 1)
+    f6 = _flow_pass(np, path, 360, 640, 6)
+    n = len(f1)
+    if n < 10:
+        return {"skipped": "too short"}
+    e1 = np.array([x[0] for x in f1])
+    mad = np.array([x[2] for x in f1])
+    e6 = np.array([x[0] for x in f6])[:n]
+    cut = np.where(mad > 3 * np.nanmedian(mad) + 25)[0]
+    bad = np.zeros(n, bool)
+    for c in cut:
+        bad[max(0, c - 2):c + 8] = True
+    e6 = np.where(bad[:len(e6)] | np.isnan(e6), np.nan, e6)
+    sp = np.convolve(np.nan_to_num(np.where(bad, np.nan, e1)), np.ones(5) / 5, "same")
+    sp[bad] = np.nan
+    still = np.nan_to_num(e6, nan=99) < 5
+    runs, i = [], 0
+    while i < len(still):
+        if still[i]:
+            j = i
+            while j < len(still) and still[j]:
+                j += 1
+            runs.append((j - i) / FLOW_FPS)
+            i = j
+        else:
+            i += 1
+    spz = np.nan_to_num(sp)
+    peaks, i = [], 0
+    while i < n:
+        if spz[i] > 40:
+            b = i
+            while b < n and spz[b] > 15:
+                b += 1
+            peaks.append(float(spz[i:max(b, i + 1)].max()))
+            i = max(b, i + 1)
+        else:
+            i += 1
+    dur = n / FLOW_FPS
+    v6 = e6[~np.isnan(e6)]
+    return {"marks_per_10s": round((len(peaks) + len(cut)) / dur * 10, 2), "fast_moves": len(peaks),
+            "flow_cuts": int(len(cut)), "longest_still_s": round(max(runs) if runs else 0.0, 2),
+            "still_runs_1s_per_min": round(sum(1 for r in runs if r >= 1.0) / dur * 60, 2),
+            "p90_1f": round(float(np.nanpercentile(sp, 90)), 1),
+            "median_6f": round(float(np.median(v6)), 1) if len(v6) else None,
+            "pct_below_5": round(float((v6 < 5).mean() * 100), 1) if len(v6) else None,
+            "fps": FLOW_FPS}
+
+
+def motion_gates(stats, strict=False):
+    """Camera v6 gates -> (worst, rows). WARN on a miss, FAIL with strict; SKIP when there is no flow block."""
+    flow = stats.get("flow") or {}
+    rows, worst = [], "PASS"
+    for k, (op, target) in MOTION_GATES.items():
+        v = stats.get(k) if k == "mean_hold_s" else flow.get(k)
+        if not isinstance(v, (int, float)):
+            rows.append({"gate": k, "value": None, "op": op, "target": target, "verdict": "SKIP"})
+            continue
+        ok = v >= target if op == ">=" else v <= target
+        verdict = "PASS" if ok else ("FAIL" if strict else "WARN")
+        rows.append({"gate": k, "value": v, "op": op, "target": target, "verdict": verdict})
+        if verdict == "FAIL" or (verdict == "WARN" and worst == "PASS"):
+            worst = verdict
+    return worst, rows
+
+
+def print_gates(worst, rows):
+    print("motion gates (camera v6): %s" % worst)
+    for r in rows:
+        print("  %-24s %10s %s %-6s %s" % (r["gate"], r["value"], r["op"], r["target"], r["verdict"]))
+
+
 # ---------------------------------------------------------------------------------------------- pacing
 
 _TS = re.compile(r"(\d+):(\d+):(\d+)[,.](\d+)\s*-->\s*(\d+):(\d+):(\d+)[,.](\d+)")
@@ -377,13 +535,16 @@ def silence_gaps(path, has_audio):
 
 # --------------------------------------------------------------------------------------------- measure
 
-def measure(path, srt=None, transcribe=False, whisper_model="small.en", mask=None):
+def measure(path, srt=None, transcribe=False, whisper_model="small.en", mask=None, flow=True):
     path = Path(path)
     info = probe(path)
     res = {"file": path.name, "duration_s": round(info["duration_s"], 2),
            "source_size": "%sx%s" % (info.get("width"), info.get("height")), "source_fps": info.get("fps")}
     res.update(measure_look(path, mask))
     res.update(measure_motion(path))
+    if flow:
+        fl = measure_flow(path)
+        res["flow"] = fl if fl is not None else {"skipped": "numpy not installed"}
     words, src = None, None
     if srt:
         words, src = words_from_srt(srt), "srt"
@@ -502,6 +663,15 @@ def selftest():
         ref = {"band": band([g, r, c])}
         worst, rows = compare(c, ref)
         check("compare runs", bool(rows) and worst in ("PASS", "WARN", "FAIL"), "%d rows, %s" % (len(rows), worst))
+        fl = c.get("flow") or {}
+        if "p90_1f" in fl:
+            # the 200 px/s pan is 18.5 %W/s; the cut at 6 s counts as one mark
+            check("flow: pan speed + cut", 12 <= fl["p90_1f"] <= 30 and fl["flow_cuts"] == 1,
+                  "p90_1f=%s cuts=%s" % (fl["p90_1f"], fl["flow_cuts"]))
+            gw, gr = motion_gates(c, strict=True)
+            check("motion gates run", len(gr) == 4 and gw in ("PASS", "FAIL"), gw)
+        else:
+            print("  SKIP  flow (numpy missing)")
     finally:
         shutil.rmtree(tmp, ignore_errors=True)
     print("lookgate selftest:", "PASS" if ok else "FAIL")
@@ -528,6 +698,7 @@ def main(argv=None):
     common.add_argument("--transcribe", action="store_true", help="words via faster-whisper (if no --srt)")
     common.add_argument("--whisper-model", default="small.en")
     common.add_argument("--mask", help="leave a band out of the look stats, as y0:y1 height fractions, e.g. 0.20:0.33")
+    common.add_argument("--no-flow", action="store_true", help="skip the optical-flow camera gates (faster)")
     m = sub.add_parser("measure", parents=[common])
     m.add_argument("video")
     m.add_argument("--srt")
@@ -538,6 +709,7 @@ def main(argv=None):
     c.add_argument("--stats", help="an earlier measure JSON instead of a video")
     c.add_argument("--ref", default=str(DEFAULT_REF))
     c.add_argument("--out")
+    c.add_argument("--motion-fail", action="store_true", help="camera v6 motion gate misses FAIL (exit 1)")
     b = sub.add_parser("build-ref", parents=[common])
     b.add_argument("videos", nargs="+")
     b.add_argument("--out", default=str(DEFAULT_REF))
@@ -545,7 +717,7 @@ def main(argv=None):
     a = ap.parse_args(argv)
 
     if a.cmd == "measure":
-        st = measure(a.video, a.srt, a.transcribe, a.whisper_model, _mask(a.mask))
+        st = measure(a.video, a.srt, a.transcribe, a.whisper_model, _mask(a.mask), not a.no_flow)
         js = json.dumps(st, indent=1)
         if a.out:
             Path(a.out).write_text(js + "\n", encoding="utf-8")
@@ -555,21 +727,24 @@ def main(argv=None):
         if a.stats:
             st = json.loads(Path(a.stats).read_text(encoding="utf-8"))
         elif a.video:
-            st = measure(a.video, a.srt, a.transcribe, a.whisper_model, _mask(a.mask))
+            st = measure(a.video, a.srt, a.transcribe, a.whisper_model, _mask(a.mask), not a.no_flow)
         else:
             ap.error("compare needs a video or --stats")
         ref = json.loads(Path(a.ref).read_text(encoding="utf-8"))
         worst, rows = compare(st, ref)
         print_compare(st.get("file", "?"), worst, rows)
+        gworst, grows = motion_gates(st, a.motion_fail)
+        print_gates(gworst, grows)
         if a.out:
-            Path(a.out).write_text(json.dumps({"verdict": worst, "rows": rows, "stats": st}, indent=1) + "\n",
+            Path(a.out).write_text(json.dumps({"verdict": worst, "rows": rows, "stats": st,
+                                               "gates": {"verdict": gworst, "rows": grows}}, indent=1) + "\n",
                                    encoding="utf-8")
-        return 1 if worst == "FAIL" else 0
+        return 1 if worst == "FAIL" or gworst == "FAIL" else 0
     if a.cmd == "build-ref":
         per = []
         for v in a.videos:
             print("measuring", Path(v).name, file=sys.stderr)
-            st = measure(v, None, a.transcribe, a.whisper_model, _mask(a.mask))
+            st = measure(v, None, a.transcribe, a.whisper_model, _mask(a.mask), not a.no_flow)
             mm = re.match(r"fb_(\d+)", Path(v).stem)
             if mm:
                 st["source"] = "https://www.facebook.com/reel/%s/" % mm.group(1)

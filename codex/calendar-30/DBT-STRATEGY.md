@@ -1,3 +1,5 @@
+> **Irfan, 4 Dis 2026:** DBT ikut kalendar ini sahaja (tiada lagi cari isu semasa). Setiap baris diceritakan dalam rantai masalah gaya Jambatan Pulau Pinang: jumpa masalah → jadi buat apa → masalah baru → jadi buat apa. Abaikan lajur 'format' jika bukan rantai.
+
 # Di Belakang Tabir · Kalendar 5 Disember 2026 hingga 3 Januari 2027
 
 **Pilih benda yang orang Malaysia kenal dari jauh. Ceritakan bahagian yang mereka tak boleh nampak dari situ.** Seorang pemandu boleh kenal Jambatan Pulau Pinang dalam sesaat. Yang membuatkan dia mahu terus menonton ialah melihat kereta masih lalu ketika kabel yang menanggung dek sedang diganti.

@@ -12,7 +12,7 @@ Usage:
 
 Time is Malaysia time (UTC+8) unless SCHEDULE_TZ is set (e.g. America/New_York for the Self-Made
 Engineer laptop; Windows needs `pip install tzdata`), see pipeline/platform_cfg.py. Caption = "## Facebook caption" section of post.md (caption + hashtags).
-AI label: Graph API v27 Page *post* object accepts boolean `is_ai_generated` (edit after the post exists).
+AI label: OFF by default (Irfan, 2 Dec 2026); pass --ai-label to set `is_ai_generated` (Graph v27 post object, edit after the post exists).
 We also pass it on the finish call in case the Reels endpoint honours it at creation. Never prints the token.
 State is written to output/api-posts.json (video_id, post_id, schedule, label status).
 """
@@ -111,12 +111,14 @@ def save(rec):
     json.dump(st, open(STATE, "w"), indent=1)
 
 
-def label(video_id, wait=600):
-    """Find the post for this reel and set is_ai_generated=true on it."""
+def label(video_id, wait=600, set_flag=True):
+    """Find the post for this reel and (only when set_flag) set is_ai_generated=true on it."""
     t0 = time.time()
     while time.time() - t0 < wait:
         info = call("GET", video_id, fields="post_id,status")
         pid = info.get("post_id")
+        if pid and not set_flag:
+            return pid, "off (no AI label rule, 2 Dec 2026)"
         if pid:
             r = call("POST", "%s_%s" % (PAGE, pid), is_ai_generated="true")
             print("label on post", pid, "->", r)
@@ -177,15 +179,16 @@ def main(video, post_md, when, thumb=None, chunk_mb=0):
     else:
         ts = int(dt.datetime.strptime(when, "%Y-%m-%d %H:%M").replace(tzinfo=MYT).timestamp())
         fin.update(video_state="SCHEDULED", scheduled_publish_time=str(ts))
-    r = call("POST", PAGE + "/video_reels", is_ai_generated="true", **fin)
-    if "ERR" in r and "is_ai_generated" in (r.get("msg") or ""):
+    # Irfan, 2 Dec 2026: no AI label by default on any Page; --ai-label opts in (e.g. photoreal real people).
+    r = call("POST", PAGE + "/video_reels", is_ai_generated="true", **fin) if AI_LABEL else call("POST", PAGE + "/video_reels", **fin)
+    if AI_LABEL and "ERR" in r and "is_ai_generated" in (r.get("msg") or ""):
         print("finish rejected is_ai_generated (%s) -> retry without" % r["msg"])
         r = call("POST", PAGE + "/video_reels", **fin)
     print("finish:", r)
     if "ERR" in r:
         sys.exit(1)
     rec = {"video_id": vid, "file": os.path.basename(video), "when_myt": when, "scheduled_ts": ts, "finish": r}
-    pid, lr = label(vid, wait=300)
+    pid, lr = label(vid, wait=300, set_flag=AI_LABEL)
     rec.update(post_id=pid, label_result=lr)
     save(rec)
     thumb = thumb or find_thumb(video)
@@ -200,8 +203,13 @@ def main(video, post_md, when, thumb=None, chunk_mb=0):
     print(json.dumps({k: rec[k] for k in ("video_id", "post_id", "when_myt")}))
 
 
+AI_LABEL = False
+
 if __name__ == "__main__":
     a = sys.argv[1:]
+    if "--ai-label" in a:
+        a.remove("--ai-label")
+        AI_LABEL = True
     th = None
     if "--thumb" in a:
         i = a.index("--thumb")

@@ -79,3 +79,7 @@ the same truth / word-count rules. Each Page keeps its own palette and fonts in 
 - **Rotation rule:** rotate **A → B → C** per Page, in posting order, and **never use the same layout twice in a row**
   on a Page. Check the Page's previous cover before choosing.
 - Samples (real hero frames): `branding/thumb_variants/` and the contact sheet `branding/thumb_variants/ALL.jpg`.
+
+## Anak Jati Kedah (AJK)
+
+Pick the bright cartoon frame where Bar's fix first works. Keep the gutter outlet, the dry straw or the relevant moving part visible inside the centre 1080 × 1350 of the vertical cover. Use an original 2–5 word BM hook in bold white with one yellow payoff word and a dark green keyline. For the coop pilot try **Hujan lebat, jerami kering** once the matched pour proves it. Compare two frames at phone size. Rotate A (hook above the action), B (headline over a close-up) and C (part label beside a cutaway) in posting order. Keep private Agro Buff frames off the artwork.

@@ -1,0 +1,46 @@
+{
+  "scene": "Scene",
+  "frames": [
+    1,
+    40
+  ],
+  "objects_checked": 7,
+  "whitelist_frames": [],
+  "whitelist_objects": [],
+  "pass": false,
+  "flagged": {
+    "POP_scale": [
+      {
+        "frame": 10,
+        "kind": "scale",
+        "detail": "scale",
+        "from": 0.01,
+        "to": 1.0
+      }
+    ],
+    "POP_teleport": [
+      {
+        "frame": 12,
+        "kind": "teleport",
+        "detail": "3.000 m in one frame",
+        "size": 1.732
+      }
+    ],
+    "POP_alpha": [
+      {
+        "frame": 14,
+        "kind": "material",
+        "detail": "fade:Principled BSDF:alpha",
+        "from": 0.05,
+        "to": 1.0
+      },
+      {
+        "frame": 14,
+        "kind": "material",
+        "detail": "fade:nt:nodes[\"Principled BSDF\"].inputs[4].default_value[0]",
+        "from": 0.05,
+        "to": 1.0
+      }
+    ]
+  }
+}

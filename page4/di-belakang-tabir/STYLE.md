@@ -1,5 +1,7 @@
 # Di Belakang Tabir · Dalam Benda
 
+> **Format DIKUNCI (Irfan, 4 Dis 2026): rantai masalah gaya Jambatan Pulau Pinang.** Ada masalah → jadi buat apa → jumpa masalah baru → jadi buat apa → masalah lagi → jadi buat apa, sampai payoff. Setiap isu baru yang trending dimasukkan ke dalam rantai yang sama. Jangan guna struktur lain.
+
 ## Kamera ikut benda
 
 Buka pada kesan yang penonton kenal. Bila bumbung sudah senyap tetapi paip masih mengalir, masuk melalui mulut paip, ikut air sampai ke kolam, kemudian kembali ke mulut paip yang sama. Untuk resit, ikut satu baris harga hingga nampak bahagiannya dalam bakul. Hadkan satu soalan dan satu laluan per Reel.

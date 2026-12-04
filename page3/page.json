@@ -71,8 +71,7 @@
   "sign_off": "Another one decoded.",
   "comment_prompt": "What should we decode next?",
   "caption_opener": "Decoded: ",
-  "length_s": {"target": [75, 100], "floor": 60, "cap": 120},
-  "word_count": [200, 300],
+  "length_s": {"policy": "Choose the duration that delivers the visual hook and completes its story."},
   "posting": {
     "timezone": "America/New_York",
     "note": "Times are US Eastern wall-clock; the scheduler converts with a tz database (EST/EDT shift), never a fixed MYT offset.",

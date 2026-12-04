@@ -1,7 +1,7 @@
 # Build #5 — Thermosiphon solar water heater
 
 **Page:** Self-Made Engineer · **Season 1 "Off-Grid Hollow"** · **Chip:** BOLTS · BUILD #5
-**Title / hook line:** "His gas bill was crazy, so he heats shower water with black pipe and the sun"
+**Title / hook line:** "Why is your shower cold when the pipe on your roof is hot?"
 **Narrator:** fixed Fenrir, natural American accent, third person. Bolts never speaks.
 **Outfit:** `roofer` (fall-arrest harness + lanyard, hard hat with chin strap, knee pads; outfit chip: "TODAY: ROOFER BOLTS"). One outfit for the whole reel.
 **Target length:** ~90 s at ~175 WPM (VO word count is in the final section).
@@ -13,15 +13,13 @@ Numbers are written the way the narrator says them. Only the lines tagged `VO:` 
 
 ---
 
-## Beat 1 — HOOK (0:00–0:14, `day`, bright sun)
+## Opening v3 · first 10 seconds for review
 
-VO: The gas bill showed up, and Bolts nearly dropped his coffee. A big chunk of it? Just hot water. Heating water eats close to a fifth of a home's energy. Meanwhile, the sun's been cooking his roof all summer. For free.
+Begin inside the workshop bathroom. Frame the showerhead, the falling spray and Bolts’ fingers together. Water visibly splashes on his hand; he flinches and withdraws it. Hold the reaction long enough to read. Accelerate along the pipe, through the ceiling and out onto the roof to reveal the sun-heated collector. Hold the contrast, then show the tank position. Preserve the geography for the eventual shower retest.
 
-- **Move in:** opening 1 s drone-style whip from the horizon down to the front porch of [H].
-- **Hold:** slow push in on Bolts on the porch with the bill. On "Just hot water": travel (1.5 s) around the north side of the house past the white propane tank. On "Meanwhile, the sun's": travel (2 s) over the back yard to the workshop's metal roof [S], heat shimmer rising off it.
-- **Overlays:** chip "BOLTS · BUILD #5". Outfit chip "TODAY: ROOFER BOLTS" for 2 s. Big words: "GAS BILL." then "OUCH." Label on the propane tank: "WATER HEATING ≈ 18 % OF HOME ENERGY (DOE)". HUD on the roof: "ROOF 140 °F+" (needle gauge). Big word: "FREE."
-- **Bolts / Torque:** Bolts on the porch, coffee mug in one hand, bill in the other; the mug tips and he catches it. He looks up at the sun and squints. Torque naps in the shade of the red pickup.
-- **Assembly cue:** none. All four earlier builds on their idle animations.
+VO: You reach into the shower. Ice cold. So why is the pipe on your roof hot?
+
+Check the clean first three seconds at phone size. Deliver those same frames without captions or audio and the finished ten seconds. The later beats below are draft material for after opening approval.
 
 ## Beat 2 — MISSION + callback to Build #3 (0:14–0:24, `day`)
 

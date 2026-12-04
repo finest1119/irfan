@@ -139,7 +139,7 @@ def metadata(reel, index):
     return dict(facebook_id=reel["id"], title=title, description=description,
                 facebook_time=reel.get("scheduled_publish_time") or reel["created_time"],
                 facebook_published=reel["published"], views=reel.get("views", 0),
-                copy_source=source, synthetic=True)
+                copy_source=source, synthetic=False)  # Irfan 2 Dec 2026: no AI/synthetic label by default
 
 
 def probe(path):
@@ -211,6 +211,9 @@ def main():
         if args.upload:
             from youtube_api import Uploader
             uploader = Uploader(page, category)
+            # Give the earliest pending release first access to the channel's quota.
+            reels.sort(key=lambda reel: uploader.schedule.get(reel["id"]) or
+                       timestamp(reel.get("scheduled_publish_time") or reel["created_time"]))
         for reel in reels:
             vid = reel["id"]
             if vid in held:

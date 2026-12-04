@@ -1,0 +1,20 @@
+{
+  "scene": "Scene",
+  "frames": [
+    1,
+    96
+  ],
+  "objects_checked": 28,
+  "whitelist_frames": [],
+  "whitelist_objects": [],
+  "pass": false,
+  "flagged": {
+    "POP_sphere": [
+      {
+        "frame": 60,
+        "kind": "visibility",
+        "detail": "appears"
+      }
+    ]
+  }
+}

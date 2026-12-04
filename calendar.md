@@ -41,6 +41,17 @@ Post times (US Eastern / Malaysia): **8:00 AM ET (9 PM MYT)**, **12:30 PM ET (1:
 | Sun 29 | 2 | 🇺🇸 First winter freeze | Why bridges freeze before roads (black ice) | black ice |
 | Sun 29 | 3 | Week recap (US/UK/EU/RU/JP/CN only) | 5 biggest events this week, explained | world news this week |
 
+| Mon 30 | 1 | 24 Nov 2026 full supermoon; NASA JPL and independent astronomy calendar | Moon illusion versus actual distance change | moon illusion |
+| Mon 30 | 2 | 28 Nov NY forecast includes modest lake-effect showers; no major storm claim | Follow lake heat and moisture into a narrow band | lake effect |
+| Mon 30 | 3 | Black Friday 27 Nov 2026 / Thanksgiving shopping weekend | The parcel sorting chain | parcel sorting |
+| Tue 1 Dec | 1 | A quake struck offshore near Manhattan Beach, California, on 28 Nov | How a warning can travel ahead of strong shaking | earthquake early warning |
+| Tue 1 Dec | 2 | The European–Japanese BepiColombo mission entered Mercury orbit on 21 Nov after eight years | Rewind from capture through the gravity assists | Mercury orbit |
+| Tue 1 Dec | 3 | S&P kept France at A+ and changed its outlook to negative on 27 Nov | Reading the two entries on a sovereign credit report | France credit outlook |
+| Thu 3 Dec | 1 | 🇪🇪🇷🇺 Estonia closed all road crossings with Russia from 1 Dec, review after six months (RESEARCH PICK 2026-12-01, from Backlog Fri 27 #2) | If you were there on the border bridge: why a country closes a land border | Estonia border |
+| Thu 3 Dec | 2 | 🇺🇸 US regulators closed a $5.9B Indiana bank on Fri 27 Nov, largest US bank failure since April 2024; no depositor lost money (RESEARCH PICK 2026-12-01) | Bank failure, myth vs reality (deposit insurance, Friday closures, buyers) | bank failure |
+| Thu 3 Dec | 3 | 🇨🇳 China hosts North Korea's leader for a state visit; he was expected to travel by train (announced 29–30 Nov; re-check on posting day) (RESEARCH PICK 2026-12-01) | Why some leaders travel by train (question ladder) | Kim train |
+| Thu 3 Dec | 4 | 🇯🇵 Record short-program score of 114.81 at the NHK Trophy, Tokyo (27 Nov) (RESEARCH PICK 2026-12-01) | How a quad jump works, rewound | quad jump |
+
 ## Notes
 - Florida Learjet crash (Nov 1) skipped for now (likely the example you mentioned); can be used later with a new angle.
 - War topics (Tue 24 #2; the old Fri 27 #2–3 rows are now in Backlog): Meta may limit monetization. Keep them technical/educational; swap for evergreen if reach drops.
@@ -53,6 +64,6 @@ Post times (US Eastern / Malaysia): **8:00 AM ET (9 PM MYT)**, **12:30 PM ET (1:
 | Thu 26 #3 (swapped 2026-11-24) | 🇨🇳🇯🇵 Typhoon Champi (October storm; hook stale, use with the next late-season typhoon) | Why typhoons still hit China and Japan late in the year | typhoon |
 | Wed 25 #3 (swapped 2026-11-24) | 🇬🇧 Met Office heavy rain warning (Nov 17); use with the next named UK storm | Why the UK floods so often | UK flooding |
 | Fri 27 #1 (swapped 2026-11-26) | 🇺🇸 Black Friday crowds (seasonal; next use: Boxing Day / New Year crowds or a fresh crowd event) | How crowd crushes happen and how to survive one | crowd crush |
-| Fri 27 #2 (swapped 2026-11-26) | 🇷🇺🇪🇺 Russia–Estonia border tension (needs a fresh verified hook) | Why the Baltic border is Europe's tensest line | Russia Estonia |
+| Fri 27 #2 (swapped 2026-11-26) | 🇷🇺🇪🇺 Russia–Estonia border tension (USED 2026-12-01 → Thu 3 Dec #1 with fresh hook: road crossings closed 1 Dec) | Why the Baltic border is Europe's tensest line | Russia Estonia |
 | Fri 27 #3 (swapped 2026-11-26) | 🇺🇸 Pentagon warns Ukraine on deep drone strikes (needs a fresh verified hook) | How long-range attack drones work | attack drones |
 | Sat 28 #3 (swapped 2026-11-26) | 🇬🇧🇪🇺 2026–27 European windstorm season (last storm Talia ended Nov 21; use with the next named storm, next western-list name is Chloe) | How windstorms form and get their names | Europe windstorm |
