@@ -5,7 +5,7 @@ description: Complete A-to-Z production skill for the Everyday Decoded (ED) Face
 
 # Everyday Decoded · production skill (rebrand 4 Dec 2026)
 
-Authority: AGENTS.md wins over this file. Within the sources, the newest dated Irfan rule wins. **Irfan, 4 Dec 2026 ~22:04 MYT: totally rebrand ED from the three reference reels below.** That rule wins over `research/SCRIPT-RULES.md` (1 Dec), the old ME/PBR look, the 40–150 s cap, the ME + World Decoded 500K-only topic list, and `reel-3d-quality` / ME-Gate look rules **for ED only**. Other Pages are unchanged. Every rule you must follow is written here.
+Authority: AGENTS.md wins over this file. Within the sources, the newest dated Irfan rule wins. **Irfan, 4 Dec 2026 ~22:04 MYT: totally rebrand ED from the three reference reels below.** **Irfan, 4 Dec 2026 ~22:12 MYT: pick topics by studying 500K+ reels (million views better) from The World Decoded, Bru3D and Peekr3D, then make a similar topic.** That rule wins over `research/SCRIPT-RULES.md` (1 Dec), the old ME/PBR look, the 40–150 s cap, the ME + World Decoded 500K-only topic list, and `reel-3d-quality` / ME-Gate look rules **for ED only**. Other Pages are unchanged. Every rule you must follow is written here.
 
 ## 0. The three reference reels (method only)
 
@@ -37,11 +37,13 @@ No recurring character is required. The Spark is not part of this format. No hum
 ## 2. Topics
 
 - **Kind of topic (Irfan, 4 Dec 2026):** everyday how-it-works. Start from a simple version anyone already understands (a can, a slot in a box, a flat wall). The real thing is that simple version plus named parts, each added because the last one caused a new problem.
-- Idea sources: World Decoded, Bru3D, Peekr3D, and other how-it-works reels of this same method. Take the **topic and the chain**, change the story a little (different object, setting or numbers). **Never reuse their footage, frames, models, on-screen text or narration.**
-- The old "Mildly Elsewhere and World Decoded 500K+ only" list (`ED-REFS-500K.md` / planned `ED.csv` rows) is **not** the topic source anymore. Do not run an old `ED.csv` row that is not this how-it-works chain.
+- **How to pick a topic (Irfan, 4 Dec 2026 ~22:12 MYT):** Prioritize studying these three Pages: **The World Decoded, Bru3D, and Peekr3D.** Take their reels with **500K+ views**. **Million-view reels are better and come first.** Study each reel's topic and how its story is built. From that, decide our own topic that is roughly the same kind. Our topic should be roughly like that reel's topic, written as our own chain. Never copy their footage, frames, models, on-screen text or narration.
+- Log for each candidate: Page, reel URL, view count as shown, and the one-line chain. Prefer the highest-view reels that fit the how-it-works method in section 0. A reel under 500K views from these Pages is not the topic source. Other Pages are not the main source.
+- Take the **kind of topic and the chain**, then make ours. Change the story (different object, setting or numbers) enough that it is our episode. **Never reuse their footage, frames, models, on-screen text or narration.**
+- The old "Mildly Elsewhere and World Decoded 500K+ only" list (`ED-REFS-500K.md` / planned `ED.csv` rows) is **not** the topic source anymore. Do not run an old `ED.csv` row that is not this how-it-works chain studied from a 500K+ reel on those three Pages.
 - A weak topic is a single part with nothing that fails, or a chain whose next problem does not come from the last fix. Kitchen-timer / stapler level is still too thin unless the chain is real.
 - No current-issue topics. Never invent a topic, script, VO, stills or G3 just to fill time or VRAM.
-- Log the reference URL and the one-line chain (simple thing → each named part → takeaway) before writing the script.
+- Log the reference Page, reel URL, view count (must be 500K+; million better), and the one-line chain (simple thing → each named part → takeaway) before writing the script. Then write our similar topic, not theirs.
 
 ## 3. Facts and sources
 
@@ -158,7 +160,7 @@ ffmpeg -v error -ss "$shot_start" -t "$shot_seconds" -i "$episode/animatic.mp4" 
 
 | Gate | Builder does | Chief checks |
 |---|---|---|
-| G0 | Topic of this kind; reference URL; one-line chain; two sources for the mechanism. | Chain is one system; each problem comes from the last fix |
+| G0 | Topic of this kind, from a **500K+** reel (prefer 1M+) on The World Decoded, Bru3D or Peekr3D; log Page, URL, views, one-line chain; our similar topic; two sources for the mechanism. | Reference is 500K+ on those three Pages; our topic is similar not copied; chain is one system; each problem comes from the last fix |
 | G1 | Script passes section 5; settings; written storyboard. **No stills.** Clocks are estimates until VO is locked. | Script, facts, names, takeaway, Follow us line |
 | **VO** | Production VO from the confirmed script, before any stills. | Locked take |
 | **G2 STOP** | Only after the VO is locked. 540×960 EEVEE toon stills from the episode scene, ≥1 per beat, timed to that VO. Do not invent ME comparison stills. | Toon look, same set, failure visible, name card, stills match the VO |
@@ -243,7 +245,7 @@ Public, **no AI label**. After booking, `status` that video, and log video ID an
 
 ## 20. Do-not list
 
-- No current-issue topics. No photoreal ME/PBR look on ED. No human builder. No invented script/VO/stills/G3/G4 to fill VRAM.
+- No current-issue topics. No topic whose reference is not a 500K+ reel from The World Decoded, Bru3D or Peekr3D. Do not copy their topic, footage, frames or narration. No photoreal ME/PBR look on ED. No human builder. No invented script/VO/stills/G3/G4 to fill VRAM.
 - Never reuse reference footage, frames, models, on-screen text or narration. Do not invent reference images.
 - No Malaysian references. No WhatsApp. No Bar.
 - Do not skip "That's the [name]." Do not end without the takeaway and the Follow us / send this line.
