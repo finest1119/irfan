@@ -1,11 +1,23 @@
 ---
 name: everyday-decoded-production
-description: Complete A-to-Z production skill for the Everyday Decoded (ED) Facebook Page — original 3D "how it really works" reels for a US audience, built on topics and structures from 500K+ Mildly Elsewhere and World Decoded reels. Load this skill first (and only this Page skill) whenever you pick an ED topic, verify the mechanism, write or score a script, storyboard, build or animate the Blender scene, render (local or RunPod), run ME-Gate G0–G4 and final QC, make the cover, write the post.md, ask for approval, reconcile the queue, book, comment, cross-post to YouTube or log an ED reel. It holds every Page rule and every shared house rule as of 4 Dec 2026; reel-3d-quality stays the deep reference.
+description: Complete A-to-Z production skill for the Everyday Decoded (ED) Facebook Page. Original US-English "how it works" reels in simple 3D toon, built the way three reference reels work (World Decoded car engine, Bru3D vending-machine coin, Peekr3D seawall to tetrapods): start from a simple thing you already have, each fix causes the next problem on the same object, name every part, end with a takeaway plus Follow us / send this. Load this skill first (and only this Page skill) whenever you pick an ED topic, verify the mechanism, write or score a script, storyboard, record VO, build or animate the Blender scene, render (local or RunPod), run G0–G4 and final QC, make the cover, write the post.md, ask for approval, reconcile the queue, book, comment, cross-post to YouTube or log an ED reel.
 ---
 
-# Everyday Decoded · production skill (A to Z)
+# Everyday Decoded · production skill (rebrand 4 Dec 2026)
 
-Authority: AGENTS.md wins over this file; within the sources the newest dated Irfan rule wins (4 Dec 2026 rules are newest). Deep references are linked; every rule you must follow is written here.
+Authority: AGENTS.md wins over this file. Within the sources, the newest dated Irfan rule wins. **Irfan, 4 Dec 2026 ~22:04 MYT: totally rebrand ED from the three reference reels below.** That rule wins over `research/SCRIPT-RULES.md` (1 Dec), the old ME/PBR look, the 40–150 s cap, the ME + World Decoded 500K-only topic list, and `reel-3d-quality` / ME-Gate look rules **for ED only**. Other Pages are unchanged. Every rule you must follow is written here.
+
+## 0. The three reference reels (method only)
+
+Study these. Do **not** copy their footage, frames, models, captions or narration.
+
+| Reel | Page | Length | What to take |
+|---|---|---|---|
+| [Engine from a can](https://web.facebook.com/reel/1907772757248650) | The World Decoded | 180 s | 3D toon workshop, one engine the whole time. "If you light a drop of gasoline inside a can…" then But / So / "That's the piston / crankshaft / valves / camshaft / four-stroke / flywheel / throttle / starter." Bike-pedal analogy. Caption mystery answered mid-video. Ends "Follow us and send this to that friend who…" |
+| [Vending machine fake coins](https://web.facebook.com/reel/1498628815513156) | Bru3D | 131 s | Opens "How does a vending machine know your coin is real? If you cut a slot into a box… you already have a vending machine." Each fake beats the last fix. Names: balance arm, magnet, pin, coin return button, electronic validator. 2.5D diagram of the inside. Ends with practical advice. |
+| [Seawall to tetrapods](https://web.facebook.com/reel/1214247817939669) | Peekr3D | 134 s | Frame 0 shows the finished tetrapod pile, then it clears to a bare flat wall. "If you pour a tall, flat concrete wall… you already have a seawall." Each fix causes the next problem. Names: recurve wall, toe armor, rubble mound, tetrapods. "You might think…" then the real solution. Ends "So next time you see… never climb…" Same shoreline the whole time. |
+
+Shared method: **"If you [simple thing], you already have [X]. But [the last fix causes a new visible problem]. So [add the next part on the same object]. That's the [NAME]."** Repeat. One object/system. Show each failure actually happening. Name each part. End on something the viewer can use, then Follow us / send this.
 
 ## 1. Page identity
 
@@ -13,123 +25,113 @@ Authority: AGENTS.md wins over this file; within the sources the newest dated Ir
 |---|---|
 | Page | Everyday Decoded (ED; formerly Beyond Measure) · Page ID `1379706781903422` |
 | Audience | US. No Malaysian references, places or units. |
-| Language | US English and US units; full technical names on first use. |
-| Voice | **Sadaltager**. Recurring character: **the Spark**. |
-| Machine | Asus ROG (local `.env`). Mac posts comments with `.env.page3`. Filenames only; never open them. |
-| Watermark | exactly `Everyday Decoded` (watermark text "Everyday Decoded"), first to last frame. |
-| Cadence | one reel per window, windows A–D (section 19). |
+| Language | US English and US units. Full technical name the first time a part is named. |
+| Voice | **Sadaltager**, one narrator, US English. No presenter. Do not invent a different voice name. |
+| Machine | Asus ROG builds and books ED. Mac posts comments with `.env.page3`. Filenames only; never open them. |
+| Watermark | exactly `Everyday Decoded`, first to last frame. |
+| Label | Keep **3D illustration**. Platform AI label off. |
+| Cadence | one reel per window, windows A–D (section 17). |
 
-## 2. Topic source
+No recurring character is required. The Spark is not part of this format. No human builds the mechanism.
 
-- **No current issues (Irfan, 4 Dec 2026).** Topics come only from Mildly Elsewhere and World Decoded reels with **500K+ views**: `codex/calendar-30/ED-REFS-500K.md` (47 reels) and the planned rows of `codex/calendar-30/ED.csv` (`title`, `format` = reference structure, `visual` = reference topic, `source` = reference reel URL).
-- Take the reference's **topic and structure**, change the story a little (new setting, object, characters, numbers), and make everything ourselves: script, 3D, shots, words.
-- **Never reuse their footage, frames or narration** (Facebook originality rules). Reference frames stay private for comparison.
-- A good ED topic: a recognisable situation with a surprising consequence and a mechanism that needs at least two causal steps. Rejected level: kitchen timers, staplers, automatic umbrellas. Rewording a basic "how does X work" does not fix a weak premise.
-- When idle, take the next planned ED.csv row (never-idle rule); do CPU prep for the next reel while the GPU renders.
+## 2. Topics
+
+- **Kind of topic (Irfan, 4 Dec 2026):** everyday how-it-works. Start from a simple version anyone already understands (a can, a slot in a box, a flat wall). The real thing is that simple version plus named parts, each added because the last one caused a new problem.
+- Idea sources: World Decoded, Bru3D, Peekr3D, and other how-it-works reels of this same method. Take the **topic and the chain**, change the story a little (different object, setting or numbers). **Never reuse their footage, frames, models, on-screen text or narration.**
+- The old "Mildly Elsewhere and World Decoded 500K+ only" list (`ED-REFS-500K.md` / planned `ED.csv` rows) is **not** the topic source anymore. Do not run an old `ED.csv` row that is not this how-it-works chain.
+- A weak topic is a single part with nothing that fails, or a chain whose next problem does not come from the last fix. Kitchen-timer / stapler level is still too thin unless the chain is real.
+- No current-issue topics. Never invent a topic, script, VO, stills or G3 just to fill time or VRAM.
+- Log the reference URL and the one-line chain (simple thing → each named part → takeaway) before writing the script.
 
 ## 3. Facts and sources
 
-- **Core claim must be true:** the mechanism. Verify mechanism **and units with two reputable sources** (meets both the ED rule and the 3 Dec one-source floor). Record what each source supports.
-- Everything around the mechanism may be dramatized or fictional: the house, street, car, people, dialogue. Never invent casualties, blame or quotes from real people.
-- In comparisons, write which variables are held constant and which intervention changes. Make hypothetical outcomes clearly hypothetical when the real outcome is revealed.
-- Mark reconstructed scenes `3D illustration` where the brief asks. Recheck time-sensitive facts on posting day.
+- **Every named part and what it does must be true.** Verify the mechanism **and units with two reputable sources**. Record what each source supports.
+- The simple opening ("If you… you already have") must still be physically fair, not a cartoon lie that teaches the wrong mechanism.
+- Do not invent numbers, quotes, brand claims, or "engineers say." Recheck time-sensitive facts on posting day.
+- Mark the video `3D illustration` where the brief asks.
 
-## 4. Story structure
+## 4. Story
 
-**The structure follows the reference reel (Irfan, 4 Dec 2026).** Use the ED.csv `format` key:
+1. **One system the whole time.** Same workshop, same machine, same shoreline, same coin path. Do not cut away to an unrelated object.
+2. **Optional visual bookend (Peekr3D):** 0–2 s of the finished thing people actually see, then it clears and the story starts from the simple version. The ending returns to that finished thing. Not required.
+3. **Opening line, from frame 1:** "If you [simple thing], you already have [X]." The picture must show that simple thing. An opening question ("How does X know…?") is allowed but **not required**. Do not open with a spoken structure label.
+4. **Each beat:** But [the previous part/fix causes a new problem you can see] → So [add the next real part on the same object] → **That's the [NAME]** (or "Those are the [names]").
+5. The next But **must come from the last So**. If it does not, the story is wrong. Redo it.
+6. **Show the failure actually happening** (the washer tips the arm, the wall loses its footing, the car shakes, the can fills with smoke). Then show the new part actually working.
+7. Allowed, not required: a short everyday analogy (bike pedals for a crankshaft); "You might think [the obvious wrong fix]…" then why it fails, then the real named solution; "And here's the trick" / "The solution?" once, only when the picture is about to show it.
+8. A curiosity question may live in the **caption** and be answered mid-video when that part is added (World Decoded melt question → cooling). Do not leave it unanswered.
+9. **Takeaway** near the end: "That's why you…" or "So next time you see…", plus one practical use or one safety warning.
+10. **Mandatory last spoken beat (Irfan, 4 Dec 2026, option B):** "Follow us and send this to [a person tied to this topic or to the misconception the video just cleared]." Example shape only, do not copy: "Follow us and send this to that friend who still thinks the gas pedal pours in gasoline."
+11. **Pacing:** a new But about every 8–15 s. After a part is added, keep it moving. Do not hold still longer than 1.5 s unless that shot is meant to be still.
+12. **Duration about 2–3 minutes (about 120–180 s)**, in the range of the three reels. Not the old 40–150 s cap. Do not pad. If the real chain is shorter, it can run near 120 s. Do not invent extra unrelated parts to fill time.
 
-| Key | Shape |
-|---|---|
-| chain | problem chain: attempt → consequence → next obstacle (But/So), matched retest as proof. Water Tower uses this. |
-| rewind | incident first → rewind to the cause → hidden mechanism → replay the outcome from an informative angle. |
-| compare | contrasting outcomes under the same conditions; hold the variables constant. |
-| puzzle | perspective puzzle: the impossible-looking view, then the angle that resolves it. |
-| scale | familiar unit → extraordinary whole. |
-| process | hidden process / step-by-step build: simple working model, its limit, add the next part, replay with it engaged, end wide on the whole system. |
+## 5. Script rules and QC
 
-- **Every reel opens on a strong visual hook in 0–3 s** that reads with sound off: a striking action, consequence, comparison or mystery (an engine hitting the ground; a loose wheel entering the stands).
-- Pair the opening image with the question it raises and the ending image with the answer. Show the viewer what resolves the opening question.
-- Change a visible condition every 4–10 s. End on a statement over the answer image; returning to the opening frame is optional.
-- Duration 40–150 s; ED has no fixed target. A single-mechanism explainer still needs ≥40 s: add a setup beat and a consequence beat, never filler.
-- Water Tower example: strong stream turns weak at the same open faucet → track upstream to the elevated tank; the matched pitcher test shares tap, pitcher, camera, timer, pump setting and demand.
+Write the full narration first. Confirm it before any VO.
 
-## 5. Script rules
+- Voice on frame 1, over the simple thing (or over the 0–2 s finished-thing bookend, then the simple thing).
+- Use the chain in section 4. Name every added part in the VO, with the full technical name the first time.
+- US English, US units. Numbers that matter get a human-scale comparison when it helps, not on every line.
+- No "watch / look / notice this." No spoken labels like "Hook," "Beat 2," or "But:" as a word the narrator says. Saying "That's the [name of the part]" is required, not a violation.
+- Do not reuse sentences or distinctive phrases from the reference narration.
+- Last line is the Follow us / send this line.
 
-Mandatory (`research/SCRIPT-RULES.md`, 1 Dec 2026):
-1. Voice on frame 1. Hook = ONE declarative sentence about what is on screen, done by ~3.5 s ("This [thing] just [did X]."). No opening question.
-2. State a contradiction as fact so the viewer asks.
-3. Move only by "But [visible symptom]." / "So [visible action]." every 4–10 s; close each loop in 1–2 sentences.
-4. No spoken structure labels. 5. No "watch / look / notice / here's the trick".
-6. No narrator questions; at most one "Ever…?" analogy after the reveal.
-7. One "You see," mechanism sentence at 40–80 %, after the symptom, with an everyday analogy.
-8. Every number above ~10 gets a human-scale comparison; name a part when it is needed, full technical name first time.
-9. Sentences 8–15 words; 3.0–3.4 words/s measured.
-10. Closing statement ("That's why…"); no spoken question, share line or CTA. Engagement question only in the Page comment.
+**Script QC (must all pass before VO):**
+- [ ] Opens "If you…, you already have [X]" (optional short question before it)
+- [ ] One system; every But comes from the previous So
+- [ ] Every added part is named ("That's the / Those are the [name]")
+- [ ] Each failure and each new part can be shown, not only described
+- [ ] Takeaway "That's why" or "So next time" with a use or a warning
+- [ ] Last line is Follow us and send this to [specific person]
+- [ ] About 120–180 s at a natural explainer pace; two sources support the mechanism
+- [ ] No copied wording from the reference reels; no Malaysian references; no invented facts
 
-**Script QC (1 point each; release ≥8/10, hard rules non-negotiable):**
-- [ ] Hook sentence from 0.0 s, ≤3.5 s, describes the first image
-- [ ] Viewer-made question writable; narrator never asked it
-- [ ] Hook mystery answered on screen after 40 % and before the closing line
-- [ ] ≥3 But/So pivots, no gap >~10 s
-- [ ] 0 labels, 0 watch/look
-- [ ] 0 narrator questions (one "Ever…?" allowed)
-- [ ] One "You see," hinge at 40–80 % with analogy
-- [ ] Numbers made human; US units; technical names
-- [ ] 8–15-word sentences; 3.0–3.4 words/s
-- [ ] Closing statement; 40–150 s
-- [ ] Structure matches the reference row; no reused wording from the reference narration
+## 6. Production order, storyboard, VO
 
-## 6. Storyboard and scene plan
+**Production order (Irfan, 4 Dec 2026):** Confirm the written script, settings and written storyboard first. Do **not** render stills yet. Record the production voiceover from that confirmed script. Then make the G2 stills timed to the locked VO. Then animate G3 from those stills and that VO, then G4. If the script changes after the VO exists, re-record the VO before new stills or animation. Written panels are not stills.
 
-**Production order (Irfan, 4 Dec 2026):** Confirm the written script, settings and written storyboard first. Do **not** render stills yet. Record the production voiceover from that confirmed script. Then make the G2 stills timed to the locked VO. Then animate G3 from those stills and that VO, then G4. If the script changes after the VO exists, re-record the VO before new stills or animation. Written panels are not stills. Written script, settings, scene plan and written storyboard still have to be confirmed before that VO.
-- Write each voice line beside its visible evidence. Per row: VO cue, location, start subject, travel path, destination, new evidence, transition.
-- Opening state, change and consequence are separate panels; the last panel answers the first.
-- **Cutaway decision per beat:** hidden mechanism → CUTAWAY (section, x-ray/glass, peel-away via `pipeline/cutaway/cutlib.py`), otherwise write why the exterior explains it.
-- Each process shot: stages 0/25/50/75/100 %, contact point, debris, duration in frames. Treat frame counts as estimates until the VO is locked, then retime them to that take.
-- Watch 0–3 s muted at phone size: record the hook timestamp, what is visible and the question it creates. Record version, reviewer, verdict, fixes. A change to hook or mechanism reopens the review.
-- Deep reference: `research/mildly-elsewhere-13/PANDUAN-PRODUKSI.md`, `KAJIAN.md`, `bukti-kamera.jpg`.
+Storyboard, one row per But / So / name:
+- VO line (exact, from the confirmed script) and its time once the VO is locked
+- What is on screen in the same set
+- The failure that must be visible
+- The part that appears, and the on-screen name card when the VO says the name
+- Camera (stay, slow pull-back, or slow orbit as the system grows)
 
-## 7. 3D look
+Do not write a new location unless the same system is still in frame.
 
-ME render and animation **quality** in every shot (Pool Pop is the house model). Cutaways whenever they explain ("cantik"), not mandatory.
+**Voice:** Sadaltager, US English, one narrator. Generate only after the written script and written storyboard are confirmed, and **before** any G2 stills. If Gemini TTS hits the daily rate limit, continue in a new Gemini project; do not wait and do not buy. Never print project IDs or keys. Time stills, captions, name cards, sound and edit to the recorded take. Fix pauses over 1.2 s. Ambience plus scene SFX via `pipeline/quality/sfx.py`, ducked under the voice; contact SFX on the contact frame.
 
-Build from `pipeline/quality/me_kit.py` in Blender 5.3 (`Library()`, `set_format`, `use_eevee`, `world_sky`, `sun_and_fill`, `camera_rig`, `camera_mark`, `page_plates(scene, "ED")`).
-- Sky: `kloofendal_48d_partly_cloudy_puresky`, saturation 1.65, background 0.89; carry textured ground to a tree line or skyline.
-- Sun (0.55, 0.62, −0.62), strength 5, RGB (1, 0.93, 0.82), 2.8°; 320 W 4 m bounce disk. AgX Medium High Contrast; dark inserts eased to −0.40 … −0.78 EV.
-- Materials (box-projected, blend 0.18, bump 0.29): asphalt `asphalt_pit_lane` 2 m; soil `coast_sand_01` 1.55 m; concrete `concrete_floor_01` 1.15 m; grass `leafy_grass` 1.15 m.
-- Clear water: turquoise (0.026, 0.42, 0.50), roughness 0.13, transmission 0.55, IOR 1.333, moving surface and rings. **Groundwater must read as water: blue/teal (0.025, 0.30, 0.36)**, never grey.
-- Density: Pool Pop yard = two houses, four chairs, three palms, fourteen shrubs, sixteen distant canopies, fence, ladder. Frame out empty lawn/sky.
+## 7. 3D animation style
 
-**Quality checklist:**
-- [ ] Geometry: bevels, thickness, nothing floating, secondary detail (screws, seams, welds, cables, labels, grime)
-- [ ] Materials: PBR variation (dirt, wear, roughness, damp), correct IOR, subsurface on skin/leaves, no toy plastic
-- [ ] Lighting: HDRI + GI, key/fill/rim, contact shadows, AgX
-- [ ] Camera: 35–50 mm, DOF, eased moves, motion blur
-- [ ] Animation: eased, overlapping, real contact
-- [ ] Ground to horizon; cloud-depth sky; wides with life and scale
-- [ ] Water moves and reflects; groundwater blue/teal
-- [ ] Numbers/markers match the VO
+**Simple 3D toon, like World Decoded and Peekr3D. Not ME / Pool Pop PBR.** For ED, do not use the photoreal ME kit look (kloofendal HDRI, AgX photoreal materials, dirt/wear PBR, "no toy plastic," ground-to-horizon life). `pipeline/quality/me_kit.py` is not the ED look.
 
-## 8. Characters and assets
+- Flat, readable colors. Simple forms. Soft or even light. Soft shadows are fine. Black outlines are optional (Bru3D has them; the two 3D reels mostly do not).
+- One consistent set. Add parts onto the same object. Cutaway / section view whenever the inside is the point (engine can, coin path, wall footing).
+- **2.5D / flat side diagram only** when the inside mechanism is clearer that way (Bru3D coin mech). The outside of the object can stay 3D toon. Do not make the whole reel 2D by default.
+- No human builder. Parts appear, slide or drop into place and then work (self-assembly, Agro Buff style). Each part lands in 0.5–1.5 s, eased, no pops. A person may be absent, or stand and react; they do not assemble the machine.
+- After a part is added, it keeps cycling. One mechanical cycle about 0.5–1.5 s. Speed real machines 2–4× if needed so it reads.
+- Camera: few cuts. Slow pull-back or slow orbit as the system grows. Keep the named part large and unobstructed at the moment it is named. Avoid a new camera mark every few seconds just for motion.
+- Name card on screen when the VO says the name (boxed word, or large colored name with an arrow to the part, like "TOE ARMOR" / "TETRAPODS").
+- End: wide on the whole system. If the bookend was used, return to that finished view. The Follow us / send this line may show a simple share cue; do not copy World Decoded's phone UI.
+- Readable at phone size, muted, in the first 3 s.
 
-- **Bar retired on every Page (4 Dec 2026).** Use stock humans from Mixamo/Quaternius/CC0, varied faces and US-appropriate work or casual outfits, plus the Spark where the brief uses it.
-- Retarget skinless Mixamo FBX (`assets/mixamo/anims/`) to the dressed rig (Pool Pop: Quaternius UBC Standard, Mixamo Idle for spine/head, two-bone wrist IK). Plant feet, pin hands, no T/A-pose on first/contact/last frames.
-- Stock first: `pipeline/quality/ASSET-PLAN.md` → `library.json` (Poly Haven 2k) → `assets/cc0/`. Missing asset: download without asking from Poly Haven, Kenney, Quaternius, ambientCG, Poly Pizza (CC0), Mixamo; log in `assets/CREDITS.md`, ASSET-PLAN and CODEX-LOG. Model only when no CC0 source has it. Keep ≥30–35 GB free.
+## 8. On-screen text, captions, watermark
 
-## 9. Animation SOP
+- Burned captions of the spoken words, short phrases, clear of the part being shown and of Facebook UI.
+- Do **not** use the old Pool Pop amber-current-word karaoke, and do **not** copy World Decoded's blue syllable box.
+- Name cards as in section 7. Numbers and name cards must match the VO.
+- `Everyday Decoded` once in the compositor across every frame of both encodes; check first and last decoded frames.
 
-**Fast motion (4 Dec 2026):** one mechanical cycle 0.5–1.5 s on screen; speed real machines 2–4× if needed; each stage ≤1.5 s; no slow drifts or long holds unless the VO makes that point; eased, no pops; readable in a 4 fps strip.
+## 9. Assets
 
-**Self-assembly builds (Irfan, 4 Dec 2026):** anything built or any process running assembles itself, Agro Buff style: parts fly or slide in, get fastened, the result works; each part lands in 0.5–1.5 s, eased, no pops. No human model does the building; a human may stand idle or react to one side, or be left out. No hand/IK contact rigs for build steps.
+- Model simple toon parts ourselves, or use CC0 geometry and restyle it to the toon look. Stock first from `pipeline/quality/ASSET-PLAN.md` → `library.json` → `assets/cc0/` when a part already exists. Log anything new in `assets/CREDITS.md`, ASSET-PLAN and CODEX-LOG.
+- Do not download the forbidden textures / quaternius packs the house rules already ban. Do not mix photoreal ME materials into the toon set.
+- **Bar is retired on every Page.** Keep at least 30–35 GB free.
 
-1. Module from `pipeline/blender/anim_lib/REGISTRY.md` (`flow/liquid_level`, `flow/groundwater_seep`, `machine/pump`, `rigid/uplift`, `break/crack`, `fx/xray_fade`, `remove/dig`, `fill/gravel_pour`, `weather/rain`…).
-2. Stages 0/25/50/75/100 %, frames (visible s × 30, round up; Pool Pop's 1.8 s rise = 54 intervals), contact, debris. `build(scene, target, first, last, registry=timeline, ...)`, one `CutRegistry` per reel.
-3. Continuous 0→1 eased progress changing every frame; no stepped states.
-4. Visibility/CONSTANT keys only on declared cuts, whips or occlusions in `gate-plan.json`.
-5. Material changes at the contact point on the same frame; debris with gravity; recoil, overshoot, follow-through; bake physics.
-6. Missing module → build, test alone vs the ME window, pass 3a/3b, 3c review, register. No custom pops.
+## 10. Animation build notes
 
-**Gates (repo root; Windows: use the local venv Python):**
+Fast motion and self-assembly in section 7. Existing `pipeline/blender/anim_lib` modules may be used if the result still looks toon and follows the chain. Do not add a module just to look like ME.
+
 ```sh
 .venv/bin/python pipeline/quality/anim_lint.py "$builder" --cuts "$episode/gate-plan.json"
 .venv/bin/python pipeline/quality/anim_lint.py --blend "$episode/scene.blend" \
@@ -139,125 +141,113 @@ Build from `pipeline/quality/me_kit.py` in Blender 5.3 (`Library()`, `set_format
 ffmpeg -v error -ss "$shot_start" -t "$shot_seconds" -i "$episode/animatic.mp4" \
   -vf "fps=4,scale=135:240,tile=8x1" "$episode/S04-strip-%02d.jpg"
 ```
-3a: resolve every flagged key. 3b: fix every POP/DEAD at default thresholds. 3c: each process strip vs its ME window for the chief; reopen if timing changed before G4.
 
-## 10. Camera
+3a: resolve every flagged key. 3b: fix every POP/DEAD at default thresholds. Do not edit `gate-plan.json` just to pass 3a/3b. 3c: each process strip versus the locked stills and VO, and versus the toon reference style in section 0, for the chief. Between-frame GPU 0% is not "dead" if the Blender process is running and the newest file mtime is advancing.
 
-- 35 mm wide, ~40 mm travel, 45–50 mm contact; f/7.1; moving focus target.
-- New mark every 3–3.5 s; no still run >1.5 s; two textured depth layers in a hold; follow the moving object; settle before impact.
-- Keep a recognisable landmark through scale changes and cutaways; show the hidden part at the instant it matters. Let the audience inspect the result.
-- Honour ED Track A angles. ED pattern: strong flow turns weak → down the pipe under the street → past the neighbour's branch → up to the tower; paired pitcher test as proof.
-- For a matched retest, lock load, scale, marker and viewpoint. Deep reference: `research/mildly-elsewhere-13/ARAHAN-KAMERA.md`.
+## 11. Render
 
-## 11. Voice and TTS
-
-- Sadaltager, US English. Generate after the written script and written storyboard are confirmed, and **before** any G2 stills. Time stills, narration, sound and edit to the recorded take. If the script changes after this VO, re-record it.
-- Speech joins 0.3–0.4 s; fix pauses >1.2 s. Carry a causal phrase across a move; time the next phrase to the first evidence on arrival.
-- Ambience bed + scene SFX via `pipeline/quality/sfx.py`, ducked under the voice; contact SFX on the contact frame.
-
-## 12. Captions and watermark
-
-- Short verbatim phrases **top-centre (~25 %, as Pool Pop), current word amber**, timed to the recorded voice.
-- Clear of gauges, arrows, hands, faces, Facebook UI; separate bands for labels, Page name and tag.
-- `Everyday Decoded` once in the compositor across every frame of both encodes; check first and last decoded frames.
-
-## 13. Render
-
-- **EEVEE default:** ray tracing + fast GI, AgX, motion blur (shutter 0.35), 48 spp (32–64), 30 fps, 1080×1920; animatic ~16 spp at 540×960.
-- **Cycles** (adaptive, OIDN; ~64 spp animation, 128–256 hero stills) only on hero water/glass/material close-ups, **≤10 % of frames**; ranges start-inclusive/stop-exclusive, each starting and ending on a cut or whip, listed in the preflight; A/B one still first. Pool Pop: [1716, 1754) + [1930, 2043) = 6.75 %.
-- **Asus:** OptiX then CUDA. Laptops may run several jobs at once (4 Dec 2026) but keep **combined VRAM ≤3.7 GB (fill to it, ~0.3 GB headroom; extra jobs run on CPU in parallel) of 4 GB** (≤3 GB per job): check `nvidia-smi` before starting another; if it won't fit, run it on CPU or queue it. Irfan grants Full Access in the local session.
-- **RunPod allowed for ED** (`tools/runpod_render.py`, `pipeline/quality/REMOTE-RENDER.md`):
+- **EEVEE** toon look, 30 fps, 1080×1920; animatic ~16 spp at 540×960. Do not force AgX photoreal, HDRI-heavy PBR, or Cycles hero close-ups to "raise quality" to ME. A toon that matches section 7 is the quality bar.
+- **Asus:** OptiX then CUDA. Several jobs at once are allowed (4 Dec 2026) but keep **combined VRAM ≤3.7 GB** of 4 GB (fill to it, about 0.3 GB headroom; extra jobs on CPU in parallel; ≤3 GB per job). Check `nvidia-smi` before starting another. Do not start a Blender just to fill VRAM. Do not kill an advancing job. Irfan grants Full Access in the local session.
+- **RunPod allowed for ED G4** (`tools/runpod_render.py`, `pipeline/quality/REMOTE-RENDER.md`):
   - Pack the blend (`bpy.ops.file.pack_all()`), upload via Drive (`--blend-url`) where possible; heavy outputs to `~/Renders`.
-  - Hybrid: `--engine eevee --cycles-ranges <json>`; dry-run first with `--dry-run --est-*`.
-  - Always set `--max-usd`; `--cloud-schedule auto` (rounds C,C,C,S then 2C+1S). GPUs 4090 → 4080 → 3090 → A5000 → 5090; 3-GPU pod first, then singles. Never A100/H100/H200/B200/B300.
-  - An empty round waits 5 min (`--retry-every 300 --max-wait-min 180`); do not stop to ask.
-  - Confirm pod termination; on `COULD NOT CONFIRM TERMINATION` kill it in the console. Log pod time and $ in CODEX-LOG.
+  - Always set `--max-usd`. Do not open an empty pod. GPUs 4090 → 4080 → 3090 → A5000 → 5090. Never A100/H100/H200/B200/B300.
+  - Confirm every pod closed. Log pod time and $ in CODEX-LOG.
+  - Mac spends RunPod. Do not G4 until there is a real G4 job.
 
-## 14. ME-Gate G0–G4 + QC
+## 12. Gates G0–G4 + QC
 
 | Gate | Builder does | Chief checks |
 |---|---|---|
-| G0 | Reference row + our changed story; `REF-PACK.md` row per beat (ME reel + timestamp, quality to match, our action, phone-size test); verify mechanism. | — |
-| G1 | Script ≥8/10, settings, written panels, shot list, marks, stages, assets, engine ranges. No stills. Mark clocks as estimates until the VO is locked. | Facts, hook, payoff |
-| **G2 STOP** | Only after the production VO is locked. 540×960 EEVEE stills from the episode scene, ≥1 per beat, timed to that VO, beside ME refs at equal size + 4 fps proofs. | Look, contact, hook muted, stills match the VO |
-| G3 | From the locked stills and VO: voiced 540×960 animatic ~16 spp; 3a/3b; 3c strips. | Motion, timing, picture matches VO |
-| G4 | 1080×1920 render; bake, pack, resume valid frames. | Counts, device, ranges |
-| **QC STOP** | Full assembly; master + FB copy. | Final sheets, cover, verdict |
+| G0 | Topic of this kind; reference URL; one-line chain; two sources for the mechanism. | Chain is one system; each problem comes from the last fix |
+| G1 | Script passes section 5; settings; written storyboard. **No stills.** Clocks are estimates until VO is locked. | Script, facts, names, takeaway, Follow us line |
+| **VO** | Production VO from the confirmed script, before any stills. | Locked take |
+| **G2 STOP** | Only after the VO is locked. 540×960 EEVEE toon stills from the episode scene, ≥1 per beat, timed to that VO. Do not invent ME comparison stills. | Toon look, same set, failure visible, name card, stills match the VO |
+| G3 | From the locked stills and VO: voiced 540×960 animatic; 3a/3b; 3c strips. | Parts keep moving, named part visible, picture matches VO |
+| G4 | 1080×1920 render; bake, pack, resume valid frames. | Counts, device |
+| **QC STOP** | Full assembly; master + FB copy. | Final sheets, cover, Follow us line on the picture, verdict |
 
-Laptop sheets + brief go privately (Drive) to the Mac; Mac Codex runs:
+Laptop sheets + brief go privately (Drive) to the Mac. Do **not** pause production waiting for Irfan to look at QC clips or stills. Intermediate looks stay off the user chat. The chief decides whether the toon is at the same level as the three references, or close (separa).
+
 ```sh
 .venv/bin/python tools/vision_qc.py --sheet "$sheet" --script "$brief" --page ed
 .venv/bin/python tools/chief_review.py --gate "$gate" --sheet "$sheet" --brief "$brief" --page ed --vision-report "$vision_report"
 ```
-`$gate` = `g2` | `g3` | `final`. Resolve vision blockers first; send the chief only the CHIEF-DRAFT verdict line and sheet path; on API failure log the block and keep the gate.
 
-**Common STOP checklist:**
-- [ ] Hook reads on mute; source notes support the mechanism
-- [ ] One physical path; each beat adds evidence; single explanation timed
-- [ ] Real episode frames; ground to horizon; cloud sky
-- [ ] Wides with scale, life, grounded geometry
-- [ ] Water moves/reflects; groundwater blue/teal
-- [ ] People in clothing, retargeted, in contact
-- [ ] Numbers and markers agree; captions clear; exact watermark
-- [ ] Three true, dramatic cover hooks; layout turn recorded
+`$gate` = `g2` | `g3` | `final`. Resolve vision blockers first.
 
-G2 also: labelled beat stills beside timestamped ME refs; matched-retest load/marker/scale identified; report names sheet, builder, voice status, fixes, vision result.
+**STOP checklist:**
+- [ ] Opens on the simple thing (or the short bookend, then the simple thing); reads muted in 0–3 s
+- [ ] One physical system; every But is the last fix failing, and that failure is on screen
+- [ ] Each named part appears and works; name card matches the VO
+- [ ] Toon look, not PBR/ME; no human builder
+- [ ] Takeaway, then Follow us / send this as the last line
+- [ ] Two sources; no copied reference wording; exact watermark; AI label off
+- [ ] About 120–180 s; no hold over 1.5 s unless the shot is meant to be still
 
-## 15. Final QC
+Always copy new proofs to a **new** `process-<stamp>/`. Do not merge into an old process folder. Do not remux a verified final. Avoid backslash in CopyToBox filenames.
+
+## 13. Final QC
 
 - [ ] G2 conditions and 3a/3b/3c cleared
-- [ ] `pipeline/qc_duration.py`, `pipeline/qc_v2.py`, `pipeline/qc_full.py` (+ `page2/tools/qc_oneshot.py` for a one-shot plan); save reports
-- [ ] ffprobe each **video stream** of master and FB copy: 1080×1920, fps, frames, **40–150 s**, full hook and payoff
+- [ ] `pipeline/qc_duration.py`, `pipeline/qc_v2.py`, `pipeline/qc_full.py`; save reports. If a tool still hard-fails the old 40–150 s cap, log it and do not cut the real chain to fit 150 s. Tell the chief. Do not quietly change the script to pass the old cap.
+- [ ] ffprobe each **video stream** of master and FB copy: 1080×1920, fps, frames, about 120–180 s, full open and Follow us line
 - [ ] FB copy **HEVC <10 MB**
 - [ ] Every sheet at 1 frame / 2 s viewed; full listen-through; first/last watermark; 0–3 s re-checked muted on the finished cut
-- [ ] Vision QC on the final sheet; log measured duration with the visual payoff
+- [ ] Last spoken line is Follow us / send this
 
-Fix: factual errors, typos/numbers, black/frozen/broken frames, flicker, audio glitches, pauses >1.2 s, illegibility, policy, caption/cover/label faults. Log only: <1 s artifacts, harmless Whisper errors, 0.75–1.2 s pauses, cosmetics.
+Fix: factual errors, typos/numbers, black/frozen/broken frames, flicker, audio glitches, pauses >1.2 s, illegibility, policy, caption/cover/name-card faults. Log only: under 1 s artifacts, harmless Whisper errors, 0.75–1.2 s pauses, cosmetics.
 
-## 16. Thumbnail
+## 14. Thumbnail
 
-- `tools/render_hero_frame.py <episode_dir> <beat> <frame>` → `tools/make_thumbnail.py <hero> "<keyword> thumb.jpg" --setup "…" --payoff "…" --style ed|ed_b|ed_c`. Two variants, choose at phone size.
-- Three hooks; 4–8 words; dramatic true payoff ("ONE POOL RUINED", not "ONE POOL ROSE"). Hero 40–60 % width; centre 1080×1350; text out of y<160, y>1600.
-- Rotate **A `ed` → B `ed_b` (cream, torn edge) → C `ed_c` (labelled diagram, `--callout "x,y:LABEL"` naming real parts)** in ED posting order; never repeat consecutively. No circles/arrows.
-- Log the three wordings, frame, layout, reason.
+- `tools/render_hero_frame.py <episode_dir> <beat> <frame>` → `tools/make_thumbnail.py <hero> "<keyword> thumb.jpg" --setup "…" --payoff "…"` in a style that matches the toon reel.
+- Prefer the finished system, or the named part that is the point of the video, in the toon look. 4–8 words. True, not clickbait that the video does not show.
+- Hero 40–60 % width; centre 1080×1350; text out of y<160, y>1600. Log the wording, frame, layout, reason.
+- Rotate layouts so two covers in a row are not the same. Do not invent a second cover after Irfan has picked one.
 
-## 17. Post.md
+## 15. Post.md
 
-`<keyword>.post.md`: `## Facebook caption`, relevant hashtags, `## Engagement comment` (one question/poll, no links), sources (two mechanism sources). No reference-reel credit lines that copy their wording.
+`<keyword>.post.md`: `## Facebook caption`, relevant hashtags, `## Engagement comment` (one question/poll, no links), sources (two mechanism sources).
 
-## 18. Approval in chat
+Caption may carry the curiosity question the VO answers mid-video, then what the video shows, in our own words. No reference-reel credit lines that copy their wording. Do not copy their hashtags as a template (`#2danimation` is theirs).
 
-No WhatsApp (4 Dec 2026); `tools/wa_send_reel.py` is retired. Asus sends FB copy + cover + receipt privately (Drive) to the Mac. The chief asks Irfan in the Claude chat (cover + key frames). Book only after approval.
+## 16. Approval in chat
 
-## 19. Queue reconcile and booking
+No WhatsApp (4 Dec 2026); `tools/wa_send_reel.py` is retired. Asus sends the FB copy + cover privately (Drive) to the Mac. **When the video is ready, the chief shares the video itself in the Claude-Grok Agent chat for Irfan to watch**, with cover + 4–6 key frames + caption. Only after he says yes there, arrange it into the posting window. **Nothing is booked without that yes.** Do not pause earlier gates waiting for him to look at QC stills.
 
-**Windows (MYT):** A 20:30–23:30 · B 00:30–03:30 · C 06:30–10:00 · D 10:00–12:30 (E 03:30–06:30 only for a 5/day ramp). ED uses **A–D**. Book at the earliest time **≥ now + 15 min inside an open window**; never skip a window for a missed minute; outside all windows, the opening minute of the next. One reel per window, **≥2.5 h** apart. Count by Eastern date; check the scheduler zone.
+## 17. Queue reconcile and booking
 
-Reconcile (Asus, ED identity): `tools.fb_schedule_reel.call("GET", "me", fields="id,name")` must return `1379706781903422`; check `PAGE`; page through `/<page-id>/scheduled_posts` and `/<page-id>/video_reels`; match slot, caption, IDs against the ED build/booking log, CODEX-LOG and receipts. Hold occupied/uncertain slots; log existing bookings under their original ID.
+**Windows (MYT):** A 20:30–23:30 · B 00:30–03:30 · C 06:30–10:00 · D 10:00–12:30. ED uses **A–D**. Book at the earliest time **≥ now + 15 min inside an open window**. One reel per window, **≥2.5 h** apart. Count by Eastern date; check the scheduler zone.
+
+**Asus books ED only.** Mac does not book ED. Run `tools/fb_page.py` with the ED page check before every booking. Never open `.env*`.
+
+Reconcile (Asus, ED identity): page through scheduled posts and video reels; match slot, caption, IDs against the ED build/booking log, CODEX-LOG and receipts. Hold occupied/uncertain slots.
 
 ```sh
 python3 tools/fb_schedule_reel.py "<keyword> fb.mp4" "<keyword>.post.md" "YYYY-MM-DD HH:MM" --thumb "<keyword> thumb.jpg"
 ```
-ED books via Graph, Public, **no AI label** (`--ai-label` only for photoreal real people). Report only status, times, public IDs. Read back time, zone, cover, IDs; repair a cover with `tools/fb_set_thumbnail.py` on the same ID.
 
-## 20. After release
+Public, **no AI label**. After booking, `status` that video, and log video ID and post ID. Do not remux a verified final. Do not change the caption Irfan approved. Do not delete an FB post without his explicit yes.
+
+## 18. After release
 
 - Verify the Public permalink; log scheduled/published/commented separately.
-- Mac: `tools/auto_comment.py --pages ed --window 10 240` at 21:30 / 02:30 / 09:30 MYT; one Page question per reel aged 10–240 min, no links; check existing comment; log ID.
+- Mac: `tools/auto_comment.py --pages ed --window 10 240` at 21:30 / 02:30 / 09:30 MYT; one Page question per reel aged 10–240 min, no links; check existing comment; log ID. If `post.md` is not in the usual output folder, use the approved book-pack copy; do not invent a comment.
 - YouTube Short on the ED channel via the Mac uploader, once, no synthetic label; weekly compilation 6–12 Shorts, 8–12 min, theme reviewed by Irfan.
 - Delete packed blends/frame folders only after FB publication and the YT Short are verified; keep master, FB copy, cover, sheets, QC.
 
-## 21. Logging
+## 19. Logging
 
-- `CODEX-LOG.md` (MYT): owner, machine, episode, reference row, dated slot, verdicts, IDs, RunPod cost, skips, blocks.
-- `codex/PRODUCTION-TIME.md`: each gate timestamp as it happens (laptops put them in G-reports; the Mac copies them in).
-- Message the chief only with a sheet, booking report or block. No commit/push without Irfan's authorisation.
+- `CODEX-LOG.md` (MYT): owner, machine, episode, reference URL, chain, dated slot, verdicts, IDs, RunPod cost, skips, blocks.
+- `codex/PRODUCTION-TIME.md`: each gate timestamp as it happens.
+- Message the chief with a sheet, booking report or block. Do not send Irfan intermediate QC. No commit/push without Irfan's authorisation. Text-only commit at most once a day around 23:00 MYT unless he says commit now.
 
-## 22. Do-not list
+## 20. Do-not list
 
-- No current-issue topics; no topics outside ED-REFS-500K/ED.csv; never reuse reference footage, frames or narration.
-- No Malaysian references; no WhatsApp; no Bar.
-- No narrator questions, labels, "watch/look", ending CTA; no grey groundwater.
-- No pops, stepped states or slow drifts; no Cycles >10 %; no VRAM over 3.7 GB (fill to it, ~0.3 GB headroom; extra jobs run on CPU in parallel) combined.
-- No RunPod without `--max-usd`; no A100/H100-class GPUs; never upload `.env*` files.
-- No booking unreconciled slots; no AI label by default; never open or print `.env*`.
+- No current-issue topics. No photoreal ME/PBR look on ED. No human builder. No invented script/VO/stills/G3/G4 to fill VRAM.
+- Never reuse reference footage, frames, models, on-screen text or narration. Do not invent reference images.
+- No Malaysian references. No WhatsApp. No Bar.
+- Do not skip "That's the [name]." Do not end without the takeaway and the Follow us / send this line.
+- Do not render stills before the production VO is locked. Do not keep an old VO if the script changed.
+- No pops, stepped states, or holds over 1.5 s unless the shot is meant to be still. Do not edit `gate-plan.json` just to pass 3a/3b.
+- No VRAM over 3.7 GB combined. No RunPod without `--max-usd`. No A100/H100-class GPUs. Never upload, open or print `.env*`.
+- No booking without Irfan's yes in the Claude-Grok Agent chat after he has watched the video. No AI label. No remux of a verified final. No deleting FB posts without his yes.
