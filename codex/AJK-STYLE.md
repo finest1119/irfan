@@ -79,11 +79,13 @@ Komen Page selepas terbit: “Kat reban korang, bahagian mana paling cepat becak
 | G4 | Render scene diluluskan pada 1080 × 1920 / 30 fps dengan satu queue. Sambung frame sah; pastikan watermark, arah paip dan aliran kekal. |
 | QC · chief | Tonton sheet setiap 2 s dan dengar kedua-dua eksport. Ukur stream gambar, kapsyen, gap, cover telefon dan FB HEVC <10 MB. Jalankan QC penuh + vision. Hantar sheet akhir kepada chief. Mac hantar preview + cover dengan `tools/wa_send_reel.py --review` untuk kelulusan Irfan sebelum Dell menempah. [Aliran gate](ME-GATE.md) |
 
-## 20 projek asli dalam giliran
+## 16 projek asli dalam giliran
 
-Untuk semua 20 projek, gunakan acuan rumah di atas. Pilih halangan daripada cadangan di bawah yang boleh ditunjukkan melalui gerak, pertumbuhan atau keadaan subjek hidup. Butir dalam kurungan ialah istilah carian alat atau komponen di Shopee. Sumber di setiap projek menyokong mekanisme teras. Urutan kegagalan dan perkakasan khusus ialah cadangan reka bentuk untuk diuji pada set sebenar.
+> **Irfan, 4 Dec 2026 23:24–23:25:** buang 03, 05, 07 dan 11. Fokus lebih penternakan dan projek DIY laman; tanaman sekali-sekala; cendawan masih okey. Jangan isi slot kosong dengan topik ciptaan.
 
-**Rujukan tambahan mengikut komponen.** Untuk projek 01, 04 dan 19, semak tapak kering, pengudaraan, cengkaman ramp dan akses pekerja pada panduan [Penn State Extension](https://extension.psu.edu/small-scale-poultry-housing). Untuk 02, gangguan aliran dan keseragaman penitis disemak pada [USU Extension](https://extension.usu.edu/irrigation/aic/research/maintaining-and-improving-irrigation-quickguide). Untuk 02, 03, 16, 17, 18 dan 20, pilih medium, lubang keluar, bekas serta jarak tanaman mengikut [UMD Extension](https://www.extension.umd.edu/resource/growing-vegetables-containers-and-salad-tables). Untuk 05, 08 dan 15, padankan jenis pokok dengan para dan sokongan buah pada [UMN Extension](https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/trellises-and-cages). Untuk 15, semak cara memotong tangkai semasa tuaian pada [UMN Extension](https://extension.umn.edu/agriculture/specialty-crops/commercial-fruit-production/harvesting-and-storing-melons-squash-and-pumpkins). Gunakan keadaan tapak dan umur tanaman di Kedah untuk ilustrasi musim. Jangan pindahkan tarikh fros atau kalendar tanaman negeri sumber ke kalendar Malaysia.
+Untuk semua 16 projek, gunakan acuan rumah di atas. Pilih halangan daripada cadangan di bawah yang boleh ditunjukkan melalui gerak, pertumbuhan atau keadaan subjek hidup. Butir dalam kurungan ialah istilah carian alat atau komponen di Shopee. Sumber di setiap projek menyokong mekanisme teras. Urutan kegagalan dan perkakasan khusus ialah cadangan reka bentuk untuk diuji pada set sebenar.
+
+**Rujukan tambahan mengikut komponen.** Untuk projek 01, 04 dan 19, semak tapak kering, pengudaraan, cengkaman ramp dan akses pekerja pada panduan [Penn State Extension](https://extension.psu.edu/small-scale-poultry-housing). Untuk 02, gangguan aliran dan keseragaman penitis disemak pada [USU Extension](https://extension.usu.edu/irrigation/aic/research/maintaining-and-improving-irrigation-quickguide). Untuk 02, 16, 17, 18 dan 20, pilih medium, lubang keluar, bekas serta jarak tanaman mengikut [UMD Extension](https://www.extension.umd.edu/resource/growing-vegetables-containers-and-salad-tables). Untuk 08 dan 15, padankan jenis pokok dengan para dan sokongan buah pada [UMN Extension](https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/trellises-and-cages). Untuk 15, semak cara memotong tangkai semasa tuaian pada [UMN Extension](https://extension.umn.edu/agriculture/specialty-crops/commercial-fruit-production/harvesting-and-storing-melons-squash-and-pumpkins). Gunakan keadaan tapak dan umur tanaman di Kedah untuk ilustrasi musim. Jangan pindahkan tarikh fros atau kalendar tanaman negeri sumber ke kalendar Malaysia.
 
 ### 01 · Reban ayam laman rumah
 
@@ -117,21 +119,6 @@ Penitis di dalam medium membawa larutan nutrien kepada anak cili. [UKM · penana
 7. Bancuhan sukar diulang kerana Bar main agak → ukur ikut arahan formulasi dan tahap tanaman (silinder penyukat).
 8. Dahan rebah apabila buah bertambah → sokong longgar sebelum kutip (pancang dan klip tanaman).
 
-### 03 · Lorong halia dalam beg lebar
-
-Tepi dapur berteduh di Pendang. Susun tapak beg dan tanam rizom halia makan.
-
-Halia bertunas daripada rizom dan boleh tumbuh dalam bekas bermedium bersaliran baik. [UF/IFAS · ginger](https://gardeningsolutions.ifas.ufl.edu/plants/edibles/vegetables/ginger/)
-
-1. Air berkumpul bawah cucur → undur baris dari curahan bumbung (tali penanda).
-2. Bekas sempit menyekat ruang ke sisi → bentang beg lebar (beg tanaman fabrik).
-3. Tanah liat memegang air → isi campuran poros untuk bekas (medium tanaman).
-4. Ketulan benih tanpa mata tak memberi pucuk dalam contoh → pilih rizom benih bermata sihat (rizom halia makan).
-5. Siraman kuat mengorek medium → tukar muncung kepada siraman halus (kepala penyiram).
-6. Media cepat kering di permukaan → tutup nipis sekitar tanaman dan periksa kelembapan (sungkup bersih).
-7. Bar hampir gali beg baharu kerana semua daun serupa → tandakan tarikh dan pilih rumpun matang (tag kebun).
-8. Cangkul mencederakan rizom ketika dituai → rebahkan beg di atas alas dan leraikan dengan tangan (tikar pasu).
-
 ### 04 · Rumah itik dengan laman mandi
 
 Kebun kampung dekat Yan. Bina pondok tidur dan ruang basah berasingan untuk itik dewasa.
@@ -147,20 +134,6 @@ Air percik dan najis membasahkan alas. Asingkan titik air luar daripada ruang ti
 7. Baki kawasan tidur lembap selepas hujan → cari dan keluarkan alas basah, ganti yang kering (penyodok alas).
 8. Air buangan berpatah ke laluan bersih → halakan ke tempat kutipan yang sesuai di tapak (hos saliran).
 
-### 05 · Para kacang panjang lorong pagar
-
-Lorong tanah di tepi pagar Sungai Petani. Dirikan para bebas dan jadikan sisi yang boleh dicapai sebagai lorong kutip.
-
-Kacang panjang jenis menjalar memerlukan sokongan, lenggai muda sesuai dipetik untuk dimakan. [UF/IFAS · long bean](https://ask.ifas.ufl.edu/publication/HS1268)
-
-1. Para halang pagar dibuka → tanda sapuan pintu dahulu (tali binaan).
-2. Tiang tunggal condong → pasang pasangan kaki dan palang silang (pendakap para).
-3. Permukaan palang licin tiada tempat berpaut → rentang jaring tanaman (jaring para).
-4. Pucuk masih menjalar di bawah jaring → turunkan tali pemandu sampai ke pucuk (tali jut).
-5. Batang tercekik pada ikatan keras → tukar gelung longgar (pengikat tanaman lembut).
-6. Lenggai terlindung di sebalik pagar → arahkan sulur muda ke sisi kutip (klip para).
-7. Sebahagian lenggai berserat kerana ditinggal lama → tanda bunga dan petik lenggai muda dengan kerap (gunting hasil).
-
 ### 06 · Rak bongkah cendawan tiram
 
 Stor bersih yang berasingan dari ruang tinggal, Kubang Pasu. Bina rak pengeluaran untuk bongkah tiram matang yang dibeli.
@@ -175,20 +148,6 @@ Bongkah yang sudah dikolonisasi membentuk badan buah di bukaan dengan kelembapan
 6. Udara kering dekat rak → ukur kelembapan dan laras kabus sekitar rak (higrometer dan pengabus).
 7. Bilik tertutup selepas dikabus → pulihkan pertukaran udara tanpa mengeringkan bongkah (ventilasi berjejaring).
 8. Gugus terhimpit dalam baldi selepas dituai → angkut satu lapis ke dapur (dulang hasil).
-
-### 07 · Petak kompos dua ruang
-
-Hujung kebun rumah Baling. Pasang dua petak dan stesen daun untuk mengubah sisa sayur menjadi kompos matang.
-
-Bahan hijau dan perang lembap dengan ruang udara menyokong pereputan. Asingkan campuran matang daripada input baharu. [NC State Extension · composting](https://content.ces.ncsu.edu/extension-gardener-handbook/2-composting)
-
-1. Sisa bersepah di tanah → kelilingi ruang kerja (panel bin kompos).
-2. Kulit dapur mendap basah → gaul bahan perang kering (bakul simpan daun).
-3. Ranting besar lambat terurai → kecilkan sebelum dicampur (gunting ranting).
-4. Hujan memenuhi timbunan → lindungi bahagian atas tanpa menutup udara (penutup bersudut).
-5. Tengah memadat lalu berbau → balik dan gemburkan (garpu kompos).
-6. Bahan baru bercampur dengan yang hampir matang → alihkan kelompok lama ke ruang kedua (sekat petak).
-7. Serpihan kasar tinggal selepas matang → ayak dan pulangkan serpihan ke petak aktif (ayak kompos).
 
 ### 08 · Gerbang timun tepi ampaian
 
@@ -232,20 +191,6 @@ Keratan berakar membentuk akar simpanan dalam tanah yang sesuai. Angkat dengan c
 6. Sulur menutup pintu sisi → sediakan laluan kerja dan balikkan arah sulur perlahan (penanda lorong).
 7. Ubi terluka bila dicungkil dari atas → buka sisi, longgar tanah jauh dari isi (selak panel).
 8. Ubi terhentak di lantai → pindah perlahan ke dulang (bakul hasil berlapik).
-
-### 11 · Kotak kompos cacing dua sisi
-
-Ruang teduh tepi rumah di Gurun. Bina tong berudara untuk sisa dapur dan ruang migrasi sebelum kutip kascing.
-
-Alas lembap berudara dan suapan terkawal menyokong cacing kompos. Bahan baru di sisi lain membolehkan sebahagian besar cacing berhijrah sebelum tuaian. [Oregon State Extension · composting with worms](https://extension.oregonstate.edu/catalog/pub/em-9034-composting-worms)
-
-1. Tong di tepi panas → pilih tapak teduh dengan suhu sesuai untuk spesies (termometer probe).
-2. Penutup rapat menghadkan udara → buat ruang pengudaraan berjejaring (jeriji halus).
-3. Dasar kosong tiada habitat → isi kertas tanpa salutan yang dicarik dan dilembapkan (pencarik kertas).
-4. Alas menitis selepas disiram → gaul bahan kering hingga lembap seperti span diperah (kadbod polos).
-5. Sisa terkumpul lebih cepat daripada dimakan → kecilkan suapan untuk cacing kompos yang sesuai (penimbang dapur).
-6. Lalat hinggap pada sisa terdedah → kambus di bawah alas dan gilir tempat suapan (sudip).
-7. Cacing bercampur semasa tuaian → sediakan alas dan makanan di sebelah, beri masa cacing berpindah (tong kompos lebar).
 
 ### 12 · Batas bendi untuk gulai
 

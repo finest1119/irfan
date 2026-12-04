@@ -22,8 +22,10 @@ CASES = {"dig": ("remove.dig", 75), "liquid_level": ("flow.liquid_level", 62),
 sys.path.insert(0, str(HERE))
 import jb_proofs
 import ja_specimens
+import wjh_ventura_proofs
 CASES.update(jb_proofs.CASES)
 CASES.update(ja_specimens.CASES)
+CASES.update(wjh_ventura_proofs.CASES)
 # Gate 3c requires at least 2.5 seconds of visible spray on the cage.
 CASES["shotcrete_coat"] = ("build.shotcrete_coat", 126)
 
@@ -117,6 +119,8 @@ def specimen(scene, name, c):
         return ja_specimens.specimen(scene,name,c)
     if name in jb_proofs.CASES:
         return jb_proofs.specimen(scene, name, c)
+    if name in wjh_ventura_proofs.CASES:
+        return wjh_ventura_proofs.specimen(scene, name, c)
     chalk = c.material("Glazed ivory", (.69,.66,.53))
     dark = c.material("Measuring ink", (.063,.14,.15))
     if name == "dig":
@@ -247,7 +251,7 @@ def blender_run(name, folder):
     builder = importlib.import_module("anim_lib."+module)
     # Project the fixed working-material bounds; omit studio backdrop and tools.
     from bpy_extras.object_utils import world_to_camera_view
-    bounds = {**ja_specimens.BOUNDS, **jb_proofs.BOUNDS, "dig": ((-3.6,3.65),(-1.85,1.83),(-1.90,0)),
+    bounds = {**ja_specimens.BOUNDS, **jb_proofs.BOUNDS, **wjh_ventura_proofs.BOUNDS, "dig": ((-3.6,3.65),(-1.85,1.83),(-1.90,0)),
               "liquid_level": ((-1.35,1.35),(-.75,.75),(.13,1.34)),
               "uplift": ((-1.48,1.48),(-.98,.98),(-.12,1.1)),
               "crack": ((-1.34,1.42),(-.72,.65),(-.06,.06))}[name]
@@ -338,6 +342,8 @@ def proof_render(name, folder):
             value = ja_specimens.measure(scene,dg,name)
         elif name in jb_proofs.CASES:
             value = jb_proofs.sample(scene,name)
+        elif name in wjh_ventura_proofs.CASES:
+            value = wjh_ventura_proofs.sample(scene,dg,name)
         elif name == "crack":
             slab = scene.objects["Concrete paver"].evaluated_get(dg)
             # Sample the physical cavity itself independently of the flying chips.
@@ -365,9 +371,11 @@ def proof_render(name, folder):
     values = [value for _,value in material_samples]
     if name in jb_proofs.CASES:
         jb_proofs.verify(name,values)
+    elif name in wjh_ventura_proofs.CASES:
+        wjh_ventura_proofs.verify(name,values)
     elif not values[0] < values[2] < values[-1]:
         raise ValueError(f"{name} failed start/middle/end material test: {values}")
-    if name not in jb_proofs.CASES and name not in ("uplift", "sand_clog") and any(b <= a for a,b in zip(values,values[1:])):
+    if name not in jb_proofs.CASES and name not in wjh_ventura_proofs.CASES and name not in ("uplift", "sand_clog") and any(b <= a for a,b in zip(values,values[1:])):
         raise ValueError(f"{name} reversed at a sampled material stage: {values}")
     if name == "sand_clog":
         grains = [o for o in scene.objects if o.name.startswith("Lodged filter grain")]

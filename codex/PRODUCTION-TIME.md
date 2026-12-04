@@ -83,3 +83,5 @@ The event times come from the dated [production log](../CODEX-LOG.md), including
 
 - 2026-12-04 03:13:43 MYT · Mac Codex · DBT SPM v1.3 · Sent review proxy and cover A to Irfan via WhatsApp. Proposed 4 Dec 09:00 MYT. Awaiting approval.
 2026-12-04 03:16:08 MYT · ED21 pumpjack G4 · Mac · Render search began 03:11:04 MYT. First pod 03:11:12–03:12:30 MYT, 78 s, USD 0.005 estimated. Recovery in progress.
+
+- 2026-12-04 · WJH ventura-storm (Mac, Grok CPU) · start/G0 16:59 MYT · G1 (script + layout + voice) 17:08 MYT · G2 sent ? (waits for Mac GPU) · G3 ? · G4 ? · final QC ? · Irfan OK ? · booked ? · posted ?

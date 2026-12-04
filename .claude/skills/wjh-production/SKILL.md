@@ -1,11 +1,11 @@
 ---
 name: wjh-production
-description: Complete A-to-Z production skill for the What Just Happened (WJH) Facebook Page — world news events explained in original 3D for a US/UK audience. Load this skill first (and only this Page skill) whenever you pick a WJH story, verify facts, write or score a script, storyboard, build or animate the Blender scene, render, run ME-Gate G0–G4 and final QC, make the cover, write the post.md, ask for approval, reconcile the queue, book, comment, cross-post to YouTube or log a WJH reel. It holds every Page rule and every shared house rule as of 4 Dec 2026; reel-3d-quality stays the deep reference.
+description: Complete A-to-Z production skill for the What Just Happened (WJH) Facebook Page — world news events explained in simple 3D toon (not ME/PBR) for a US/UK audience. Load this skill first (and only this Page skill) whenever you pick a WJH story, verify facts, write or score a script, storyboard, build or animate the Blender scene, render, run ME-Gate G0–G4 and final QC, make the cover, write the post.md, ask for approval, reconcile the queue, book, comment, cross-post to YouTube or log a WJH reel. It holds every Page rule and every shared house rule as of 4 Dec 2026; reel-3d-quality stays the deep reference.
 ---
 
 # What Just Happened · production skill (A to Z)
 
-Authority: AGENTS.md wins over this file; within the sources the newest dated Irfan rule wins. Rules dated 4 Dec 2026 are newest. Deep references are linked, but every rule you must follow is written here.
+Authority: AGENTS.md wins over this file; within the sources the newest dated Irfan rule wins. Rules dated 4 Dec 2026 are newest. **Irfan, 4 Dec 2026 ~22:41 MYT: WJH uses the Everyday Decoded toon animation style — simple 3D toon illustration like World Decoded and Peekr3D, not ME/Pool Pop PBR.** That rule wins over the old ME look for WJH only. Topic rules, voices, duration, booking, watermark and VO-before-stills production order are unchanged. Deep references are linked, but every rule you must follow is written here.
 
 ## 1. Page identity
 
@@ -80,7 +80,7 @@ Mandatory (`research/SCRIPT-RULES.md`, approved 1 Dec 2026):
 ## 6. Storyboard and scene plan
 
 **Production order (Irfan, 4 Dec 2026):** Confirm the written script, settings and written storyboard first. Do **not** render stills yet. Record the production voiceover from that confirmed script. Then make the G2 stills timed to the locked VO. Then animate G3 from those stills and that VO, then G4. If the script changes after the VO exists, re-record the VO before new stills or animation. Written panels are not stills. Written script, settings, scene plan and written storyboard still have to be confirmed before that VO.
-- One row per line: VO cue, location, starting subject, travel path, destination, new evidence visible on arrival, transition. Carry the causal phrase across the move and land on its stressed word.
+- One row per line: VO cue, location, starting subject, travel path, destination, new evidence visible on arrival, transition, and camera (stay, slow pull-back or slow orbit as the scene grows; few cuts). Carry the causal phrase across the move and land on its stressed word.
 - Show opening state, change and consequence as separate panels; show how the last scene answers the first.
 - **Cutaway decision on every beat:** a hidden mechanism (inside a machine, pipe, wall, ground, device) is marked CUTAWAY — section cut, x-ray/glass or peel-away with `pipeline/cutaway/cutlib.py`. Otherwise write why the exterior already explains it. A hidden beat with neither fails review.
 - Each process shot lists stages at 0/25/50/75/100 %, contact point, debris type and duration in frames. Treat frame counts as estimates until the VO is locked, then retime them to that take.
@@ -89,23 +89,25 @@ Mandatory (`research/SCRIPT-RULES.md`, approved 1 Dec 2026):
 
 ## 7. 3D look
 
-Target: Mildly Elsewhere (ME) render and animation **quality** in every shot. Cutaways when they explain; not mandatory.
+**Simple 3D toon illustration, like World Decoded and Peekr3D. Not ME / Pool Pop PBR.** `pipeline/quality/me_kit.py` and the ME-Gate photoreal look (kloofendal HDRI, AgX photoreal materials, dirt/wear PBR, "no toy plastic," ground-to-horizon life) are **not** the WJH look.
 
-Build from `pipeline/quality/me_kit.py` in Blender 5.3 (`kit.Library()`, `set_format`, `use_eevee`, `world_sky`, `sun_and_fill`, `camera_rig`, `camera_mark`, `page_plates(scene, "WJH")`).
-- Sky: 2K `kloofendal_48d_partly_cloudy_puresky` HDRI, saturation 1.65, background 0.89. Storms: `kit.world_sky(scene, stock, "approaching_storm")` or `weather/storm_sky`; keep cloud layers, near/far rain, wind in vegetation, reflections, a changing waterline.
-- Sun along (0.55, 0.62, −0.62), strength 5, RGB (1, 0.93, 0.82), angle 2.8°. Bounce: 320 W 4 m disk, RGB (1, 0.92, 0.80) into the working face. AgX, Medium High Contrast, 0 EV daylight.
-- Flood water: silt brown (0.115, 0.081, 0.040), roughness 0.15, moving ripples, foam, debris, splash at contact, dark tide mark as it recedes. Groundwater always blue/teal, never grey.
-- Dress wides at three distances: one readable action, 3–5 scale props, two textured depth layers. A flooded road gets stranded cars, signs, cones, officers, puddles. No grey voids, flat grey skies, brown-blob hills, stick trees or floating buildings.
+- Flat, readable colors. Simple forms. Soft or even light. Soft shadows are fine. Black outlines are optional (the 3D reference reels mostly do not use them).
+- One consistent scene or travel path for the event. Cutaway / section view whenever the inside of a mechanism is the point.
+- **2.5D / flat side diagram only** when the inside of a mechanism is clearer that way. The outside of the object can stay 3D toon. Do not make the whole reel 2D by default.
+- Keep the `3D illustration` tag from the first illustrated frame (section 3).
+- After a part, event or process is added or shown, keep it moving. Do not hold still longer than 1.5 s unless that shot is meant to be still. Fast motion: one mechanical cycle about 0.5–1.5 s; speed real machines 2–4× if needed so it reads (see also section 9).
+- Keep the named or important object large and unobstructed when it is the point of the shot.
+- Dress the scene so the event reads at phone size (scale cues, people, props). If water is in the story, it should move and show what it does (ripples, debris, a changing waterline). Groundwater stays blue/teal, never grey.
+- Readable at phone size, muted, in the first 3 s.
 
 **Quality checklist (brief and QC against it):**
-- [ ] Geometry: bevels, real thickness, nothing floating or interpenetrating, secondary detail where the camera looks (screws, seams, cables, labels, grime)
-- [ ] Materials: PBR with dirt, wear, roughness breakup, damp; correct glass/water IOR 1.333; subsurface on skin and leaves; never toy plastic
-- [ ] Lighting: HDRI sky + soft GI, key/fill/rim, grounded contact shadows, AgX with gentle contrast
-- [ ] Camera: 35–50 mm, DOF on subject, eased moves, motion blur on
-- [ ] Animation: eased, overlapping action, real hand/foot contact, no robotic constant speed
-- [ ] Ground runs to a horizon or skyline; sky has cloud depth
-- [ ] Water moves, reflects and changes what it touches
+- [ ] Toon look, not PBR/ME: flat readable colors, simple forms, soft or even light
+- [ ] Named or important object large and unobstructed
+- [ ] 2.5D / flat diagram only when the inside of a mechanism is clearer
+- [ ] After a part or event is added, it keeps moving; no hold >1.5 s unless the shot is meant to be still
+- [ ] If water is in the story, it moves and shows what it does
 - [ ] On-screen numbers match the VO and markers
+- [ ] `3D illustration` tag as required
 
 ## 8. Characters and assets
 
@@ -113,13 +115,15 @@ Build from `pipeline/quality/me_kit.py` in Blender 5.3 (`kit.Library()`, `set_fo
 - Retarget skinless Mixamo FBX from `assets/mixamo/anims/` (Quaternius UBC Standard rig is proven). Plant feet, pin hands to props, check first/contact/last poses for T/A-pose.
 - Stock first: `pipeline/quality/ASSET-PLAN.md` topic tags → `pipeline/quality/library.json` (Poly Haven 2k via `fetch_library.py`), `assets/cc0/<source>/`. Tags: `cal:urban-street`, `cal:nature-water`, `cal:sky-weather`.
 - Missing asset: download without asking, only from Poly Haven, Kenney, Quaternius, ambientCG, Poly Pizza (CC0), Mixamo. Log in `assets/CREDITS.md`, `ASSET-PLAN.md` and CODEX-LOG. Model in Blender only when no CC0 source has it. Keep ≥30–35 GB free disk.
-- Real assets and rigs, never primitives. Low-poly stock only in the background.
+- Restyle stock or CC0 geometry to the toon look in section 7. Do not mix photoreal ME materials into the toon set. Simple toon forms we model are fine; low-poly stock may sit in the background.
 
 ## 9. Animation SOP
 
 **Fast motion (Irfan, 4 Dec 2026):** one mechanical cycle (pump stroke, rotation, valve, lift) takes about 0.5–1.5 s on screen; speed real machines up 2–4× if needed; each process stage lasts ≤1.5 s; no slow drifts or long holds unless the VO is making that point; eased, no pops; every stage readable in a 4 fps strip.
 
 **Self-assembly builds (Irfan, 4 Dec 2026):** anything built or any process running assembles itself, Agro Buff style: parts fly or slide in, get fastened, the result works; each part lands in 0.5–1.5 s, eased, no pops. No human model does the building; a human may stand idle or react to one side, or be left out. No hand/IK contact rigs for build steps.
+
+Existing `pipeline/blender/anim_lib` modules may be used if the result still looks toon (section 7). Do not add a module just to look like ME. Do not continue old ME/PBR stills or proofs as the look for a new toon episode.
 
 1. Pick the module in `pipeline/blender/anim_lib/REGISTRY.md` (`flow/liquid_level`, `flow/groundwater_seep`, `machine/pump`, `rigid/uplift`, `break/crack`, `fx/xray_fade`, `weather/storm_sky`, `weather/rain`, `remove/dig`, `fill/gravel_pour`…).
 2. Write stages at 0/25/50/75/100 %, reference duration in frames (visible seconds × 30, round up), contact point, debris. Call `build(scene, target, first, last, registry=timeline, ...)` in target-local coords, +Z up, with ONE `CutRegistry` per reel.
@@ -140,16 +144,16 @@ ffmpeg -v error -ss "$shot_start" -t "$shot_seconds" -i "$episode/animatic.mp4" 
 ```
 - **3a** lint: resolve every flagged or unresolved key on the saved scene.
 - **3b** smoothness: default thresholds on decoded motion; fix every POP and DEAD.
-- **3c** strips: one 4 fps strip per process shot vs its ME window (chief reviews at G2 proof and G3). Reopen the proof if action or timing changed before G4.
+- **3c** strips: one 4 fps strip per process shot versus the locked stills and VO, and versus the toon look in section 7 (chief reviews at G2 proof and G3). Reopen the proof if action or timing changed before G4.
 
 ## 10. Camera
 
-- Lens 35 mm wide, ~40 mm travel, 45–50 mm contact; 36 mm vertical sensor, f/7.1, moving focus target.
-- New camera mark every 3–3.5 s; accelerate over uninformative distance, decelerate before impact; no still run over 1.5 s; every held frame has two textured depth layers; the camera follows moving subjects.
-- One continuous camera, motivated whips; cutaways where they explain.
+- **Few cuts.** Slow pull-back or slow orbit as the scene grows. Avoid many cuts, and avoid a new camera mark every few seconds just for motion.
+- Keep the named or important object large and unobstructed at the moment it is the point of the shot.
+- No still run over 1.5 s unless that shot is meant to be still; the camera follows moving subjects.
+- Cutaway / section, or a 2.5D / flat diagram, only when the inside of a mechanism is clearer (section 7).
 - WJH pattern: from event evidence → mechanism model → back to the evidence.
 - Foreground evidence, reacting object and a scale cue in one phone frame. Keep a landmark through scale changes.
-- Deep reference: `research/mildly-elsewhere-13/ARAHAN-KAMERA.md` (#4 Stepwell pull-back, #6 oil-well axis drop, #9 follow-the-wheel, #12 tempo change).
 
 ## 11. Voice and TTS
 
@@ -166,8 +170,7 @@ ffmpeg -v error -ss "$shot_start" -t "$shot_seconds" -i "$episode/animatic.mp4" 
 
 ## 13. Render
 
-- **EEVEE by default:** ray tracing + fast GI on, AgX, motion blur on (shutter 0.35), 48 samples (32–64), 30 fps, 1080×1920. Animatic ~16 samples at 540×960.
-- **Cycles** (adaptive, denoised, ~64 spp animation, 128–256 hero stills, OpenImageDenoise) only for close-up/hero water, glass or material frames, **≤10 % of all frames**. List ranges start-inclusive/stop-exclusive in the preflight; each starts and ends on a declared cut or whip. A/B one EEVEE vs Cycles still first. `kit.use_cycles(scene)` only inside a declared range, then restore `kit.use_eevee(scene)`; record the backend.
+- **EEVEE** toon look, 30 fps, 1080×1920. Animatic ~16 samples at 540×960. Do not force AgX photoreal, HDRI-heavy PBR, or Cycles hero close-ups to "raise quality" to ME. A toon that matches section 7 is the quality bar.
 - Mac: Metal with CPU fallback. **One render job on the Mac.** Codex writes scripts and runs `--preview` only; the chief runs the full render outside the sandbox and reuses valid frames/audio. Codex CLI: `codex exec -m gpt-6.2-astra -c model_reasoning_effort=max -s workspace-write "<brief>"`.
 - WJH allows up to three workers on one episode. Bake sims, pack assets, resume from valid frames.
 - RunPod only when the chief assigns it, under the ED/RunPod rules in `pipeline/quality/REMOTE-RENDER.md`.
@@ -175,13 +178,13 @@ ffmpeg -v error -ss "$shot_start" -t "$shot_seconds" -i "$episode/animatic.mp4" 
 
 ## 14. ME-Gate G0–G4 + QC
 
-Read `codex/ME-GATE.md` once; the gates are:
+Read `codex/ME-GATE.md` once; the production gates still apply. The **look** bar is the toon style in section 7, not the photoreal ME look in that file or in `reel-3d-quality`. The gates are:
 
 | Gate | Builder does | Chief checks |
 |---|---|---|
-| G0 references | Story + 3 hooks; one `REF-PACK.md` row per beat: ME reel + timestamp, quality to match, our visible action, phone-size pass test. Verify core claim. | — |
+| G0 references | Story + 3 hooks; one `REF-PACK.md` row per beat: our visible action, phone-size pass test, and the toon look in section 7. Do not invent ME comparison stills or use a photoreal ME reel as the look to match. Verify core claim. | — |
 | G1 plan | Script ≥8/10, settings, written panels, shot list, camera marks, stages, asset IDs, engine ranges. No stills. Mark beat clocks as estimates until the VO is locked. | Facts, hook, payoff |
-| **G2 STOP** | Only after the production VO is locked. Real 540×960 EEVEE stills from the episode scene, ≥1 per beat, timed to that VO, beside its ME reference at equal phone size + 4 fps process proofs. | Look, scale, contact, hook muted, stills match the VO. Verdict before G3. |
+| **G2 STOP** | Only after the production VO is locked. Real 540×960 EEVEE toon stills from the episode scene, ≥1 per beat, timed to that VO, + 4 fps process proofs. Do not invent ME comparison stills. | Toon look (section 7), scale, contact, hook muted, stills match the VO. Verdict before G3. |
 | G3 motion | From the locked stills and VO: voice-conformed 540×960 EEVEE animatic ~16 spp; gates 3a/3b; 3c strips. | Motion, timing, picture matches VO, 3c strips. Verdict before G4. |
 | G4 render | 1080×1920 approved world and timing. | Frame counts, device, ranges |
 | **QC final STOP** | Voice, ambience, SFX, captions, plates, cover; master + FB copy. | Final sheets, cover, verdict |
@@ -196,14 +199,14 @@ Resolve vision blockers and rerun before handoff. Send the chief only the CHIEF-
 **Common STOP checklist (tick against a named row/frame/timestamp in both reports):**
 - [ ] Hook shows the consequential event on mute; sources support what/where/when
 - [ ] One physical path links distinct beats; no list-like city hops or repeated arm-and-capsule views
-- [ ] Real 3D episode frames; ground to horizon; sky with cloud depth
+- [ ] Toon look, not PBR/ME; readable at phone size; important object large and unobstructed
 - [ ] Wides have scale, life, grounded geometry, people and props
-- [ ] Water moves, reflects, carries silt/foam/debris
+- [ ] If water is in the story, it moves and shows what it does
 - [ ] People act in clothing with retargeted poses; feet and grip in contact
 - [ ] Numbers and markers agree; captions clear of labels/hands/UI; exact watermark; `3D illustration` tag
 - [ ] Three cover hooks name a true payoff; layout turn recorded
 
-At G2 also: each beat still labelled beside a timestamped ME ref; hook reads at phone size without captions; report names sheet, builder, voice status, fixes, vision result.
+At G2 also: hook reads at phone size without captions; report names sheet, builder, voice status, fixes, vision result.
 
 ## 15. Final QC
 
@@ -275,6 +278,7 @@ python3 tools/fb_schedule_reel.py "<keyword> fb.mp4" "<keyword>.post.md" "YYYY-M
 - No non-visual stories (elections, ratings, statements); no blame, casualty counts, graphic imagery, invented quotes.
 - No consecutive voice repeat; no same cover layout twice in a row; no circle/arrow outside WJH C.
 - No pops outside declared cuts; no slow drifts; no stepped states; no grey water.
-- No Cycles over 10 % of frames; no second render job on the Mac; no full render inside the Codex sandbox.
+- No photoreal ME/PBR look; `me_kit.py` and the ME-Gate look are not the WJH look. Do not continue old ME stills or proofs as the look for a new toon episode.
+- No second render job on the Mac; no full render inside the Codex sandbox.
 - No booking into an occupied or unreconciled slot; no AI label by default.
 - Never open, print or commit `.env*` files or secrets; no personal emails in the repo.

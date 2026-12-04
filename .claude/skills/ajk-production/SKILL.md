@@ -28,8 +28,9 @@ description: Complete A-to-Z production skill for the Anak Jati Kedah (AJK, form
 
 ## 2. Topic source
 
-- **Any DIY project in the laman rumah (Irfan, 4 Dec 2026)**, not only animals or plants: a home water pump, fish pond, coop, shade, garden bed, rain barrel, compost bay.
-- Start from the 20 projects in `codex/AJK-STYLE.md` and the dates in `codex/calendar-30/AJK-KALENDAR.md`; new laman projects of the same kind are allowed. Item names in brackets in AJK-STYLE are Shopee search terms.
+- **Any DIY project in the laman rumah (Irfan, 4 Dec 2026)**, not only animals or plants: a home water pump, fish pond, coop, shade, garden bed, rain barrel.
+- Start from the remaining projects in `codex/AJK-STYLE.md` and the dates in `codex/calendar-30/AJK-KALENDAR.md`. Item names in brackets in AJK-STYLE are Shopee search terms.
+- **Irfan, 4 Dec 2026 23:24–23:25:** AJK focuses more on penternakan and DIY laman projects; tanaman only once in a while; cendawan (projek 06) still OK. Projects 03, 05, 07 and 11 are dropped. Do not invent replacement topics or fill vacated calendar slots.
 - Each project needs a known goal the family will use, one site, and 7–9 build steps that each can fail visibly.
 - Never idle: CPU prep for the next project while the GPU renders.
 
